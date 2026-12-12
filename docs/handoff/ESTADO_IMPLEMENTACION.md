@@ -171,3 +171,9 @@ Por indicación del usuario, el regreso tras 5–10 segundos ya no muestra carga
 ## Lote 3.2.1 · 12/12/2026
 
 [Base cooperativa](DESARROLLO_COOPERATIVO.md) preparada con paquetes JSON por grado y curso, muestra ES/QU y validador. Ver [estado del equipo](ESTADO_COOPERATIVO.md). 3.3, 3.4 y 3.5 pueden avanzar en paralelo. Validación manual pendiente.
+
+## 12/12/2026 · Lote 3.5
+
+- Comprobación técnica en feature/resultados-integracion. Análisis Flutter limpio, 14 pruebas Flutter seleccionadas y 33 pruebas Android aprobadas. Muestra de semillas, Ana 9/10 → 0/10, Carlos 5/10, reapertura, niveles y exportación PNG con canal simulado. Validador por recorrido ES/QU con 1/144 clases en primero y 0/144 en sexto.
+- Gradle assembleDebug correcto. WasiTutor_35_debug.apk SHA-256 4CB9C68B1244B519C84B0E061E38CEF6C09960A9A521BD4AF4A4B582AA8D3151.
+- Validación del usuario pendiente, incluido el menú Android y la imagen en destino. Ver [pasos](PRUEBAS_35.md). Fase 3 abierta.

@@ -5,6 +5,9 @@ Base preparada. 30 pruebas Flutter seleccionadas aprobadas, análisis limpio y A
 |---|---|
 | Claude | 3.3 · 1/144 por recorrido en 1.º |
 | Antigravity | 3.4 · 0/144 por recorrido en 6.º |
-| Codex | 3.5 · tarjeta, después 3.6 integración |
+| Codex | 3.5 · tarjeta y APK comprobados técnicamente. Falta prueba en teléfono |
 
 Cada responsable comunica cantidades y pruebas en su PR. Solo integración actualiza este documento.
+
+## 3.5 · Resultados
+[Pasos y comandos](PRUEBAS_35.md). La rama feature/resultados-integracion parte de prototype. Sin cambios en contenido. Al comprobar el remoto no había PR de los grados hacia prototype. Registrar cobertura y pruebas en cada PR de contenido. Integración 3.6 pendiente hasta completar ambos grados.
