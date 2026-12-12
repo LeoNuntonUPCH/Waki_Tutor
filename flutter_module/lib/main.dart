@@ -69,6 +69,7 @@ class _WasiTutorState extends State<WasiTutor> {
   final LocalAi localAi = const LocalAi();
   late final LocalStateStore stateStore =
       widget.stateStore ?? const LocalStateStore();
+  Future<void> pendingSave = Future.value();
   late final Future<CurriculumBank> curriculum =
       widget.curriculumBank ?? CurriculumBank.load();
   final Map<int, int> completedLessons = {};
@@ -146,25 +147,24 @@ class _WasiTutorState extends State<WasiTutor> {
   }
 
   void saveState() {
-    stateStore
-        .save(
-          LocalState(
-            studentName: studentName,
-            schoolCode: selectedSchool?.code,
-            grade: grade,
-            quechua: quechua,
-            dark: dark,
-            voiceEnabled: voiceEnabled,
-            completed: completedLessons,
-            earnedStars: earnedStars,
-            answered: answered,
-            correct: correctAnswers,
-            streak: streak,
-            lastStudyDate: lastStudyDate,
-            bonusWon: bonusWon,
-            quizPoints: quizPoints,
-          ),
-        )
+    final snapshot = LocalState(
+      studentName: studentName,
+      schoolCode: selectedSchool?.code,
+      grade: grade,
+      quechua: quechua,
+      dark: dark,
+      voiceEnabled: voiceEnabled,
+      completed: Map.of(completedLessons),
+      earnedStars: Map.of(earnedStars),
+      answered: answered,
+      correct: correctAnswers,
+      streak: streak,
+      lastStudyDate: lastStudyDate,
+      bonusWon: bonusWon,
+      quizPoints: quizPoints,
+    );
+    pendingSave = pendingSave
+        .then((_) => stateStore.save(snapshot))
         .catchError(
           (Object error) => debugPrint('Could not save local state: $error'),
         );
@@ -1088,31 +1088,25 @@ class _RoutePageState extends State<RoutePage> {
               }),
             ),
             const SizedBox(height: 12),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: Text(
+                text('Ruta de $grade.º grado', '$grade.º ñiqipa ñannin'),
+                style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                  color: const Color(0xFF16A34A),
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ),
+            const SizedBox(height: 4),
             Row(
               children: [
                 Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        text(
-                          'Ruta de $grade.º grado',
-                          '$grade.º ñiqipa ñannin',
-                        ),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                          color: const Color(0xFF16A34A),
-                          fontWeight: FontWeight.bold,
-                        ),
-                      ),
-                      Text(
-                        text(
-                          'Parada ${completed.clamp(0, 12) + 1} de 13 · responde bien para avanzar',
-                          '13manta ${completed.clamp(0, 12) + 1} ñawpaqman',
-                        ),
-                      ),
-                    ],
+                  child: Text(
+                    text(
+                      'Parada ${completed.clamp(0, 12) + 1} de 13 · responde bien para avanzar',
+                      '13manta ${completed.clamp(0, 12) + 1} ñawpaqman',
+                    ),
                   ),
                 ),
                 const SizedBox(width: 6),
@@ -1362,8 +1356,9 @@ class _RoutePageState extends State<RoutePage> {
                                   ),
                                   child: Text(
                                     routeNodeLabel(node, text),
-                                    maxLines: 1,
+                                    maxLines: node.isFinal ? 2 : 1,
                                     overflow: TextOverflow.ellipsis,
+                                    textAlign: TextAlign.center,
                                     style: TextStyle(
                                       color: unlocked
                                           ? const Color(0xFF1D4ED8)
