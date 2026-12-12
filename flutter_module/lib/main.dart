@@ -279,22 +279,12 @@ class _WasiTutorState extends State<WasiTutor> {
                 ],
               ),
               body: SafeArea(
-                child: offlinePackage
-                    ? OfflinePackagePage(
-                        text: t,
-                        back: () => setState(() => offlinePackage = false),
-                        localAi: localAi,
-                      )
-                    : reading
-                    ? ReadingPage(
-                        text: t,
-                        back: () => setState(() => reading = false),
-                        localAi: localAi,
-                        school: selectedSchool,
-                        voiceEnabled: voiceEnabled && !quechua,
-                      )
-                    : switch (tab) {
-                        0 => HomePage(
+                child: Stack(
+                  children: [
+                    IndexedStack(
+                      index: tab,
+                      children: [
+                        HomePage(
                           text: t,
                           grade: grade,
                           completed: completedLessons[grade] ?? 0,
@@ -329,7 +319,7 @@ class _WasiTutorState extends State<WasiTutor> {
                               setState(() => offlinePackage = true),
                           pending: pending,
                         ),
-                        1 => RoutePage(
+                        RoutePage(
                           text: t,
                           grade: grade,
                           completed: completedLessons[grade] ?? 0,
@@ -389,7 +379,7 @@ class _WasiTutorState extends State<WasiTutor> {
                             }
                           },
                         ),
-                        2 => TutorPage(
+                        TutorPage(
                           text: t,
                           localAi: localAi,
                           school: selectedSchool,
@@ -401,7 +391,7 @@ class _WasiTutorState extends State<WasiTutor> {
                           openModelSetup: () =>
                               setState(() => offlinePackage = true),
                         ),
-                        _ => ChallengesPage(
+                        ChallengesPage(
                           text: t,
                           initialGrade: grade,
                           schoolName: selectedSchool?.name,
@@ -412,7 +402,28 @@ class _WasiTutorState extends State<WasiTutor> {
                             if (isCorrect) quizPoints += 10;
                           }),
                         ),
-                      },
+                      ],
+                    ),
+                    if (reading)
+                      Positioned.fill(
+                        child: ReadingPage(
+                          text: t,
+                          back: () => setState(() => reading = false),
+                          localAi: localAi,
+                          school: selectedSchool,
+                          voiceEnabled: voiceEnabled && !quechua,
+                        ),
+                      ),
+                    if (offlinePackage)
+                      Positioned.fill(
+                        child: OfflinePackagePage(
+                          text: t,
+                          back: () => setState(() => offlinePackage = false),
+                          localAi: localAi,
+                        ),
+                      ),
+                  ],
+                ),
               ),
               bottomNavigationBar: NavigationBar(
                 selectedIndex: tab,

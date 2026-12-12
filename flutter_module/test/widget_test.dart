@@ -444,6 +444,12 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Pregunta 1 de 1'), findsOneWidget);
     expect(find.text('Suma fácil'), findsOneWidget);
+    await tester.tap(find.byIcon(Icons.home_outlined).last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.byIcon(Icons.emoji_events_outlined).last);
+    await tester.pumpAndSettle();
+    expect(find.text('Pregunta 1 de 1'), findsOneWidget);
+    expect(find.text('Suma fácil'), findsOneWidget);
     await tester.pumpWidget(const SizedBox());
     await tester.pumpWidget(
       WasiTutor(curriculumBank: Future.value(bank), stateStore: store),
