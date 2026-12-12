@@ -24,8 +24,8 @@ import pe.kawsayedge.app.domain.model.QuizItem
 import pe.kawsayedge.app.domain.model.ReadingSummary
 import pe.kawsayedge.app.domain.model.RuralContext
 import pe.kawsayedge.app.domain.parser.RunawayGuard
-import pe.kawsayedge.app.domain.parser.cleanModelText
 import pe.kawsayedge.app.domain.parser.keepSingleQuestion
+import pe.kawsayedge.app.domain.parser.cleanModelText
 import pe.kawsayedge.app.domain.route.StudyRoute
 import pe.kawsayedge.app.domain.usecase.GenerateExercisesUseCase
 import pe.kawsayedge.app.domain.usecase.GenerateTutorResponseUseCase

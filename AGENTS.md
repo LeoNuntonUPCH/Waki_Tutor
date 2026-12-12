@@ -18,8 +18,7 @@ Nombres de código, comentarios y commits: **inglés**. Textos del producto y pr
   actualiza `domain/parser/GemmaOutputParsers.kt` y `GemmaOutputParsersTest.kt`.
 - La UI para estudiantes **no muestra datos técnicos** (tokens, RAM, SHA, nombres de modelos). Lenguaje simple y cálido.
 - La mascota es la llama **Kawsay** (`ui/components/KawsayMascotCanvas.kt`, estados IDLE/THINKING/TALKING/CELEBRATING).
-- La **Ruta** (`domain/route/StudyRoute.kt`) no usa IA: sus preguntas vienen de `assets/curriculum/ruta_primaria.json`
-  y el progreso se guarda en `RouteProgressStore`. Una parada solo se desbloquea al aprobar la anterior.
+- La **Ruta Flutter** usa `learning_catalog.dart`, `learning_content.dart` y `learning_route.dart`: grado → curso → competencia → clase, sin prerrequisitos. El lote 3.2 publica una clase de muestra de 1.º; el contenido completo sigue pendiente. El progreso por perfil vive en `StudentProfile.learningProgress`. No trasladar automáticamente las 13 paradas antiguas a competencias nuevas. `domain/route/StudyRoute.kt`, `RouteProgressStore` y sus candados son la referencia Kotlin histórica, no el comportamiento vigente de Flutter. Ver `docs/handoff/FASE3_MALLA_RUTA_ACUERDOS.md` y `ESTADO_IMPLEMENTACION.md`.
 - Los textos de Compose están en `LocalStrings.current` (`ui/i18n/KawsayStrings.kt`). Mantener la misma cobertura bilingüe al llevarlos a Flutter.
 - Pestañas: solo Inicio, Ruta, Tutor y Retos. Lecturas se abre desde Inicio.
 - Preguntas y respuestas usan los componentes compartidos de `ui/components/QuizComponents.kt`.

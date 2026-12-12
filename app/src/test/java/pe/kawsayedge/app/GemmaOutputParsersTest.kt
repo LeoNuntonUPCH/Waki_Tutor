@@ -7,8 +7,8 @@ import org.junit.Test
 import pe.kawsayedge.app.domain.parser.QuizOutputParser
 import pe.kawsayedge.app.domain.parser.RunawayGuard
 import pe.kawsayedge.app.domain.parser.SummaryOutputParser
-import pe.kawsayedge.app.domain.parser.cleanModelText
 import pe.kawsayedge.app.domain.parser.keepSingleQuestion
+import pe.kawsayedge.app.domain.parser.cleanModelText
 
 class GemmaOutputParsersTest {
 
@@ -102,7 +102,6 @@ class GemmaOutputParsersTest {
         assertTrue(RunawayGuard.shouldStop(long))
         assertTrue(RunawayGuard.trim(long).length <= RunawayGuard.MAX_ANSWER_CHARS + 1)
     }
-
     @Test
     fun `deja una sola pregunta de cierre`() {
         val raw = "Allillanchu. 7 + 6 es 13. Imagina que tienes 7 mariposas y te das 6 mas. " +
@@ -123,4 +122,5 @@ class GemmaOutputParsersTest {
         val raw = "¿Cuanto es 7 + 6? Es 13, muy bien. ¿Cuanto seria 7 + 7?"
         assertEquals(raw, keepSingleQuestion(raw))
     }
+
 }

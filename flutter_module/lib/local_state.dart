@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'learning_catalog.dart';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -18,6 +19,7 @@ class StudentProfile {
     this.quizPoints = 0,
     this.tutorMessages = const [],
     this.lessonProgress = const {},
+    this.learningProgress,
   });
 
   final String id;
@@ -37,9 +39,16 @@ class StudentProfile {
   /// Avance dentro de una parada que el estudiante dejo a medias:
   /// clave "grado:indice" (o "grado:bonus") con [preguntaActual, aciertos].
   final Map<String, List<int>> lessonProgress;
+  // Additive v2 extension: null means no new-curriculum activity yet.
+  final LearningProgress? learningProgress;
 
   factory StudentProfile.fromJson(Map<String, dynamic> data) => StudentProfile(
     id: data['id'] as String,
+    learningProgress: data['learningProgress'] is Map<String, dynamic>
+        ? LearningProgress.fromJson(
+            data['learningProgress'] as Map<String, dynamic>,
+          )
+        : null,
     name: data['name'] as String? ?? '',
     schoolCode: data['schoolCode'] as String?,
     grade: (data['grade'] as int? ?? 1).clamp(1, 6),
@@ -81,6 +90,8 @@ class StudentProfile {
 
   Map<String, dynamic> toJson() => {
     'id': id,
+    if (learningProgress != null)
+      'learningProgress': learningProgress!.toJson(),
     'name': name,
     'schoolCode': schoolCode,
     'grade': grade,
@@ -108,6 +119,7 @@ class LocalState {
     this.schoolCode,
     this.grade = 1,
     this.quechua = false,
+    this.motherTongue,
     this.dark = true,
     this.voiceEnabled = true,
     this.completed = const {},
@@ -129,6 +141,7 @@ class LocalState {
   final String? schoolCode;
   final int grade;
   final bool quechua;
+  final String? motherTongue;
   final bool dark;
   final bool voiceEnabled;
   final Map<int, int> completed;
@@ -143,6 +156,12 @@ class LocalState {
   final Map<String, List<int>> lessonProgress;
   final String? activeProfileId;
   final List<StudentProfile> profiles;
+
+  GradeCatalog? get learningCatalog => switch (motherTongue) {
+    'es' => GradeCatalog(grade, HomeLanguage.spanish),
+    'qu' => GradeCatalog(grade, HomeLanguage.quechua),
+    _ => null,
+  };
 
   factory LocalState.fromJson(Map<String, dynamic> data) {
     if (data['profiles'] case final List<dynamic> rawProfiles) {
@@ -160,6 +179,7 @@ class LocalState {
           schoolCode: active.schoolCode,
           grade: active.grade,
           quechua: data['quechua'] as bool? ?? false,
+          motherTongue: data['motherTongue'] as String?,
           dark: data['dark'] as bool? ?? true,
           voiceEnabled: data['voiceEnabled'] as bool? ?? true,
           completed: active.completed,
@@ -187,6 +207,7 @@ class LocalState {
       schoolCode: legacy.schoolCode,
       grade: legacy.grade,
       quechua: data['quechua'] as bool? ?? false,
+      motherTongue: data['motherTongue'] as String?,
       dark: data['dark'] as bool? ?? true,
       voiceEnabled: data['voiceEnabled'] as bool? ?? true,
       completed: legacy.completed,
@@ -208,6 +229,7 @@ class LocalState {
     'activeProfileId': activeProfileId,
     'profiles': [for (final profile in profiles) profile.toJson()],
     'quechua': quechua,
+    'motherTongue': motherTongue,
     'dark': dark,
     'voiceEnabled': voiceEnabled,
   };
@@ -238,7 +260,7 @@ class LocalStateStore {
 }
 
 class MemoryLocalStateStore extends LocalStateStore {
-  LocalState value = const LocalState();
+  LocalState value = const LocalState(motherTongue: 'es');
 
   @override
   Future<LocalState> load() async => value;

@@ -2,7 +2,21 @@ package pe.kawsayedge.app.ui
 
 import android.app.Activity
 import android.content.Intent
+import android.graphics.Color
+import android.os.Bundle
+import android.os.Handler
+import android.os.SystemClock
+import android.os.Looper
 import android.provider.OpenableColumns
+import android.view.Gravity
+import android.view.View
+import android.view.ViewGroup
+import android.widget.FrameLayout
+import android.widget.ImageView
+import android.widget.LinearLayout
+import android.widget.ProgressBar
+import android.widget.TextView
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import dagger.hilt.android.EntryPointAccessors
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
@@ -14,40 +28,121 @@ import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.toList
 import kotlinx.coroutines.launch
+import pe.kawsayedge.app.domain.parser.GenerationProvenance
+import pe.kawsayedge.app.domain.parser.cleanModelText
+import pe.kawsayedge.app.domain.parser.keepSingleQuestion
+import pe.kawsayedge.app.domain.parser.RunawayGuard
+import pe.kawsayedge.app.R
 
 /** Android services shared by the original app and the Flutter migration. */
 class FlutterPreviewActivity : FlutterActivity() {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+    private val loadingHandler = Handler(Looper.getMainLooper())
+    private var appLanguage = "es"
+    private val resumeLoadingPolicy = ResumeLoadingPolicy()
+    private var backgroundLoadingView: View? = null
+    private val hideBackgroundLoading = Runnable {
+        backgroundLoadingView?.let { (it.parent as? ViewGroup)?.removeView(it) }
+        backgroundLoadingView = null
+    }
     private val services by lazy {
         EntryPointAccessors.fromApplication(applicationContext, FlutterEdgeBridgeEntryPoint::class.java)
     }
     private var pendingImport: MethodChannel.Result? = null
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        installSplashScreen()
+        super.onCreate(savedInstanceState)
+    }
+
+    override fun onStop() {
+        loadingHandler.removeCallbacks(hideBackgroundLoading)
+        hideBackgroundLoading.run()
+        if (!isFinishing) resumeLoadingPolicy.onBackground(SystemClock.elapsedRealtime())
+        super.onStop()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        if (resumeLoadingPolicy.onForeground(SystemClock.elapsedRealtime())) {
+            showBackgroundLoading()
+            loadingHandler.removeCallbacks(hideBackgroundLoading)
+            loadingHandler.postDelayed(hideBackgroundLoading, 900L)
+        }
+    }
+
+    private fun showBackgroundLoading() {
+        if (backgroundLoadingView != null) return
+        val density = resources.displayMetrics.density
+        val content = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            gravity = Gravity.CENTER
+            setBackgroundColor(Color.rgb(27, 67, 50))
+            addView(ImageView(context).apply {
+                setImageResource(R.drawable.splash_icon)
+            }, LinearLayout.LayoutParams((160 * density).toInt(), (160 * density).toInt()))
+            addView(TextView(context).apply {
+                text = "WasiTutor"
+                setTextColor(Color.WHITE)
+                textSize = 32f
+                gravity = Gravity.CENTER
+            })
+            addView(ProgressBar(context).apply {
+                isIndeterminate = true
+            }, LinearLayout.LayoutParams((48 * density).toInt(), (48 * density).toInt()).apply {
+                topMargin = (24 * density).toInt()
+            })
+            if (appLanguage != "qu") {
+                addView(TextView(context).apply {
+                    text = "Volviendo a WasiTutor…"
+                    setTextColor(Color.WHITE)
+                    textSize = 16f
+                    gravity = Gravity.CENTER
+                }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
+                    topMargin = (16 * density).toInt()
+                })
+            }
+        }
+        (window.decorView as ViewGroup).addView(content, FrameLayout.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT,
+            ViewGroup.LayoutParams.MATCH_PARENT
+        ))
+        backgroundLoadingView = content
+    }
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "wasitutor/edge")
             .setMethodCallHandler { call, result ->
                 when (call.method) {
+                    "setAppLanguage" -> {
+                        appLanguage = if (call.arguments == "qu") "qu" else "es"
+                        result.success(null)
+                    }
                     "modelStatus" -> result.success(modelStatus())
                     "askTutor" -> asyncResult(result) {
                         val args = call.arguments as? Map<*, *> ?: error("Faltan datos de la pregunta")
                         val school = school(args)
                         val question = args.string("question").trim()
                         require(question.isNotEmpty()) { "Escribe una pregunta" }
-                        val ready = services.gemma().ensureInitialized()
-                        val answer = services.tutor().execute(school, args.string("subject"), question)
-                            .toList().joinToString("").trim()
-                        mapOf("text" to answer, "modelUsed" to ready)
+                        val provenance = GenerationProvenance()
+                        val conversationId = args.string("conversationId")
+                        require(conversationId.isNotBlank()) { "Falta la conversación del estudiante" }
+                        val answer = services.tutor().execute(
+                            school, args.string("subject"), question, conversationId, provenance
+                        ).toList().joinToString("").trim()
+                        mapOf("text" to cleanModelText(keepSingleQuestion(RunawayGuard.trim(answer))),
+                            "modelUsed" to provenance.modelUsed)
                     }
                     "summarizeReading" -> asyncResult(result) {
                         val args = call.arguments as? Map<*, *> ?: error("Faltan datos de lectura")
                         val school = school(args)
                         val raw = args.string("text").trim()
                         require(raw.isNotEmpty()) { "Escribe una lectura" }
-                        val ready = services.gemma().ensureInitialized()
-                        val summary = services.reading().execute(args.string("title"), raw, school)
+                        var modelUsed = false
+                        val summary = services.reading().execute(args.string("title"), raw, school) { modelUsed = it }
                         mapOf("title" to summary.title, "bullets" to summary.summaryBullets,
-                            "glossary" to summary.glossary, "modelUsed" to ready)
+                            "glossary" to summary.glossary, "modelUsed" to modelUsed)
                     }
                     "importModel" -> {
                         if (pendingImport != null) result.error("BUSY", "Ya hay una importación en curso", null)
@@ -110,8 +205,9 @@ class FlutterPreviewActivity : FlutterActivity() {
                 require(name.endsWith(".task", ignoreCase = true)) {
                     "Selecciona un modelo .task compatible; .litertlm necesita otro motor"
                 }
-                services.models().importModelFromUri(uri).getOrThrow()
-                services.gemma().resetSession()
+                services.gemma().replaceModel {
+                    services.models().importModelFromUri(uri).getOrThrow()
+                }
                 modelStatus()
             }.onSuccess { callback.success(it) }
                 .onFailure { callback.error("IMPORT_ERROR", it.message ?: "No se pudo importar", null) }
@@ -119,6 +215,8 @@ class FlutterPreviewActivity : FlutterActivity() {
     }
 
     override fun onDestroy() {
+        loadingHandler.removeCallbacks(hideBackgroundLoading)
+        hideBackgroundLoading.run()
         pendingImport?.error("CANCELLED", "La importación se interrumpió", null)
         pendingImport = null
         scope.cancel()

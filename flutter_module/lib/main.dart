@@ -1,9 +1,13 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import 'school.dart';
 import 'curriculum.dart';
 import 'local_ai.dart';
 import 'local_state.dart';
+import 'learning_catalog.dart';
+import 'learning_route.dart';
 
 void main() => runApp(const WasiTutor());
 
@@ -62,10 +66,12 @@ class _WasiTutorState extends State<WasiTutor> {
   String activeProfileId = 'legacy';
   final List<StudentProfile> profiles = [];
   bool quechua = false;
+  String? motherTongue;
   bool dark = true;
   bool voiceEnabled = true;
   bool reading = false;
   bool offlinePackage = false;
+  bool settings = false;
   bool ready = false;
   late School? selectedSchool = widget.initialSchool;
   final LocalAi localAi = const LocalAi();
@@ -86,6 +92,47 @@ class _WasiTutorState extends State<WasiTutor> {
 
   /// Avance a medias por parada: "grado:indice" -> [preguntaActual, aciertos].
   final Map<String, List<int>> lessonProgress = {};
+
+  LearningProgress get learningProgress =>
+      profiles
+          .where((profile) => profile.id == activeProfileId)
+          .firstOrNull
+          ?.learningProgress ??
+      LearningProgress();
+
+  Map<int, int> get learningCounts => {
+    for (final g in [1, 6])
+      g:
+          GradeCatalog(
+                g,
+                motherTongue == 'qu'
+                    ? HomeLanguage.quechua
+                    : HomeLanguage.spanish,
+              ).lessons
+              .where((slot) => learningProgress.completed.contains(slot.id))
+              .length,
+  };
+
+  Future<void> saveLearningAttempt(LearningAttempt attempt) async {
+    final owner = activeProfileId;
+    final index = profiles.indexWhere((profile) => profile.id == owner);
+    if (index < 0) throw StateError('Missing student profile');
+    setState(() {
+      final profile = profiles[index];
+      profiles[index] = StudentProfile.fromJson({
+        ...profile.toJson(),
+        'learningProgress': (profile.learningProgress ?? LearningProgress())
+            .record(attempt)
+            .toJson(),
+      });
+      if (profile.learningProgress?.latest[attempt.lessonId]?.id !=
+          attempt.id) {
+        recordAnswers(attempt.correct, 10);
+      }
+    });
+    saveState();
+    await pendingSave;
+  }
 
   int get totalStars => earnedStars.values.fold(0, (sum, stars) => sum + stars);
   int get totalCompleted =>
@@ -116,6 +163,9 @@ class _WasiTutorState extends State<WasiTutor> {
   }
 
   Future<void> restoreState() async {
+    final minimumLoadingTime = Future<void>.delayed(
+      const Duration(milliseconds: 900),
+    );
     try {
       final saved = await stateStore.load();
       if (!mounted) return;
@@ -157,6 +207,7 @@ class _WasiTutorState extends State<WasiTutor> {
                 .firstOrNull;
         grade = saved.grade;
         quechua = saved.quechua;
+        motherTongue = saved.motherTongue;
         dark = saved.dark;
         voiceEnabled = saved.voiceEnabled;
         completedLessons.addAll(saved.completed);
@@ -174,16 +225,22 @@ class _WasiTutorState extends State<WasiTutor> {
           ..clear()
           ..addAll(saved.lessonProgress);
       });
+      syncNativeLanguage();
       await curriculum;
     } catch (error) {
       debugPrint('Local state unavailable: $error');
     } finally {
+      await minimumLoadingTime;
       if (mounted) setState(() => ready = true);
     }
   }
 
   void saveState() {
+    final previousProfile = profiles
+        .where((item) => item.id == activeProfileId)
+        .firstOrNull;
     final profile = StudentProfile(
+      learningProgress: previousProfile?.learningProgress,
       id: activeProfileId,
       name: studentName,
       schoolCode: selectedSchool?.code,
@@ -213,6 +270,7 @@ class _WasiTutorState extends State<WasiTutor> {
       schoolCode: selectedSchool?.code,
       grade: grade,
       quechua: quechua,
+      motherTongue: motherTongue,
       dark: dark,
       voiceEnabled: voiceEnabled,
       completed: Map.of(completedLessons),
@@ -232,15 +290,29 @@ class _WasiTutorState extends State<WasiTutor> {
       profiles: List.of(profiles),
     );
     pendingSave = pendingSave
-        .then((_) => stateStore.save(snapshot))
-        .catchError(
-          (Object error) => debugPrint('Could not save local state: $error'),
-        );
+        .catchError((Object _) {})
+        .then((_) => stateStore.save(snapshot));
+    // Observe background saves; callers awaiting pendingSave still receive failure.
+    unawaited(
+      pendingSave.catchError(
+        (Object error) => debugPrint('Could not save local state: $error'),
+      ),
+    );
   }
 
   void changeState(VoidCallback change) {
+    final previousLanguage = quechua;
     setState(change);
     saveState();
+    if (quechua != previousLanguage) syncNativeLanguage();
+  }
+
+  void syncNativeLanguage() {
+    localAi
+        .setAppLanguage(quechua ? 'qu' : 'es')
+        .catchError(
+          (Object error) => debugPrint('Could not sync app language: $error'),
+        );
   }
 
   Future<void> switchProfile(String id) async {
@@ -375,6 +447,13 @@ class _WasiTutorState extends State<WasiTutor> {
     }
   }
 
+  void chooseMotherTongue(String language) {
+    changeState(() {
+      motherTongue = language;
+      quechua = language == 'qu';
+    });
+  }
+
   String t(String es, String qu) => quechua ? qu : es;
 
   void pending() => ScaffoldMessenger.of(context).showSnackBar(
@@ -413,7 +492,9 @@ class _WasiTutorState extends State<WasiTutor> {
         ),
       ),
       home: !ready
-          ? const LoadingPage()
+          ? LoadingPage(quechua: quechua)
+          : motherTongue == null
+          ? MotherTonguePage(onChoose: chooseMotherTongue)
           : Scaffold(
               appBar: AppBar(
                 backgroundColor: dark ? surface : forest,
@@ -479,12 +560,15 @@ class _WasiTutorState extends State<WasiTutor> {
                         HomePage(
                           text: t,
                           grade: grade,
-                          completed: completedLessons[grade] ?? 0,
-                          completedAll: totalCompleted,
+                          completed: learningCounts[grade] ?? 0,
+                          completedAll: learningCounts.values.fold(
+                            0,
+                            (sum, count) => sum + count,
+                          ),
                           stars: totalStars,
                           accuracy: accuracy,
                           streak: streak,
-                          gradeProgress: completedLessons,
+                          gradeProgress: learningCounts,
                           studentName: studentName,
                           selectedSchool: selectedSchool,
                           selectSchool: () async {
@@ -505,6 +589,7 @@ class _WasiTutorState extends State<WasiTutor> {
                           saveName: (name) =>
                               changeState(() => studentName = name),
                           manageProfiles: manageProfiles,
+                          openSettings: () => setState(() => settings = true),
                           route: () => setState(() => tab = 1),
                           tutor: () => setState(() => tab = 2),
                           reading: () => setState(() => reading = true),
@@ -512,93 +597,19 @@ class _WasiTutorState extends State<WasiTutor> {
                               setState(() => offlinePackage = true),
                           pending: pending,
                         ),
-                        RoutePage(
+                        LearningRoutePage(
                           text: t,
                           grade: grade,
-                          completed: completedLessons[grade] ?? 0,
-                          stars: earnedStars.entries
-                              .where((entry) => entry.key.startsWith('$grade:'))
-                              .fold(0, (sum, entry) => sum + entry.value),
+                          language: motherTongue == 'qu'
+                              ? HomeLanguage.quechua
+                              : HomeLanguage.spanish,
+                          progress: learningProgress,
+                          studentName: studentName,
                           changeGrade: (g) => changeState(() => grade = g),
-                          openNode: (node) async {
-                            final key = routeNodeKey(node);
-                            final saved =
-                                lessonProgress[key] ?? const <int>[0, 0];
-                            final result = await navigatorKey.currentState!
-                                .push<LessonResult>(
-                                  MaterialPageRoute(
-                                    builder: (_) => LessonPage(
-                                      text: t,
-                                      node: node,
-                                      bank: curriculum,
-                                      initialCurrent: saved.first,
-                                      initialCorrect: saved.last,
-                                      onProgress: (position, hits) =>
-                                          changeState(
-                                            () => lessonProgress[key] = [
-                                              position,
-                                              hits,
-                                            ],
-                                          ),
-                                    ),
-                                  ),
-                                );
-                            if (result != null && mounted) {
-                              changeState(() {
-                                lessonProgress.remove(key);
-                                recordAnswers(result.correct, result.total);
-                                if (result.passed) {
-                                  final key = '${node.grade}:${node.index}';
-                                  earnedStars[key] =
-                                      result.stars > (earnedStars[key] ?? 0)
-                                      ? result.stars
-                                      : earnedStars[key]!;
-                                }
-                                final current =
-                                    completedLessons[node.grade] ?? 0;
-                                if (result.passed && node.index == current) {
-                                  completedLessons[node.grade] = current + 1;
-                                }
-                              });
-                            }
-                          },
-                          openBonus: () async {
-                            final node = RouteNode.bonusFor(
-                              grade,
-                              completedLessons[grade] ?? 0,
-                            );
-                            final key = routeNodeKey(node);
-                            final saved =
-                                lessonProgress[key] ?? const <int>[0, 0];
-                            final result = await navigatorKey.currentState!
-                                .push<LessonResult>(
-                                  MaterialPageRoute(
-                                    builder: (_) => LessonPage(
-                                      text: t,
-                                      node: node,
-                                      bank: curriculum,
-                                      initialCurrent: saved.first,
-                                      initialCorrect: saved.last,
-                                      onProgress: (position, hits) =>
-                                          changeState(
-                                            () => lessonProgress[key] = [
-                                              position,
-                                              hits,
-                                            ],
-                                          ),
-                                    ),
-                                  ),
-                                );
-                            if (result != null && mounted) {
-                              changeState(() {
-                                lessonProgress.remove(key);
-                                recordAnswers(result.correct, result.total);
-                                if (result.passed) bonusWon++;
-                              });
-                            }
-                          },
+                          onAttempt: saveLearningAttempt,
                         ),
                         TutorPage(
+                          profileId: activeProfileId,
                           text: t,
                           localAi: localAi,
                           school: selectedSchool,
@@ -623,32 +634,41 @@ class _WasiTutorState extends State<WasiTutor> {
                         ),
                       ],
                     ),
-                    // Material opaco: sin el, la pagina superpuesta deja ver Inicio detras.
                     if (reading)
                       Positioned.fill(
-                        child: Scaffold(
-                          body: SafeArea(
-                            child: ReadingPage(
-                              text: t,
-                              back: () => setState(() => reading = false),
-                              localAi: localAi,
-                              school: selectedSchool,
-                              voiceEnabled: voiceEnabled && !quechua,
-                            ),
+                        child: ColoredBox(
+                          color: Theme.of(context).scaffoldBackgroundColor,
+                          child: ReadingPage(
+                            text: t,
+                            back: () => setState(() => reading = false),
+                            localAi: localAi,
+                            school: selectedSchool,
+                            voiceEnabled: voiceEnabled && !quechua,
                           ),
                         ),
                       ),
                     if (offlinePackage)
                       Positioned.fill(
-                        child: Scaffold(
-                          body: SafeArea(
-                            child: OfflinePackagePage(
-                              text: t,
-                              back: () =>
-                                  setState(() => offlinePackage = false),
-                              localAi: localAi,
-                            ),
+                        child: ColoredBox(
+                          color: Theme.of(context).scaffoldBackgroundColor,
+                          child: OfflinePackagePage(
+                            text: t,
+                            back: () => setState(() => offlinePackage = false),
+                            localAi: localAi,
                           ),
+                        ),
+                      ),
+                    if (settings)
+                      Positioned.fill(
+                        child: SettingsPage(
+                          text: t,
+                          motherTongue: motherTongue!,
+                          quechua: quechua,
+                          back: () => setState(() => settings = false),
+                          changeMotherTongue: (language) =>
+                              changeState(() => motherTongue = language),
+                          changeDisplayLanguage: (language) =>
+                              changeState(() => quechua = language == 'qu'),
                         ),
                       ),
                   ],
@@ -660,6 +680,7 @@ class _WasiTutorState extends State<WasiTutor> {
                   tab = index;
                   reading = false;
                   offlinePackage = false;
+                  settings = false;
                 }),
                 destinations: [
                   NavigationDestination(
@@ -707,7 +728,10 @@ class Mascot extends StatelessWidget {
 }
 
 class LoadingPage extends StatelessWidget {
-  const LoadingPage({super.key});
+  const LoadingPage({super.key, this.resuming = false, this.quechua = false});
+
+  final bool resuming;
+  final bool quechua;
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -733,19 +757,147 @@ class LoadingPage extends StatelessWidget {
               fontWeight: FontWeight.w800,
             ),
           ),
-          const Text(
-            'Tu tutor en casa, sin internet',
-            style: TextStyle(color: Color(0xFFD8F3DC), fontSize: 16),
-          ),
+          if (!quechua && resuming)
+            const Text(
+              'Tu tutor en casa, sin internet',
+              style: TextStyle(color: Color(0xFFD8F3DC), fontSize: 16),
+            ),
           const SizedBox(height: 36),
           const CircularProgressIndicator(color: Color(0xFFF59E0B)),
           const SizedBox(height: 16),
-          const Text(
-            'Preparando tus datos locales…',
-            style: TextStyle(color: Colors.white),
-          ),
+          if (!quechua && resuming)
+            Text(
+              resuming
+                  ? 'Volviendo a WasiTutor…'
+                  : 'Preparando tus datos locales…',
+              style: const TextStyle(color: Colors.white),
+            ),
         ],
       ),
+    ),
+  );
+}
+
+class MotherTonguePage extends StatelessWidget {
+  const MotherTonguePage({super.key, required this.onChoose});
+
+  final ValueChanged<String> onChoose;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    body: SafeArea(
+      child: Center(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(24),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const Mascot(size: 112),
+              const SizedBox(height: 20),
+              Text(
+                '¿Qué idioma hablas en casa?',
+                textAlign: TextAlign.center,
+                style: Theme.of(context).textTheme.headlineSmall,
+              ),
+              const SizedBox(height: 4),
+              const Text(
+                'Wasiykipi ima simitataq rimanki?',
+                textAlign: TextAlign.center,
+              ),
+              const SizedBox(height: 24),
+              SizedBox(
+                width: double.infinity,
+                child: FilledButton(
+                  onPressed: () => onChoose('es'),
+                  child: const Text('Hablo castellano'),
+                ),
+              ),
+              const SizedBox(height: 12),
+              SizedBox(
+                width: double.infinity,
+                child: FilledButton.tonal(
+                  onPressed: () => onChoose('qu'),
+                  child: const Text('Runasimita rimani'),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
+class SettingsPage extends StatelessWidget {
+  const SettingsPage({
+    super.key,
+    required this.text,
+    required this.motherTongue,
+    required this.quechua,
+    required this.back,
+    required this.changeMotherTongue,
+    required this.changeDisplayLanguage,
+  });
+
+  final LocalText text;
+  final String motherTongue;
+  final bool quechua;
+  final VoidCallback back;
+  final ValueChanged<String> changeMotherTongue;
+  final ValueChanged<String> changeDisplayLanguage;
+
+  @override
+  Widget build(BuildContext context) => Material(
+    color: Theme.of(context).scaffoldBackgroundColor,
+    child: ListView(
+      padding: const EdgeInsets.all(16),
+      children: [
+        ListTile(
+          leading: const Icon(Icons.arrow_back),
+          title: Text(text('Ajustes', 'Allichaykuna')),
+          onTap: back,
+        ),
+        const SizedBox(height: 8),
+        Text(
+          text(
+            'Lengua materna de este teléfono',
+            'Kay telefonopa ñawpaq simin',
+          ),
+          style: Theme.of(context).textTheme.titleMedium,
+        ),
+        ListTile(
+          title: const Text('Castellano'),
+          trailing: motherTongue == 'es' ? const Icon(Icons.check) : null,
+          onTap: () => changeMotherTongue('es'),
+        ),
+        ListTile(
+          title: const Text('Runasimi'),
+          trailing: motherTongue == 'qu' ? const Icon(Icons.check) : null,
+          onTap: () => changeMotherTongue('qu'),
+        ),
+        const SizedBox(height: 16),
+        Text(
+          text('Idioma de la aplicación', 'Aplicacionpa simin'),
+          style: Theme.of(context).textTheme.titleMedium,
+        ),
+        ListTile(
+          title: const Text('Español'),
+          trailing: !quechua ? const Icon(Icons.check) : null,
+          onTap: () => changeDisplayLanguage('es'),
+        ),
+        ListTile(
+          title: const Text('Quechua'),
+          trailing: quechua ? const Icon(Icons.check) : null,
+          onTap: () => changeDisplayLanguage('qu'),
+        ),
+        const SizedBox(height: 12),
+        Text(
+          text(
+            'Cambiar el idioma de la app no cambia la lengua materna.',
+            'Aplicacionpa siminta tikrayqa ñawpaq simita mana tikranchu.',
+          ),
+        ),
+      ],
     ),
   );
 }
@@ -784,6 +936,7 @@ class HomePage extends StatelessWidget {
     required this.changeGrade,
     required this.saveName,
     required this.manageProfiles,
+    required this.openSettings,
     required this.route,
     required this.tutor,
     required this.reading,
@@ -801,6 +954,7 @@ class HomePage extends StatelessWidget {
   final ValueChanged<int> changeGrade;
   final ValueChanged<String> saveName;
   final VoidCallback manageProfiles;
+  final VoidCallback openSettings;
   final VoidCallback route, tutor, reading, offlinePackage, pending;
 
   Future<void> editName(BuildContext context) async {
@@ -923,8 +1077,12 @@ class HomePage extends StatelessWidget {
                       const SizedBox(height: 3),
                       Text(
                         text(
-                          'Parada ${completed.clamp(0, 12) + 1} / 13 • avanza',
-                          '13manta ${completed.clamp(0, 12) + 1} • ñawpaqman puriy',
+                          grade == 1 || grade == 6
+                              ? '$completed clases completadas'
+                              : 'En preparación',
+                          grade == 1 || grade == 6
+                              ? '$completed yachaykuna tukusqa'
+                              : 'Wakichispa kachkan',
                         ),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -935,7 +1093,7 @@ class HomePage extends StatelessWidget {
                       ),
                       const SizedBox(height: 8),
                       LinearProgressIndicator(
-                        value: completed / 13,
+                        value: completed / 144,
                         color: Colors.white,
                         backgroundColor: Color(0x55FFFFFF),
                       ),
@@ -979,8 +1137,8 @@ class HomePage extends StatelessWidget {
                       ),
                       Text(
                         text(
-                          '$completedAll / 78 paradas (1.º–6.º)',
-                          '$completedAll / 78 samanakuna (1.º–6.º)',
+                          '$completedAll clases completadas (1.º y 6.º)',
+                          '$completedAll yachaykuna tukusqa (1.º, 6.º)',
                         ),
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
@@ -1070,7 +1228,9 @@ class HomePage extends StatelessWidget {
                               style: const TextStyle(color: Colors.white),
                             ),
                             Text(
-                              '${gradeProgress[index + 1] ?? 0}/13',
+                              index == 0 || index == 5
+                                  ? '${gradeProgress[index + 1] ?? 0} ✓'
+                                  : '…',
                               style: const TextStyle(
                                 fontSize: 10,
                                 color: Colors.white,
@@ -1138,6 +1298,11 @@ class HomePage extends StatelessWidget {
         Icons.download_done,
         text('Paquete offline', 'Mana internetwan apana'),
         offlinePackage,
+      ),
+      _Link(
+        Icons.settings_outlined,
+        text('Ajustes', 'Allichaykuna'),
+        openSettings,
       ),
     ],
   );
@@ -1214,6 +1379,7 @@ class RoutePage extends StatefulWidget {
   const RoutePage({
     super.key,
     required this.text,
+    required this.showSpanishSecondLanguage,
     required this.grade,
     required this.completed,
     required this.stars,
@@ -1222,6 +1388,7 @@ class RoutePage extends StatefulWidget {
     required this.openBonus,
   });
   final LocalText text;
+  final bool showSpanishSecondLanguage;
   final int grade;
   final int completed;
   final int stars;
@@ -1404,6 +1571,33 @@ class _RoutePageState extends State<RoutePage> {
                 backgroundColor: const Color(0xFF183327),
               ),
             ),
+            if (widget.showSpanishSecondLanguage) ...[
+              const SizedBox(height: 8),
+              Card(
+                color: const Color(0xFFEDE9FE),
+                child: ListTile(
+                  dense: true,
+                  leading: const Icon(
+                    Icons.translate,
+                    color: Color(0xFF6D28D9),
+                  ),
+                  title: Text(
+                    text(
+                      'Castellano como segunda lengua',
+                      'Castellano iskay kaq simi',
+                    ),
+                    style: const TextStyle(color: Color(0xFF4C1D95)),
+                  ),
+                  subtitle: Text(
+                    text(
+                      'Activada · actividades en preparación',
+                      'Kichasqa · llamkaykuna wakichisqa',
+                    ),
+                    style: const TextStyle(color: Color(0xFF5B21B6)),
+                  ),
+                ),
+              ),
+            ],
             if (completed < 12 && (completed % 3) == 2) ...[
               const SizedBox(height: 10),
               Container(
@@ -1647,45 +1841,30 @@ class LessonPage extends StatefulWidget {
     required this.text,
     required this.node,
     required this.bank,
-    this.initialCurrent = 0,
-    this.initialCorrect = 0,
-    this.onProgress,
   });
 
   final LocalText text;
   final RouteNode node;
   final Future<CurriculumBank> bank;
 
-  /// Pregunta y aciertos con los que el estudiante dejo esta parada.
-  final int initialCurrent;
-  final int initialCorrect;
-
-  /// Avisa del avance tras cada paso, para no perderlo al salir.
-  final void Function(int current, int correct)? onProgress;
-
   @override
   State<LessonPage> createState() => _LessonPageState();
 }
 
 class _LessonPageState extends State<LessonPage> {
-  late int current = widget.initialCurrent;
+  int current = 0;
   int? selected;
   bool revealed = false;
   bool finished = false;
-  late int correct = widget.initialCorrect;
+  int correct = 0;
 
-  void report() => widget.onProgress?.call(current, correct);
-
-  void reset() {
-    setState(() {
-      current = 0;
-      selected = null;
-      revealed = false;
-      finished = false;
-      correct = 0;
-    });
-    report();
-  }
+  void reset() => setState(() {
+    current = 0;
+    selected = null;
+    revealed = false;
+    finished = false;
+    correct = 0;
+  });
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -1717,8 +1896,6 @@ class _LessonPageState extends State<LessonPage> {
             ),
           );
         }
-        if (current > questions.length) current = questions.length;
-        final atSummary = finished || current >= questions.length;
         final required = (questions.length - (widget.node.isFinal ? 2 : 1))
             .clamp(1, questions.length);
         final passed = correct >= required;
@@ -1734,7 +1911,7 @@ class _LessonPageState extends State<LessonPage> {
               ? 2
               : 1,
         );
-        if (atSummary) {
+        if (finished) {
           return ListView(
             padding: const EdgeInsets.all(20),
             children: [
@@ -1848,22 +2025,18 @@ class _LessonPageState extends State<LessonPage> {
             FilledButton(
               onPressed: selected == null
                   ? null
-                  : () {
-                      setState(() {
-                        if (!revealed) {
-                          if (selected == question.correctIndex) correct++;
-                          revealed = true;
-                        } else if (current + 1 >= questions.length) {
-                          current = questions.length;
-                          finished = true;
-                        } else {
-                          current++;
-                          selected = null;
-                          revealed = false;
-                        }
-                      });
-                      report();
-                    },
+                  : () => setState(() {
+                      if (!revealed) {
+                        if (selected == question.correctIndex) correct++;
+                        revealed = true;
+                      } else if (current + 1 == questions.length) {
+                        finished = true;
+                      } else {
+                        current++;
+                        selected = null;
+                        revealed = false;
+                      }
+                    }),
               child: Text(
                 revealed
                     ? current + 1 == questions.length
@@ -2136,6 +2309,7 @@ class TutorPage extends StatefulWidget {
     required this.messages,
     required this.onMessage,
     required this.onClearChat,
+    this.profileId = 'default',
     required this.openModelSetup,
     required this.voiceEnabled,
     this.school,
@@ -2146,6 +2320,7 @@ class TutorPage extends StatefulWidget {
   final List<(String, String)> messages;
   final ValueChanged<(String, String)> onMessage;
   final VoidCallback onClearChat;
+  final String profileId;
   final VoidCallback openModelSetup;
   final bool voiceEnabled;
 
@@ -2157,6 +2332,14 @@ class _TutorPageState extends State<TutorPage> {
   final input = TextEditingController();
   final messagesScroll = ScrollController();
   String subject = 'Matemática';
+  static int nextConversation = 0;
+  late String conversationId;
+
+  void startConversation() {
+    conversationId =
+        '${widget.profileId}:${DateTime.now().microsecondsSinceEpoch}:${nextConversation++}';
+  }
+
   bool working = false;
   String? error;
   bool? modelUsed;
@@ -2185,6 +2368,7 @@ class _TutorPageState extends State<TutorPage> {
   @override
   void initState() {
     super.initState();
+    startConversation();
     refreshModelStatus();
     if (widget.messages.isNotEmpty) scrollToLatest();
   }
@@ -2214,6 +2398,7 @@ class _TutorPageState extends State<TutorPage> {
         school: school,
         subject: subject,
         question: question,
+        conversationId: conversationId,
       );
       if (!mounted) return;
       setState(() {
@@ -2274,6 +2459,7 @@ class _TutorPageState extends State<TutorPage> {
                     ? null
                     : () {
                         widget.onClearChat();
+                        startConversation();
                         setState(() {
                           modelUsed = null;
                           error = null;
@@ -2316,12 +2502,16 @@ class _TutorPageState extends State<TutorPage> {
                       widget.text(
                         modelUsed == true
                             ? 'Esta respuesta vino de Gemma local.'
+                            : modelUsed == false
+                            ? 'Respuesta básica sin IA.'
                             : modelStatus?['present'] == true &&
                                   modelStatus?['supported'] == true
                             ? 'El modelo se comprobará al enviar una pregunta.'
                             : 'Carga Gemma para respuestas de IA.',
                         modelUsed == true
                             ? 'Kay kutichiyqa kaypi Gemmamanta hamun.'
+                            : modelUsed == false
+                            ? 'Kay kutichiyqa mana Gemmawan ruwasqachu.'
                             : modelStatus?['present'] == true &&
                                   modelStatus?['supported'] == true
                             ? 'Tapukuyta apachispa modelo qhawasqa kanqa.'
@@ -2742,9 +2932,8 @@ class _ChallengesPageState extends State<ChallengesPage> {
                             '¡Terminaste esta práctica!',
                             '¡Kay yachayta tukurqanki!',
                           ),
-                          style: Theme.of(
-                            context,
-                          ).textTheme.headlineSmall?.copyWith(color: mint),
+                          style: Theme.of(context).textTheme.headlineSmall
+                              ?.copyWith(color: mint),
                         ),
                       ),
                     ],
@@ -2760,7 +2949,10 @@ class _ChallengesPageState extends State<ChallengesPage> {
                   FilledButton(
                     onPressed: resetQuestions,
                     child: Text(
-                      widget.text('Repasar estas preguntas', 'Wakmanta yachay'),
+                      widget.text(
+                        'Repasar estas preguntas',
+                        'Wakmanta yachay',
+                      ),
                     ),
                   ),
                   const SizedBox(height: 10),

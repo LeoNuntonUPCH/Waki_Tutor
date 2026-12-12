@@ -106,6 +106,17 @@ object SummaryOutputParser {
 internal fun cleanLine(line: String): String =
     line.replace("**", "").replace("__", "").replace("`", "").trim()
 
+/** Keep one closing question without truncating an opening question. */
+fun keepSingleQuestion(text: String): String {
+    if (text.count { it == '?' } < 2) return text
+    val idx = text.indexOf('?')
+    if (idx < MIN_CHARS_BEFORE_QUESTION) return text
+    return text.substring(0, idx + 1).trimEnd()
+}
+
+/** An early question mark usually belongs to the echoed student question. */
+private const val MIN_CHARS_BEFORE_QUESTION = 60
+
 private val WORD_RE = Regex("\\S+")
 private val HEADER_MD_RE = Regex("^\\s*#{1,6}\\s*")
 private val BULLET_MD_RE = Regex("^(\\s*)[*-]\\s+")
@@ -182,23 +193,3 @@ fun cleanModelText(raw: String): String =
             .replace(HEADER_MD_RE, "")
         BULLET_MD_RE.replace(l) { m -> "${m.groupValues[1]}• " }
     }.replace(MULTI_NEWLINE_RE, "\n\n")
-
-/**
- * Deja una sola pregunta al final de la respuesta del Tutor.
- *
- * Gemma 3 1B agrega preguntas extra que cambian de tema ("¿Quieres saber más sobre...?")
- * aunque el prompt se lo prohíba de forma explícita; medido en Gemma 3 1B el 12/12/2026.
- * El corte es determinista y no depende de que el modelo obedezca.
- *
- * No corta si el único "?" aparece al inicio (el modelo a veces repite la pregunta del
- * estudiante antes de responder) ni si solo hay una pregunta.
- */
-fun keepSingleQuestion(text: String): String {
-    if (text.count { it == '?' } < 2) return text
-    val idx = text.indexOf('?')
-    if (idx < MIN_CHARS_BEFORE_QUESTION) return text
-    return text.substring(0, idx + 1).trimEnd()
-}
-
-/** Antes de este punto un "?" suele ser la pregunta del estudiante repetida, no la de cierre. */
-private const val MIN_CHARS_BEFORE_QUESTION = 60
