@@ -11,114 +11,162 @@
 
 ---
 
-> **Migración en curso (fase 1):** `flutter_module/` está integrado en este proyecto original. El APK debug declara `FlutterPreviewActivity` como lanzador Flutter y se instaló y abrió desde el lanzador en Z2462N el 12/12/2026. La actividad Kotlin sigue disponible para comparar diseño y funciones. Tutor y Lecturas usan el puente Kotlin con respaldo local comprobado; la inferencia Gemma real y la equivalencia visual completa siguen pendientes. Ver `ESTADO_IMPLEMENTACION.md` y `TRASPASO_WASITUTOR.md` entregados junto al proyecto.
-
 ## ¿Qué es?
 
-En muchas escuelas rurales del Perú no hay internet. **WasiTutor** lleva un tutor con inteligencia artificial
-**dentro del teléfono**: el modelo **Gemma** corre localmente con Google AI Edge (MediaPipe), así que
-explica, crea ejercicios y resume lecturas sin conexión.
+En muchas escuelas rurales del Perú no hay internet. **WasiTutor** lleva un tutor con inteligencia
+artificial **dentro del teléfono**: el modelo **Gemma 3** corre localmente con Google AI Edge
+(MediaPipe), así que explica, crea ejercicios y resume lecturas **sin conexión**.
 
-WasiTutor adapta sus ejemplos a la escuela del estudiante (distrito, región y lengua originaria) usando un
-conjunto de datos de escuelas rurales basado en Datos Abiertos del MINEDU.
+La app adapta sus ejemplos a la escuela del estudiante (distrito, región y lengua originaria) y
+funciona en **español o quechua**.
 
-## Funcionalidades
+No reemplaza al docente: lo acompaña.
+
+## Qué hace cada pestaña
 
 | Pestaña | Qué hace |
 |---|---|
-| **Inicio** | Registras el nombre del estudiante, ves el panel de avance offline (`1°–6°`, estrellas, precisión y racha), eliges tu escuela rural y abres *Lecturas*. |
-| **Ruta** | Camino andino animado de **1° a 6° de primaria** con **13 paradas por grado** organizadas en tramos por curso (**Matemática → Ciencia → Comunicación → Personal Social → Desafío Final**, cada curso de Fácil → Media → Difícil) y un **Nuevo Reto** fuera de la ruta que siempre sube la dificultad respecto a donde llegó el estudiante. |
-| **Tutor** | Preguntas a Kawsay y responde en vivo con ejemplos de tu comunidad. Puede leer la respuesta en voz alta. |
-| **Retos** | Práctica separada por **curso**, **grado (1°–6°)** y **dificultad (Fácil / Media / Difícil)** con avisos al entrar a preguntas difíciles. |
+| **Inicio** | Perfil del estudiante, panel de avance (1.º–6.º, estrellas, aciertos y racha), elección de escuela, acceso a *Lecturas* y al *Cerebro de Kawsay*. |
+| **Ruta** | Camino andino de 1.º a 6.º con 13 paradas por grado (Matemática → Ciencia → Comunicación → Personal Social → Desafío Final) y un *Nuevo reto* de práctica extra. |
+| **Tutor** | Preguntas a Kawsay y responde con el modelo local, usando ejemplos de tu comunidad. Puede leer la respuesta en voz alta. |
+| **Retos** | Práctica por curso, grado y dificultad, con corrección y explicación. |
 
-La interfaz se puede usar en **español o quechua** (botón ES/QU arriba; textos en `ui/i18n/KawsayStrings.kt`).
+Cada niño puede tener su **perfil propio**, con progreso separado, pidiendo únicamente su nombre.
 
-Si el teléfono no tiene el modelo, la app **sigue funcionando** con lecciones y preguntas guardadas (modo básico).
+**Sin el modelo la app sigue siendo útil:** la Ruta, los Retos y las Lecturas funcionan con contenido
+guardado en el teléfono. La app siempre indica si una respuesta vino de Gemma o del modo básico.
+
+---
+
+# Instalación
+
+Hay dos caminos: **usar la app** (no necesitas programar) o **compilarla** desde el código.
+
+## A. Instalar la app en un teléfono
+
+**Requisitos:** Android 9 (API 28) o superior, y unos 1,2 GB libres si quieres el Tutor con IA.
+
+### Paso 1 · Instalar el APK
+
+1. Copia `WasiTutor.apk` al teléfono (cable USB, Google Drive o WhatsApp como documento).
+2. Ábrelo desde la app **Archivos**, en la carpeta *Descargas*.
+3. Android pedirá permiso para **instalar apps de origen desconocido**: actívalo para el explorador
+   de archivos o el navegador que estés usando.
+4. Pulsa **Instalar**.
+
+Ya puedes usar Inicio, Ruta, Retos y Lecturas. El Tutor dirá que está en *modo básico* hasta que
+cargues el modelo.
+
+### Paso 2 · Cargar el cerebro de Kawsay (opcional, solo para el Tutor con IA)
+
+El modelo **no viene dentro de la app**: pesa unos 528 MB y tiene su propia licencia.
+
+1. Descarga `gemma3-1b-it-int4.task` desde
+   [Hugging Face – litert-community/Gemma3-1B-IT](https://huggingface.co/litert-community/Gemma3-1B-IT).
+   Necesitas una cuenta y aceptar los **Términos de uso de Gemma**. Usa Wi-Fi.
+2. Abre WasiTutor → **Inicio → Cerebro de Kawsay → Cargar modelo (.task)**.
+3. Selecciona el archivo desde *Descargas*. La app lo copia a su almacenamiento interno.
+4. Cuando termine, borra el archivo de *Descargas* para recuperar espacio.
+
+Listo: el Tutor ya responde con Gemma, **sin internet**. Puedes comprobarlo activando el modo avión.
+
+> **Alternativa por USB (para instalar en varios teléfonos):**
+> ```bash
+> adb shell mkdir -p /data/local/tmp/llm
+> adb push gemma3-1b-it-int4.task /data/local/tmp/llm/
+> ```
+> La app detecta el modelo en esa ruta automáticamente.
+
+## B. Compilar desde el código
+
+**Requisitos:** Android Studio (Ladybug o más nuevo), JDK 21 y **Flutter 3.35.7**.
+
+> Flutter 3.36 y posteriores exigen Gradle 9, incompatible con el conjunto de herramientas Android
+> de este proyecto (AGP 8.7.3 / Gradle 8.9). Usa 3.35.7 o fija esa versión con `fvm`.
+
+```bash
+# 1. Generar el host Android del módulo Flutter (no viene en el repositorio)
+cd flutter_module
+flutter pub get
+
+# 2. Compilar e instalar
+cd ..
+./gradlew :app:assembleDebug      # en Windows: .\gradlew.bat
+./gradlew :app:installDebug
+```
+
+Android Studio: abre la carpeta **`Waki_Tutor`** (no la carpeta que la contiene) y espera el
+*Gradle Sync*. `local.properties` se genera solo.
+
+### Pruebas
+
+```bash
+./gradlew :app:testDebugUnitTest          # pruebas Kotlin
+cd flutter_module && flutter analyze && flutter test   # análisis y pruebas Flutter
+```
+
+---
 
 ## Tecnologías
 
-- Kotlin · Jetpack Compose (Material 3) · Navigation type-safe
-- Arquitectura limpia (data / domain / ui) + MVVM · Hilt
-- Room con búsqueda de texto completo (FTS4) y base de datos precargada
-- Google AI Edge – MediaPipe `tasks-genai` con **Gemma 3 1B (INT4)**
+- **Flutter** (interfaz) sobre host **Android nativo**, con puente Kotlin para capacidades del sistema
+- **Google AI Edge – MediaPipe** `tasks-genai` con **Gemma 3 1B (INT4)**
+- Kotlin · Jetpack Compose (referencia visual durante la migración) · Hilt
+- **Room** con búsqueda de texto completo (FTS4) y base de datos precargada
 - Text-to-Speech nativo de Android (voz sin internet)
-- Splash screen de AndroidX + pantalla de carga animada con la llama
+
+**Sin permiso de INTERNET en el manifiesto**: la app no puede conectarse aunque quisiera.
 
 ## Estructura
 
 ```
 app/src/main/
 ├── assets/
+│   ├── curriculum/ruta_primaria.json     # 144 preguntas de la Ruta (1.º–6.º, 4 áreas)
 │   ├── datasets/minedu_brecha_rural.db   # escuelas rurales (precargada en Room)
+│   ├── diccionario/quechua_es.tsv        # diccionario español ↔ quechua sureño
+│   ├── biblioteca/fichas.json            # fichas de lectura
 │   └── prompts/                          # instrucciones para Gemma (editables sin tocar código)
-│       ├── tutor_pedagogico_es.txt
-│       ├── ejercicios_es.txt
-│       └── resumen_es.txt
-│   ├── curriculum/ruta_primaria.json     # 144 preguntas de la Ruta (1° a 6°, 4 áreas)
-│   └── diccionario/quechua_es.tsv        # diccionario español ↔ quechua sureño
-├── java/pe/kawsayedge/app/
-│   ├── core/          # DI (Hilt) y voz (TTS)
-│   ├── data/
-│   │   ├── ai/        # GemmaInferenceEngine (una sola instancia), ModelStorageManager
-│   │   ├── learning/  # contenido de la Ruta y diccionario (assets) y progreso guardado
-│   │   ├── local/     # Room: entidades, DAOs, base de datos
-│   │   └── repository/
-│   ├── domain/
-│   │   ├── model/     # modelos de dominio
-│   │   ├── parser/    # convierte la salida de Gemma en preguntas y resúmenes (con tests)
-│   │   ├── route/     # reglas de la Ruta: paradas, preguntas, aprobar y estrellas (con tests)
-│   │   ├── translator/# búsqueda en el diccionario quechua (con tests)
-│   │   └── usecase/   # Tutor, Retos, Lecturas, Escuelas
-│   └── ui/            # pantallas Compose, componentes, tema, ViewModel, mascota animada
-└── res/               # ícono adaptable de la llama, tema y splash
+└── java/pe/kawsayedge/app/
+    ├── data/       # IA local (Gemma), Room, contenido y progreso
+    ├── domain/     # modelos, parsers, reglas de la Ruta, diccionario, casos de uso
+    └── ui/         # puente Flutter, pantallas Compose de referencia, tema y mascota
+
+flutter_module/lib/                        # interfaz principal (Flutter)
+docs/handoff/                              # estado de implementación y plan de mejoras
 ```
 
-## Cómo ejecutarlo
+## Personalizar el contenido
 
-1. Abre la carpeta del proyecto en **Android Studio** (Ladybug o más nuevo) y espera el *Gradle Sync*.
-2. Conecta un teléfono Android 9+ (API 28) con depuración USB y pulsa **Run**.
-3. *(Recomendado)* Copia el modelo Gemma al teléfono. El modelo **no viene en el repositorio**
-   (pesa ~550 MB y tiene su propia licencia). Descárgalo de
-   [Hugging Face – litert-community/Gemma3-1B-IT](https://huggingface.co/litert-community/Gemma3-1B-IT)
-   (`gemma3-1b-it-int4.task`) aceptando los términos de uso de Gemma, y luego:
+- **Instrucciones del Tutor:** `app/src/main/assets/prompts/*.txt`, texto plano.
+  Variables: `{{COLEGIO}}`, `{{DISTRITO}}`, `{{DEPARTAMENTO}}`, `{{NIVEL}}`, `{{LENGUA}}`.
+  Si cambias el formato de respuesta, actualiza también `domain/parser/GemmaOutputParsers.kt` y sus
+  pruebas.
+- **Preguntas de la Ruta:** `assets/curriculum/ruta_primaria.json` (`p` pregunta, `o` opciones,
+  `r` índice correcto, `e` explicación). `LearningContentTest` valida el archivo.
+- **Diccionario quechua:** `assets/diccionario/quechua_es.tsv`.
 
-   ```powershell
-   adb shell mkdir -p /data/local/tmp/llm
-   adb push gemma3-1b-it-int4.task /data/local/tmp/llm/
-   ```
+## Estado del proyecto
 
-   También puedes cargarlo desde la app: **Inicio → Cerebro de Kawsay → Cargar modelo (.task)**.
+- **Comprobado en dispositivo:** instalación, arranque, Ruta con lecciones locales, Retos, Lecturas,
+  perfiles con progreso separado, persistencia, y **respuestas reales de Gemma 3 1B en el teléfono**.
+- **En curso:** equivalencia visual completa entre la interfaz Flutter y la referencia Compose.
+- **Pendiente:** contenido curricular validado por grado y área, revisión del quechua por hablantes
+  nativos, y voz en quechua (hoy la lectura en voz alta es en español).
 
-### Tests
+El detalle, con fechas y evidencia, está en [`docs/handoff/ESTADO_IMPLEMENTACION.md`](docs/handoff/ESTADO_IMPLEMENTACION.md).
 
-```bash
-./gradlew testDebugUnitTest
-```
+Los datos de escuelas incluidos son **ocho ejemplos** con la estructura de los Datos Abiertos del
+MINEDU (ESCALE); no constituyen un padrón completo.
 
-> El proyecto no incluye todavía `gradlew` / `gradle-wrapper.jar`. Android Studio funciona igual.
-> Para generarlos, con Gradle instalado: `gradle wrapper --gradle-version 8.9`.
-
-## Personalizar a Kawsay
-
-Las instrucciones que recibe Gemma están en `app/src/main/assets/prompts/`. Puedes cambiarlas sin tocar
-código. Variables disponibles: `{{COLEGIO}}`, `{{DISTRITO}}`, `{{DEPARTAMENTO}}`, `{{NIVEL}}`, `{{LENGUA}}`
-(y en Retos `{{MATERIA}}`, `{{CANTIDAD}}`; en Lecturas `{{TITULO}}`, `{{TEXTO}}`).
-Si cambias el formato de respuesta, actualiza también `domain/parser/GemmaOutputParsers.kt` y sus tests.
-
-## Contenido educativo
-
-- **Ruta**: edita `assets/curriculum/ruta_primaria.json`. Cada grado tiene 6 preguntas por área
-  (`p` pregunta, `o` opciones, `r` índice de la correcta, `e` explicación). `LearningContentTest` valida el archivo.
-- **Diccionario**: edita `assets/diccionario/quechua_es.tsv` (columnas `es`, `qu`, `categoria`).
-  Usa quechua sureño (Cusco-Collao); conviene que un docente bilingüe lo revise para cada comunidad.
-- **Interfaz en quechua**: edita `ui/i18n/KawsayStrings.kt` (`QuechuaStrings`). Conviene que un docente EIB la revise.
-
-## Datos
-
-`minedu_brecha_rural.db` contiene por ahora **8 escuelas de ejemplo** con la estructura de los Datos Abiertos
-del MINEDU (ESCALE). Para usar datos reales, reemplaza el archivo manteniendo el mismo esquema.
+---
 
 ## Licencia
 
-Código bajo licencia [MIT](LICENSE). El modelo Gemma se distribuye aparte bajo los
-[Términos de uso de Gemma](https://ai.google.dev/gemma/terms).
+Código bajo licencia [MIT](LICENSE) — ver el archivo `LICENSE` para el texto completo.
+
+El modelo **Gemma** no forma parte de este repositorio y se distribuye por separado bajo los
+[Términos de uso de Gemma](https://ai.google.dev/gemma/terms). Si compartes el archivo del modelo,
+debes acompañarlo de esos términos.
+
+La tipografía **Nunito** se incluye bajo la [SIL Open Font License](docs/fonts/Nunito-OFL.txt).
