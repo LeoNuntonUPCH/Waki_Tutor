@@ -1,1 +1,2442 @@
-[]
+[
+  {
+    "title": "Soy una persona valiosa",
+    "objective": "Reconocer el propio valor como persona y el de los demás.",
+    "explanation": "Cada persona vale por lo que es, no por lo que tiene. En la enseñanza cristiana, cada persona es querida por Dios. Por eso nadie debe ser humillado ni tratado como menos.",
+    "example": "Ana no tiene zapatos nuevos, pero vale igual que cualquier compañero del aula.",
+    "guidedPractice": "Di una cualidad buena que tienes y una de un compañero.",
+    "learned": "Ahora reconozco que yo valgo y que los demás también.",
+    "id": "g1.religion.es.identity.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, , primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Una persona vale por…",
+        "options": [
+          "lo que es",
+          "lo que tiene",
+          "su ropa",
+          "su dinero"
+        ],
+        "correctIndex": 0,
+        "explanation": "El valor no depende de las cosas."
+      },
+      {
+        "prompt": "Si un compañero no tiene útiles nuevos…",
+        "options": [
+          "vale igual que los demás",
+          "vale menos",
+          "no debe jugar",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Su valor es el mismo."
+      },
+      {
+        "prompt": "Humillar a alguien es…",
+        "options": [
+          "faltar a su dignidad",
+          "una broma sana",
+          "necesario",
+          "divertido"
+        ],
+        "correctIndex": 0,
+        "explanation": "Daña su dignidad."
+      },
+      {
+        "prompt": "En la enseñanza cristiana, cada persona es…",
+        "options": [
+          "querida por Dios",
+          "ignorada",
+          "un objeto",
+          "un número"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es amada por Dios."
+      },
+      {
+        "prompt": "Reconocer mi valor me ayuda a…",
+        "options": [
+          "cuidarme y respetarme",
+          "creerme superior",
+          "despreciar a otros",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "A cuidarme y respetarme."
+      },
+      {
+        "prompt": "Si alguien se burla de mi forma de hablar…",
+        "options": [
+          "puedo contarlo a un adulto",
+          "debo callarme siempre",
+          "tengo que cambiar de idioma",
+          "debo burlarme también"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contarlo a un adulto."
+      },
+      {
+        "prompt": "Hablar quechua o castellano…",
+        "options": [
+          "no hace a nadie mejor ni peor",
+          "hace mejor a uno",
+          "es motivo de burla",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ninguna lengua da más valor."
+      },
+      {
+        "prompt": "Las personas con discapacidad…",
+        "options": [
+          "tienen la misma dignidad",
+          "valen menos",
+          "no deben estudiar",
+          "no participan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tienen la misma dignidad."
+      },
+      {
+        "prompt": "Cuidar mi cuerpo es parte de…",
+        "options": [
+          "respetar mi propia dignidad",
+          "presumir",
+          "nada",
+          "obedecer solamente"
+        ],
+        "correctIndex": 0,
+        "explanation": "Respetar la propia dignidad."
+      },
+      {
+        "prompt": "Si yo valgo, los demás…",
+        "options": [
+          "también valen",
+          "valen menos",
+          "no importan",
+          "deben servirme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Todos valen igual."
+      }
+    ]
+  },
+  {
+    "title": "Mis dones y mis límites",
+    "objective": "Reconocer dones propios y aceptar los límites con serenidad.",
+    "explanation": "Todos tenemos dones: cantar, correr, ayudar, escuchar. También tenemos límites: cosas que aún no podemos. Reconocer ambos nos ayuda a crecer sin creernos más ni menos que nadie.",
+    "example": "Teo canta bien pero todavía no lee rápido: practica y pide ayuda.",
+    "guidedPractice": "Di un don tuyo y algo en lo que necesitas ayuda.",
+    "learned": "Ahora reconozco mis dones y acepto mis límites.",
+    "id": "g1.religion.es.identity.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, , primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Un don es…",
+        "options": [
+          "algo bueno que puedo hacer",
+          "un defecto",
+          "un castigo",
+          "un objeto"
+        ],
+        "correctIndex": 0,
+        "explanation": "Una capacidad buena."
+      },
+      {
+        "prompt": "Tener límites significa…",
+        "options": [
+          "que hay cosas que aún no puedo",
+          "que no sirvo",
+          "que soy malo",
+          "que no debo intentar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hay cosas que aún no podemos."
+      },
+      {
+        "prompt": "Si todavía no leo rápido…",
+        "options": [
+          "practico y pido ayuda",
+          "me rindo",
+          "me enojo con otros",
+          "digo que leer no sirve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Practicar y pedir ayuda."
+      },
+      {
+        "prompt": "Reconocer mis dones me ayuda a…",
+        "options": [
+          "servir a los demás",
+          "creerme superior",
+          "burlarme",
+          "esconderme"
+        ],
+        "correctIndex": 0,
+        "explanation": "A ponerlos al servicio de otros."
+      },
+      {
+        "prompt": "Un compañero tiene un don que yo no…",
+        "options": [
+          "puedo alegrarme por él",
+          "debo envidiarlo",
+          "debo quitárselo",
+          "debo burlarme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Alegrarse por el otro."
+      },
+      {
+        "prompt": "Pedir ayuda muestra…",
+        "options": [
+          "sabiduría",
+          "debilidad",
+          "pereza",
+          "miedo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es sensato pedir ayuda."
+      },
+      {
+        "prompt": "Escuchar bien a otros es…",
+        "options": [
+          "un don valioso",
+          "una pérdida de tiempo",
+          "innecesario",
+          "un defecto"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es un don valioso."
+      },
+      {
+        "prompt": "Si creo que no tengo ningún don…",
+        "options": [
+          "conviene preguntar a quienes me quieren",
+          "es verdad",
+          "debo rendirme",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Otros pueden ayudarte a verlos."
+      },
+      {
+        "prompt": "Los dones se desarrollan…",
+        "options": [
+          "con práctica",
+          "solos sin esfuerzo",
+          "nunca",
+          "con suerte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con práctica."
+      },
+      {
+        "prompt": "Aceptar mis límites es…",
+        "options": [
+          "ser honesto conmigo",
+          "rendirme",
+          "fracasar",
+          "mentir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es honestidad, no rendición."
+      }
+    ]
+  },
+  {
+    "title": "Cuido la creación",
+    "objective": "Reconocer el cuidado de la naturaleza como responsabilidad.",
+    "explanation": "La enseñanza religiosa nos invita a cuidar la creación: el agua, los cerros, las plantas y los animales. Cuidar lo creado es también cuidar a las personas que viven de ello.",
+    "example": "Mario no bota basura al río porque de esa agua beben los animales y las familias de abajo.",
+    "guidedPractice": "Nombra una acción concreta con la que cuidarás la naturaleza esta semana.",
+    "learned": "Ahora sé que cuidar la creación es parte de mi responsabilidad.",
+    "id": "g1.religion.es.identity.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, , primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Cuidar la creación incluye…",
+        "options": [
+          "el agua, las plantas y los animales",
+          "solo mi casa",
+          "solo mi cuarto",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Toda la naturaleza."
+      },
+      {
+        "prompt": "Botar basura al río afecta a…",
+        "options": [
+          "las personas y animales que usan esa agua",
+          "nadie",
+          "solo a los peces grandes",
+          "solo a mí"
+        ],
+        "correctIndex": 0,
+        "explanation": "A quienes usan esa agua."
+      },
+      {
+        "prompt": "Cuidar la naturaleza es…",
+        "options": [
+          "una responsabilidad",
+          "un juego",
+          "cosa de grandes",
+          "imposible"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es responsabilidad de todos."
+      },
+      {
+        "prompt": "Sembrar un árbol es…",
+        "options": [
+          "cuidar la creación",
+          "perder tiempo",
+          "dañar el suelo",
+          "innecesario"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuida la creación."
+      },
+      {
+        "prompt": "Maltratar animales…",
+        "options": [
+          "va contra el cuidado de la creación",
+          "está permitido",
+          "es gracioso",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contradice ese cuidado."
+      },
+      {
+        "prompt": "Desperdiciar comida…",
+        "options": [
+          "desprecia el trabajo y los bienes recibidos",
+          "está bien",
+          "ahorra",
+          "no afecta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Desprecia lo recibido."
+      },
+      {
+        "prompt": "Cuidar el agua beneficia a…",
+        "options": [
+          "toda la comunidad",
+          "solo a mi familia",
+          "a nadie",
+          "solo a los animales"
+        ],
+        "correctIndex": 0,
+        "explanation": "A toda la comunidad."
+      },
+      {
+        "prompt": "Las faenas de limpieza del canal son…",
+        "options": [
+          "una forma comunitaria de cuidar la creación",
+          "una pérdida de tiempo",
+          "obligación de uno solo",
+          "innecesarias"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuidado comunitario."
+      },
+      {
+        "prompt": "Si veo a alguien contaminando…",
+        "options": [
+          "puedo avisar a un adulto",
+          "debo ayudarlo",
+          "debo callar siempre",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avisar a un adulto."
+      },
+      {
+        "prompt": "Cuidar la creación empieza…",
+        "options": [
+          "con acciones pequeñas de cada día",
+          "con grandes obras únicamente",
+          "cuando sea grande",
+          "nunca"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con acciones cotidianas."
+      }
+    ]
+  },
+  {
+    "title": "Perdonar y pedir perdón",
+    "objective": "Reconocer el valor del perdón en la convivencia.",
+    "explanation": "Cuando dañamos a alguien, pedir perdón y reparar el daño reconstruye la relación. Cuando nos dañan, perdonar libera el corazón, aunque no siempre sea rápido ni fácil.",
+    "example": "Teo rompió el lápiz de Ana sin querer: le pidió perdón y le prestó el suyo.",
+    "guidedPractice": "Piensa en algo por lo que podrías pedir perdón y en cómo repararlo.",
+    "learned": "Ahora sé que pedir perdón y perdonar reconstruyen la convivencia.",
+    "id": "g1.religion.es.identity.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, , primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Pedir perdón sirve para…",
+        "options": [
+          "reconstruir la relación",
+          "quedar mal",
+          "humillarse",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Restaura la relación."
+      },
+      {
+        "prompt": "Si rompo algo de un compañero, además de pedir perdón…",
+        "options": [
+          "trato de repararlo",
+          "lo olvido",
+          "lo niego",
+          "culpo a otro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se repara el daño."
+      },
+      {
+        "prompt": "Perdonar al que me dañó…",
+        "options": [
+          "libera mi corazón",
+          "es rendirse",
+          "es olvidar la justicia",
+          "es obligatorio al instante"
+        ],
+        "correctIndex": 0,
+        "explanation": "Libera el corazón."
+      },
+      {
+        "prompt": "Pedir perdón de verdad incluye…",
+        "options": [
+          "no repetir el daño",
+          "repetirlo igual",
+          "burlarse después",
+          "mentir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Incluye cambiar la conducta."
+      },
+      {
+        "prompt": "Si alguien me pide perdón y aún estoy dolido…",
+        "options": [
+          "puedo decirlo con respeto y tomarme tiempo",
+          "debo fingir que todo está bien",
+          "debo vengarme",
+          "debo gritar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se puede expresar y tomar tiempo."
+      },
+      {
+        "prompt": "El perdón NO significa…",
+        "options": [
+          "aceptar que me sigan dañando",
+          "soltar el rencor",
+          "volver a convivir",
+          "hablar del daño"
+        ],
+        "correctIndex": 0,
+        "explanation": "No es permitir más daño."
+      },
+      {
+        "prompt": "Si el daño es grave o se repite…",
+        "options": [
+          "debo contarlo a un adulto de confianza",
+          "debo callarlo",
+          "debo perdonar en silencio",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se busca ayuda de un adulto."
+      },
+      {
+        "prompt": "Guardar rencor mucho tiempo…",
+        "options": [
+          "hace daño a uno mismo",
+          "ayuda",
+          "es justo siempre",
+          "no afecta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hace daño a quien lo guarda."
+      },
+      {
+        "prompt": "Pedir perdón es señal de…",
+        "options": [
+          "valentía",
+          "debilidad",
+          "miedo",
+          "derrota"
+        ],
+        "correctIndex": 0,
+        "explanation": "Requiere valentía."
+      },
+      {
+        "prompt": "En la convivencia del aula, el perdón ayuda a…",
+        "options": [
+          "seguir siendo compañeros",
+          "perder amigos",
+          "pelear más",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mantiene la convivencia."
+      }
+    ]
+  },
+  {
+    "title": "Respeto a quien cree distinto",
+    "objective": "Reconocer que se debe respetar a quienes tienen otra fe o ninguna.",
+    "explanation": "En nuestra comunidad hay personas de distintas religiones y también personas que no profesan ninguna. Todas merecen respeto. Compartir mi fe nunca significa obligar o burlarse de otros.",
+    "example": "Rosa va a la iglesia los domingos y su vecina va a otro templo: siguen siendo amigas y se respetan.",
+    "guidedPractice": "Di una forma de mostrar respeto a alguien que cree distinto a ti.",
+    "learned": "Ahora sé respetar a quienes creen distinto que yo.",
+    "id": "g1.religion.es.identity.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, , primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "A quien cree distinto hay que…",
+        "options": [
+          "respetarlo",
+          "burlarse",
+          "excluirlo",
+          "obligarlo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Merece respeto."
+      },
+      {
+        "prompt": "Si mi vecina va a otro templo…",
+        "options": [
+          "puede seguir siendo mi amiga",
+          "no debo hablarle",
+          "debo cambiarla",
+          "debo burlarme"
+        ],
+        "correctIndex": 0,
+        "explanation": "El respeto permite la amistad."
+      },
+      {
+        "prompt": "Compartir mi fe significa…",
+        "options": [
+          "contarla sin obligar",
+          "forzar a otros",
+          "burlarse",
+          "esconderla siempre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contarla sin imponer."
+      },
+      {
+        "prompt": "Las personas que no profesan ninguna religión…",
+        "options": [
+          "también merecen respeto",
+          "valen menos",
+          "no cuentan",
+          "deben ser excluidas"
+        ],
+        "correctIndex": 0,
+        "explanation": "También merecen respeto."
+      },
+      {
+        "prompt": "Burlarse de la religión de otro es…",
+        "options": [
+          "una falta de respeto",
+          "una broma sana",
+          "necesario",
+          "divertido"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es falta de respeto."
+      },
+      {
+        "prompt": "En el aula, hablar de creencias…",
+        "options": [
+          "se hace con respeto mutuo",
+          "se prohíbe pelear al respecto",
+          "se evita siempre callando todo",
+          "da igual cómo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con respeto mutuo."
+      },
+      {
+        "prompt": "Si alguien me pregunta por mis creencias…",
+        "options": [
+          "puedo contarle con respeto",
+          "debo callarme",
+          "debo enojarme",
+          "debo exigirle que crea igual"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se puede contar con respeto."
+      },
+      {
+        "prompt": "Convivir con quien cree distinto…",
+        "options": [
+          "enriquece a la comunidad",
+          "la divide siempre",
+          "es imposible",
+          "está prohibido"
+        ],
+        "correctIndex": 0,
+        "explanation": "Enriquece la convivencia."
+      },
+      {
+        "prompt": "El respeto religioso también incluye…",
+        "options": [
+          "no dañar los lugares de culto de otros",
+          "destruirlos",
+          "ignorarlos",
+          "ocuparlos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Respetar sus espacios."
+      },
+      {
+        "prompt": "Lo común a todas las personas es…",
+        "options": [
+          "su dignidad",
+          "su religión",
+          "su idioma",
+          "su ropa"
+        ],
+        "correctIndex": 0,
+        "explanation": "La dignidad es común a todos."
+      }
+    ]
+  },
+  {
+    "title": "Chaniyuq runam kani",
+    "objective": "Kikin chaniyta, hukkunapa chaninta riqsiy.",
+    "explanation": "Sapa runaqa pi kasqanrayku chaniyuqmi, manam imayuq kasqanraykuchu. Cristiano yachachiypiqa sapa runaqa Diospa munasqanmi. Chayrayku manam pipas pisichasqa nitaq pisi hina qhawasqa kananchu.",
+    "example": "Anapa musuq zapaton mana kaptinpas, yachay wasipi mayqin masinpas hina chaniyuqmi.",
+    "guidedPractice": "Huk allin kaqniykita niy, huk masiykipa allin kaqninta niy.",
+    "learned": "Kunanqa ñuqa chaniyuq kasqayta, hukkunapas chaniyuq kasqankuta riqsini.",
+    "id": "g1.religion.qu.identity.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, , primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Huk runaqa chaniyuq…",
+        "options": [
+          "pi kasqanrayku",
+          "imayuq kasqanrayku",
+          "p'achanrayku",
+          "qullqinrayku"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaninqa manam imakunamantachu."
+      },
+      {
+        "prompt": "Masiypa musuq ruwanankuna mana kaptinqa…",
+        "options": [
+          "hukkuna hina chaniyuqmi",
+          "pisi chaniyuqmi",
+          "mana pukllananchu",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaninqa kikillanmi."
+      },
+      {
+        "prompt": "Pitapas pisichayqa…",
+        "options": [
+          "chanin kayninta pisichaymi",
+          "allin asikuymi",
+          "necesariomi",
+          "kusikuypaqmi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chanin kayninta waqllichin."
+      },
+      {
+        "prompt": "Cristiano yachachiypiqa sapa runaqa…",
+        "options": [
+          "Diospa munasqan",
+          "qunqasqa",
+          "huk ima",
+          "huk yupay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Diospa munasqanmi."
+      },
+      {
+        "prompt": "Chaniyta riqsiyqa yanapawan…",
+        "options": [
+          "kikiyta waqaychayta, respetayta",
+          "hukkunamanta aswan allin kayta yuyayta",
+          "hukkunata pisichayta",
+          "mana imapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kikiyta waqaychayta, respetayta."
+      },
+      {
+        "prompt": "Pipas rimayniymanta asipayaptin…",
+        "options": [
+          "hatun runaman willayta atini",
+          "wiñaypaq upallanay",
+          "simiyta tikranay",
+          "ñuqapas asipayanay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hatun runaman willay."
+      },
+      {
+        "prompt": "Qhichwa utaq castellano rimayqa…",
+        "options": [
+          "mana pitapas aswan allin nitaq pisi ruwanchu",
+          "hukta aswan allin ruwan",
+          "asipayanapaqmi",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mana ima simipas aswan chanita qunchu."
+      },
+      {
+        "prompt": "Mana hinalla atiyniyuq runakunaqa…",
+        "options": [
+          "kikin chanin kayniyuqmi",
+          "pisi chaniyuqmi",
+          "mana yachanankuchu",
+          "mana yaykunankuchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kikin chanin kayniyuqmi."
+      },
+      {
+        "prompt": "Kurkuyta waqaychayqa ñiqinmi…",
+        "options": [
+          "kikin chanin kayniyta respetaypa",
+          "hatunchakuypa",
+          "mana imapa",
+          "kasukuyllapa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kikin chanin kayta respetay."
+      },
+      {
+        "prompt": "Ñuqa chaniyuq kaptiy, hukkunapas…",
+        "options": [
+          "chaniyuqmi",
+          "pisi chaniyuqmi",
+          "mana chaniyuqchu",
+          "ñuqata servinankumi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llapanchikmi kikin chaniyuq."
+      }
+    ]
+  },
+  {
+    "title": "Quykunay, pisiyniykunay",
+    "objective": "Kikin quykunayta riqsiy, pisiyniykunata hawkalla chaskiy.",
+    "explanation": "Llapanchikpa quykunanchik kan: takiy, phaway, yanapay, uyariy. Pisiyninchikpas kan: manaraq atisqanchik imakuna. Iskayninta riqsiyqa wiñayta yanapawanchik, mana pimantapas aswan allin nitaq pisi kaspa.",
+    "example": "Teoqa allinta takin, manaraqtaq utqaylla ñawinchanchu: yachapakun, yanapaytapas mañakun.",
+    "guidedPractice": "Huk quykunaykita niy, imapi yanapayta munasqaykitapas niy.",
+    "learned": "Kunanqa quykunayta riqsini, pisiyniykunatapas chaskini.",
+    "id": "g1.religion.qu.identity.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, , primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Quykunaqa…",
+        "options": [
+          "ruwayta atisqay allin imam",
+          "pantaymi",
+          "muchuchiymi",
+          "huk imam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allin atiymi."
+      },
+      {
+        "prompt": "Pisiyniyuq kay niyta munan…",
+        "options": [
+          "manaraq atisqay imakuna kasqanta",
+          "mana valesqayta",
+          "mana allin kasqayta",
+          "mana ruwanayta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Manaraq atisqanchik imakuna kan."
+      },
+      {
+        "prompt": "Manaraq utqaylla ñawinchaptiy…",
+        "options": [
+          "yachapakuni, yanapayta mañakuni",
+          "saqini",
+          "hukkunawan phiñakuni",
+          "ñawinchay mana valenchu nini"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yachapakuy, yanapayta mañakuy."
+      },
+      {
+        "prompt": "Quykunayta riqsiyqa yanapawan…",
+        "options": [
+          "hukkunata yanapayta",
+          "hatunchakuyta",
+          "asipayayta",
+          "pakakuyta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hukkunata yanapanapaq."
+      },
+      {
+        "prompt": "Masiypa quykunan ñuqapa mana kaptin…",
+        "options": [
+          "paypaq kusikuyta atini",
+          "munapayanaymi",
+          "qichunaymi",
+          "asipayanaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paypaq kusikuy."
+      },
+      {
+        "prompt": "Yanapayta mañakuyqa rikuchin…",
+        "options": [
+          "yuyayniyuq kayta",
+          "pisi kallpata",
+          "qillakuyta",
+          "manchakuyta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yanapayta mañakuyqa allinmi."
+      },
+      {
+        "prompt": "Hukkunata allinta uyariyqa…",
+        "options": [
+          "chaniyuq quykunam",
+          "pacha usuchiymi",
+          "mana necesariochu",
+          "pantaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaniyuq quykunam."
+      },
+      {
+        "prompt": "Mana ima quykunayuq kasqayta yuyaptiy…",
+        "options": [
+          "munawaqkunata tapuy allinmi",
+          "cheqaqmi",
+          "saqinaymi",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hukkuna rikuchiwasunkiman."
+      },
+      {
+        "prompt": "Quykunakunaqa wiñanku…",
+        "options": [
+          "yachapakuywan",
+          "mana kallpachakuspa",
+          "mana haykappas",
+          "suertewan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yachapakuywan."
+      },
+      {
+        "prompt": "Pisiyniyta chaskiyqa…",
+        "options": [
+          "kikiywan cheqaq kaymi",
+          "saqiymi",
+          "urmaymi",
+          "llullakuymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cheqaq kaymi, manam saqiychu."
+      }
+    ]
+  },
+  {
+    "title": "Kamasqata waqaychani",
+    "objective": "Pachamamata waqaychay ruwananchik kasqanta riqsiy.",
+    "explanation": "Iñiy yachachiyqa kamasqata waqaychayta waqyawanchik: yakuta, urqukunata, yurakunata, uywakunata. Kamasqata waqaychayqa chaywan kawsaq runakunata waqaychaymi.",
+    "example": "Marioqa mayuman qupata mana wikch'unchu, chay yakumanta uywakuna, uray ayllukunapas upyasqanrayku.",
+    "guidedPractice": "Kay semanapi pachamamata waqaychanaykipaq huk ruwayta niy.",
+    "learned": "Kunanqa kamasqata waqaychay ruwanay kasqanta yachani.",
+    "id": "g1.religion.qu.identity.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, , primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Kamasqata waqaychayqa hap'in…",
+        "options": [
+          "yakuta, yurakunata, uywakunata",
+          "wasiyllata",
+          "cuartoyllata",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llapa pachamamata."
+      },
+      {
+        "prompt": "Mayuman qupa wikch'uyqa waqllichin…",
+        "options": [
+          "chay yakuwan kawsaq runakunata, uywakunata",
+          "mana pitapas",
+          "hatun challwakunallata",
+          "ñuqallata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chay yakuwan kawsaqkunata."
+      },
+      {
+        "prompt": "Pachamamata waqaychayqa…",
+        "options": [
+          "huk ruwananchikmi",
+          "pukllaymi",
+          "hatunkunapa ruwanan",
+          "mana atinam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llapanchikpa ruwananmi."
+      },
+      {
+        "prompt": "Sach'ata tarpuyqa…",
+        "options": [
+          "kamasqata waqaychaymi",
+          "pacha usuchiymi",
+          "allpa waqllichiymi",
+          "mana necesariochu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kamasqata waqaychan."
+      },
+      {
+        "prompt": "Uywakunata maqayqa…",
+        "options": [
+          "kamasqa waqaychaypa kontranpim",
+          "saqisqam",
+          "asikuypaqmi",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chay waqaychaypa kontranpim."
+      },
+      {
+        "prompt": "Mikhunata usuchiyqa…",
+        "options": [
+          "llamk'ayta, chaskisqanchikta pisichanmi",
+          "allinmi",
+          "waqaychaymi",
+          "mana waqllichinchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaskisqanchikta pisichan."
+      },
+      {
+        "prompt": "Yakuta waqaychayqa yanapan…",
+        "options": [
+          "llapa llaqtata",
+          "aylluyllata",
+          "mana pitapas",
+          "uywakunallata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llapa llaqtata."
+      },
+      {
+        "prompt": "Yarqa pichay faenakunaqa…",
+        "options": [
+          "llaqtantin kamasqata waqaychaymi",
+          "pacha usuchiymi",
+          "hukllapa ruwanan",
+          "mana necesariochu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llaqtantin waqaychaymi."
+      },
+      {
+        "prompt": "Pipas qhillichasqanta rikuspa…",
+        "options": [
+          "hatun runaman willayta atini",
+          "yanapanaymi",
+          "wiñaypaq upallanaymi",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hatun runaman willay."
+      },
+      {
+        "prompt": "Kamasqata waqaychayqa qallarin…",
+        "options": [
+          "sapa punchaw uchuy ruwaykunawan",
+          "hatun ruwaykunallawan",
+          "hatun kaptiy",
+          "mana haykappas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sapa punchaw ruwaykunawan."
+      }
+    ]
+  },
+  {
+    "title": "Pampachay, pampachayta mañakuy",
+    "objective": "Kuska kawsaypi pampachaypa chaninta riqsiy.",
+    "explanation": "Pitapas ñak'arichiptinchik, pampachayta mañakuy, waqllichisqata allichayqa masintin kayta hatarichin. Ñak'arichiwaptinchik, pampachayqa sunquta kacharin, mana wiñaypaq utqaylla nitaq facilchu kaptinpas.",
+    "example": "Teoqa mana munaspa Anapa lapizninta p'akirqa: pampachayta mañakurqa, lapiznintapas mañarqa.",
+    "guidedPractice": "Imamantachus pampachayta mañakunaykimanta yuyay, imaynatapas allichanaykimanta.",
+    "learned": "Kunanqa pampachay mañakuy, pampachaypas kuska kawsayta hatarichisqanta yachani.",
+    "id": "g1.religion.qu.identity.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, , primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Pampachayta mañakuyqa imapaqmi?",
+        "options": [
+          "masintin kayta hatarichinapaq",
+          "mana allin qhipanapaq",
+          "pisichakunapaq",
+          "mana imapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Masintin kayta allichan."
+      },
+      {
+        "prompt": "Masiypa imanta p'akispa, pampachay mañakuymanta hukpi…",
+        "options": [
+          "allichayta munani",
+          "qunqani",
+          "mana niy nini",
+          "hukta huchachani"
+        ],
+        "correctIndex": 0,
+        "explanation": "Waqllichisqa allichakun."
+      },
+      {
+        "prompt": "Ñak'arichiwaqniyta pampachayqa…",
+        "options": [
+          "sunquyta kacharin",
+          "saqiymi",
+          "chanin kayta qunqaymi",
+          "ratullapi ruwanam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sunquta kacharin."
+      },
+      {
+        "prompt": "Cheqaq pampachay mañakuyqa hap'in…",
+        "options": [
+          "ama kutimanta ñak'arichiyta",
+          "kaqllata kutipayta",
+          "qhipaman asipayayta",
+          "llullakuyta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwayninchikta tikray."
+      },
+      {
+        "prompt": "Pipas pampachayta mañakuptin, manaraq sunquy allin kaptin…",
+        "options": [
+          "respetowan niyta, pachata hap'iyta atini",
+          "llapan allinmi nispa llullakuy",
+          "kutichiy",
+          "qapariy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Willayta, pachata hap'iyta atinki."
+      },
+      {
+        "prompt": "Pampachayqa manam…",
+        "options": [
+          "kutimanta ñak'arichiwananta saqiychu",
+          "phiñakuyta kachariychu",
+          "kuska kawsayman kutiychu",
+          "ñak'ariymanta rimaychu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Manam aswan ñak'ariyta saqiychu."
+      },
+      {
+        "prompt": "Ñak'ariy hatun kaptin utaq kutipakuptin…",
+        "options": [
+          "confiasqa hatun runaman willanay",
+          "upallanaymi",
+          "ch'inllapi pampachanaymi",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hatun runamanta yanapay maskanchik."
+      },
+      {
+        "prompt": "Phiñakuyta unay hap'iyqa…",
+        "options": [
+          "kikinchikta waqllichin",
+          "yanapan",
+          "wiñaypaq chaninmi",
+          "mana waqllichinchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hap'iqta waqllichin."
+      },
+      {
+        "prompt": "Pampachayta mañakuyqa unanchanmi…",
+        "options": [
+          "qari sunqu kayta",
+          "pisi kallpa kayta",
+          "manchakuyta",
+          "atipasqa kayta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qari sunqu kaytam munan."
+      },
+      {
+        "prompt": "Yachay wasipa kuska kawsayninpi pampachayqa yanapan…",
+        "options": [
+          "masintin kayta qatiyta",
+          "masikunata chinkachiyta",
+          "aswan maqanakuyta",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kuska kawsayta hark'an."
+      }
+    ]
+  },
+  {
+    "title": "Hukniray iñiqta respetani",
+    "objective": "Huk iñiyniyuq utaq mana iñiyniyuq runakunata respetay kasqanta riqsiy.",
+    "explanation": "Llaqtanchikpiqa hukniray iñiyniyuq runakuna kan, mana ima iñiyniyuq runakunapas. Llapanmi respetota chaskinku. Iñiyniyta rakiyqa manam hukkunata kallpawan churaychu nitaq asipayaychu.",
+    "example": "Rosaqa domingokunapi iglesiaman rin, qayllanpi tiyaqtaq huk templomanmi: masintinllam kanku, respetanakunkupas.",
+    "guidedPractice": "Hukniray iñiq runaman respetota rikuchinaykipaq huk ñanta niy.",
+    "learned": "Kunanqa hukniray iñiq runakunata respetayta yachani.",
+    "id": "g1.religion.qu.identity.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, , primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Hukniray iñiq runataqa…",
+        "options": [
+          "respetananchikmi",
+          "asipayananchik",
+          "karunchananchik",
+          "kallpawan churananchik"
+        ],
+        "correctIndex": 0,
+        "explanation": "Respetota chaskin."
+      },
+      {
+        "prompt": "Qayllaypi tiyaq huk templomanmi riptin…",
+        "options": [
+          "masiyllam kayta atin",
+          "mana rimanaychu",
+          "tikranaymi",
+          "asipayanaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Respetoqa masintin kayta saqin."
+      },
+      {
+        "prompt": "Iñiyniyta rakiy niyta munan…",
+        "options": [
+          "mana kallpawan churaspa willay",
+          "hukkunata kallpawan churay",
+          "asipayay",
+          "wiñaypaq pakay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mana churaspa willay."
+      },
+      {
+        "prompt": "Mana ima iñiyniyuq runakunaqa…",
+        "options": [
+          "respetotapas chaskinku",
+          "pisi chaniyuqmi",
+          "mana chaniyuqchu",
+          "karunchasqa kanan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Respetota chaskinku."
+      },
+      {
+        "prompt": "Hukpa iñiyninmanta asipayayqa…",
+        "options": [
+          "respeto pisichaymi",
+          "allin asikuymi",
+          "necesariomi",
+          "kusikuypaqmi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Respeto pisichaymi."
+      },
+      {
+        "prompt": "Yachay wasipi iñiykunamanta rimayqa…",
+        "options": [
+          "respetowan ruwakun",
+          "chaymanta maqanakuy harkasqam",
+          "wiñaypaq upallaspa harkakun",
+          "mayqinpas allinmi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Iskayninchik respetowan."
+      },
+      {
+        "prompt": "Pipas iñiyniymanta tapuwaptin…",
+        "options": [
+          "respetowan willayta atini",
+          "upallanaymi",
+          "phiñakunaymi",
+          "kikinta iñinanta churanaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Respetowan willayta atinki."
+      },
+      {
+        "prompt": "Hukniray iñiqwan kuska kawsayqa…",
+        "options": [
+          "llaqtata qhapaqyachin",
+          "wiñaypaq rakin",
+          "mana atinam",
+          "harkasqam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kuska kawsayta qhapaqyachin."
+      },
+      {
+        "prompt": "Iñiy respetoqa hap'inpas…",
+        "options": [
+          "hukkunapa iñina wasinta ama waqllichiyta",
+          "chaykunata thuniyta",
+          "qunqayta",
+          "hap'ikuyta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pachankunata respetay."
+      },
+      {
+        "prompt": "Llapa runakunapa kikinqa…",
+        "options": [
+          "chanin kayninmi",
+          "iñiyninmi",
+          "simin",
+          "p'achan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chanin kayqa llapanchikpam."
+      }
+    ]
+  },
+  {
+    "title": "La oración",
+    "objective": "Reconocer la oración como una forma de hablar con Dios.",
+    "explanation": "Orar es hablar con Dios: se puede agradecer, pedir, pedir perdón o simplemente estar en silencio. No hace falta ser experto: basta hacerlo con sinceridad, solo o con la familia.",
+    "example": "Antes de comer, la familia de Ana agradece por los alimentos.",
+    "guidedPractice": "Piensa en algo por lo que quisieras dar gracias hoy.",
+    "learned": "Ahora sé que la oración es hablar con Dios con sinceridad.",
+    "id": "g1.religion.es.faithExperience.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, asume la experiencia del encuentro personal y comunitario con Dios, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Orar es…",
+        "options": [
+          "hablar con Dios",
+          "cantar fuerte",
+          "leer rápido",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es hablar con Dios."
+      },
+      {
+        "prompt": "En la oración se puede…",
+        "options": [
+          "agradecer y pedir",
+          "solo gritar",
+          "solo callar siempre",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Agradecer, pedir, pedir perdón."
+      },
+      {
+        "prompt": "Para orar hace falta…",
+        "options": [
+          "sinceridad",
+          "palabras difíciles",
+          "ser adulto",
+          "mucho dinero"
+        ],
+        "correctIndex": 0,
+        "explanation": "Basta la sinceridad."
+      },
+      {
+        "prompt": "La familia de Ana agradece…",
+        "options": [
+          "por los alimentos",
+          "por la lluvia solamente",
+          "por nada",
+          "por el dinero"
+        ],
+        "correctIndex": 0,
+        "explanation": "Por los alimentos."
+      },
+      {
+        "prompt": "Se puede orar…",
+        "options": [
+          "solo o en familia",
+          "solo en grupo grande",
+          "solo en la iglesia",
+          "nunca en casa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Solo o acompañado."
+      },
+      {
+        "prompt": "El silencio en la oración…",
+        "options": [
+          "también es parte de ella",
+          "está prohibido",
+          "es perder tiempo",
+          "no existe"
+        ],
+        "correctIndex": 0,
+        "explanation": "El silencio es parte de la oración."
+      },
+      {
+        "prompt": "Si no sé qué palabras usar…",
+        "options": [
+          "puedo hablar con mis propias palabras",
+          "no debo orar",
+          "debo copiar siempre",
+          "debo callar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con tus propias palabras."
+      },
+      {
+        "prompt": "Dar gracias es…",
+        "options": [
+          "reconocer lo recibido",
+          "pedir más",
+          "quejarse",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Reconocer lo recibido."
+      },
+      {
+        "prompt": "Orar por otra persona es…",
+        "options": [
+          "acordarse de ella",
+          "obligarla",
+          "controlarla",
+          "burlarse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es acordarse de ella."
+      },
+      {
+        "prompt": "La oración se puede hacer…",
+        "options": [
+          "en cualquier momento del día",
+          "solo los domingos",
+          "solo de noche",
+          "solo en fiestas"
+        ],
+        "correctIndex": 0,
+        "explanation": "En cualquier momento."
+      }
+    ]
+  },
+  {
+    "title": "El amor al prójimo",
+    "objective": "Reconocer gestos concretos de amor al prójimo en la vida diaria.",
+    "explanation": "Amar al prójimo se ve en gestos pequeños: compartir la comida, ayudar a quien está solo, visitar a un enfermo, acompañar a un compañero nuevo. No es solo un sentimiento: son acciones.",
+    "example": "Rosa comparte su pan con un compañero que no trajo nada.",
+    "guidedPractice": "Piensa en un gesto concreto de ayuda que harás hoy.",
+    "learned": "Ahora reconozco gestos concretos de amor al prójimo.",
+    "id": "g1.religion.es.faithExperience.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, asume la experiencia del encuentro personal y comunitario con Dios, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Amar al prójimo se demuestra…",
+        "options": [
+          "con acciones",
+          "solo con palabras",
+          "solo pensándolo",
+          "nunca"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con acciones concretas."
+      },
+      {
+        "prompt": "Compartir el pan con quien no trajo es…",
+        "options": [
+          "un gesto de amor",
+          "una pérdida",
+          "una obligación legal",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es un gesto de amor."
+      },
+      {
+        "prompt": "Si un compañero está solo en el recreo…",
+        "options": [
+          "puedo invitarlo a jugar",
+          "debo ignorarlo",
+          "debo burlarme",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Incluirlo es amor al prójimo."
+      },
+      {
+        "prompt": "Visitar a un vecino enfermo es…",
+        "options": [
+          "acompañarlo",
+          "molestarlo siempre",
+          "innecesario",
+          "peligroso"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es acompañarlo."
+      },
+      {
+        "prompt": "El prójimo es…",
+        "options": [
+          "cualquier persona cerca de mí",
+          "solo mi familia",
+          "solo mis amigos",
+          "nadie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cualquier persona."
+      },
+      {
+        "prompt": "Ayudar esperando algo a cambio…",
+        "options": [
+          "no es el sentido del amor al prójimo",
+          "es lo mismo",
+          "es mejor",
+          "es obligatorio"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se ayuda sin esperar pago."
+      },
+      {
+        "prompt": "Si alguien de otra comunidad necesita ayuda…",
+        "options": [
+          "también es mi prójimo",
+          "no me corresponde",
+          "debo cobrarle",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "También es prójimo."
+      },
+      {
+        "prompt": "Un gesto pequeño de ayuda…",
+        "options": [
+          "sí vale",
+          "no sirve",
+          "es inútil",
+          "solo cuentan las cosas grandes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Los gestos pequeños valen."
+      },
+      {
+        "prompt": "Ayudar en casa también es…",
+        "options": [
+          "amor concreto",
+          "obligación sin valor",
+          "nada",
+          "pérdida de tiempo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es amor concreto."
+      },
+      {
+        "prompt": "El amor al prójimo incluye…",
+        "options": [
+          "respetar y no dañar",
+          "mandar",
+          "controlar",
+          "excluir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Respetar y no dañar."
+      }
+    ]
+  },
+  {
+    "title": "Celebraciones de mi comunidad de fe",
+    "objective": "Reconocer celebraciones religiosas de la comunidad y su sentido.",
+    "explanation": "Las comunidades celebran su fe: la Navidad recuerda el nacimiento de Jesús; la Semana Santa, su pasión y resurrección; las fiestas patronales honran al santo del pueblo. Celebrar reúne a las familias.",
+    "example": "En Navidad, la familia de Teo prepara el nacimiento y comparte una cena.",
+    "guidedPractice": "Nombra una celebración religiosa de tu comunidad y di qué se hace.",
+    "learned": "Ahora reconozco celebraciones de mi comunidad y su sentido.",
+    "id": "g1.religion.es.faithExperience.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, asume la experiencia del encuentro personal y comunitario con Dios, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "La Navidad recuerda…",
+        "options": [
+          "el nacimiento de Jesús",
+          "la cosecha",
+          "el año nuevo civil",
+          "una batalla"
+        ],
+        "correctIndex": 0,
+        "explanation": "El nacimiento de Jesús."
+      },
+      {
+        "prompt": "La Semana Santa recuerda…",
+        "options": [
+          "la pasión y resurrección de Jesús",
+          "su nacimiento",
+          "una fiesta patronal",
+          "la cosecha"
+        ],
+        "correctIndex": 0,
+        "explanation": "Su pasión y resurrección."
+      },
+      {
+        "prompt": "Las fiestas patronales honran…",
+        "options": [
+          "al santo del pueblo",
+          "al alcalde",
+          "a los visitantes",
+          "a nadie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Al santo patrono."
+      },
+      {
+        "prompt": "Celebrar en comunidad…",
+        "options": [
+          "reúne a las familias",
+          "separa a la gente",
+          "no sirve",
+          "es obligatorio por ley"
+        ],
+        "correctIndex": 0,
+        "explanation": "Reúne a las familias."
+      },
+      {
+        "prompt": "En Navidad muchas familias…",
+        "options": [
+          "preparan el nacimiento y comparten",
+          "trabajan en la chacra todo el día",
+          "no se reúnen",
+          "guardan silencio total"
+        ],
+        "correctIndex": 0,
+        "explanation": "Preparan el nacimiento y comparten."
+      },
+      {
+        "prompt": "Las celebraciones tienen…",
+        "options": [
+          "un sentido, no solo comida",
+          "solo comida",
+          "solo baile",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tienen un sentido profundo."
+      },
+      {
+        "prompt": "Participar en una procesión es…",
+        "options": [
+          "una expresión de fe",
+          "una obligación legal",
+          "un juego",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Expresión de fe comunitaria."
+      },
+      {
+        "prompt": "Si una familia celebra distinto…",
+        "options": [
+          "se respeta su forma",
+          "se corrige",
+          "se excluye",
+          "se burla"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se respeta."
+      },
+      {
+        "prompt": "Las celebraciones también enseñan…",
+        "options": [
+          "valores como compartir",
+          "a competir",
+          "a pelear",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Valores como compartir."
+      },
+      {
+        "prompt": "Preparar una celebración entre todos es…",
+        "options": [
+          "trabajo comunitario",
+          "tarea de uno solo",
+          "innecesario",
+          "prohibido"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es trabajo comunitario."
+      }
+    ]
+  },
+  {
+    "title": "Relatos que enseñan",
+    "objective": "Reconocer el mensaje de un relato religioso sencillo.",
+    "explanation": "Las comunidades de fe cuentan relatos para enseñar cómo vivir: ayudar al que sufre, compartir, perdonar. Al escuchar un relato nos preguntamos qué nos enseña y cómo vivirlo hoy.",
+    "example": "Un relato cuenta que un viajero herido fue ayudado por un extraño que se detuvo: enseña a ayudar sin preguntar quién es.",
+    "guidedPractice": "Piensa en un relato que te hayan contado en casa y di qué enseña.",
+    "learned": "Ahora reconozco qué enseña un relato y cómo vivirlo.",
+    "id": "g1.religion.es.faithExperience.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, asume la experiencia del encuentro personal y comunitario con Dios, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Los relatos religiosos se cuentan para…",
+        "options": [
+          "enseñar cómo vivir",
+          "asustar",
+          "entretener solamente",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Enseñan cómo vivir."
+      },
+      {
+        "prompt": "En el ejemplo, ¿quién ayudó al herido?",
+        "options": [
+          "un extraño que se detuvo",
+          "su familia",
+          "nadie",
+          "un soldado"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un extraño se detuvo a ayudar."
+      },
+      {
+        "prompt": "¿Qué enseña ese relato?",
+        "options": [
+          "ayudar sin preguntar quién es",
+          "pasar de largo",
+          "cobrar por ayudar",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayudar a quien sufre."
+      },
+      {
+        "prompt": "Al escuchar un relato conviene preguntarse…",
+        "options": [
+          "qué me enseña",
+          "cuánto dura",
+          "quién lo escribió solamente",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qué nos enseña."
+      },
+      {
+        "prompt": "Un relato se vive…",
+        "options": [
+          "poniéndolo en práctica",
+          "repitiéndolo sin pensar",
+          "olvidándolo",
+          "copiándolo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Poniéndolo en práctica."
+      },
+      {
+        "prompt": "Si el relato habla de compartir, puedo…",
+        "options": [
+          "compartir algo hoy",
+          "guardar todo",
+          "pedir más",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Practicar lo que enseña."
+      },
+      {
+        "prompt": "Los relatos se transmiten…",
+        "options": [
+          "de generación en generación",
+          "solo por escrito",
+          "no se transmiten",
+          "solo en la escuela"
+        ],
+        "correctIndex": 0,
+        "explanation": "De generación en generación."
+      },
+      {
+        "prompt": "Si no entiendo un relato…",
+        "options": [
+          "puedo preguntar a un adulto",
+          "debo inventar su sentido",
+          "debo callar",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Preguntar a un adulto."
+      },
+      {
+        "prompt": "Pasar de largo ante alguien que sufre…",
+        "options": [
+          "contradice la enseñanza del relato",
+          "es correcto",
+          "es prudente siempre",
+          "da igual"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contradice la enseñanza."
+      },
+      {
+        "prompt": "Los relatos de fe y los cuentos de mi pueblo…",
+        "options": [
+          "ambos pueden enseñar valores",
+          "no enseñan nada",
+          "son iguales en todo",
+          "se contradicen siempre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ambos enseñan valores."
+      }
+    ]
+  },
+  {
+    "title": "Mi comunidad de fe",
+    "objective": "Reconocer la comunidad de fe como espacio de encuentro y servicio.",
+    "explanation": "La comunidad de fe es el grupo que se reúne para orar, celebrar y ayudar: la parroquia, la capilla, el templo. También organiza acciones solidarias, como apoyar a familias que lo necesitan.",
+    "example": "En la capilla del pueblo juntan ropa y alimentos para una familia que perdió su casa en la lluvia.",
+    "guidedPractice": "Nombra una forma en que tu comunidad ayuda a quien lo necesita.",
+    "learned": "Ahora reconozco a mi comunidad de fe como espacio de encuentro y servicio.",
+    "id": "g1.religion.es.faithExperience.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, asume la experiencia del encuentro personal y comunitario con Dios, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "La comunidad de fe se reúne para…",
+        "options": [
+          "orar, celebrar y ayudar",
+          "solo cantar",
+          "pelear",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Orar, celebrar y ayudar."
+      },
+      {
+        "prompt": "En el ejemplo, ¿para qué juntan ropa y alimentos?",
+        "options": [
+          "para una familia que perdió su casa",
+          "para venderlos",
+          "para guardarlos siempre",
+          "para nadie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para una familia afectada."
+      },
+      {
+        "prompt": "Las acciones solidarias son…",
+        "options": [
+          "ayuda organizada a quien lo necesita",
+          "negocio",
+          "obligación legal",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayuda organizada."
+      },
+      {
+        "prompt": "Un niño puede participar…",
+        "options": [
+          "según su edad, por ejemplo juntando ropa",
+          "nunca",
+          "solo mirando",
+          "solo si paga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Puede participar según su edad."
+      },
+      {
+        "prompt": "La comunidad de fe también…",
+        "options": [
+          "acompaña en momentos difíciles",
+          "solo celebra fiestas",
+          "ignora los problemas",
+          "cobra por ayudar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Acompaña en lo difícil."
+      },
+      {
+        "prompt": "Si una familia necesita ayuda y nadie avisa…",
+        "options": [
+          "conviene avisar a un adulto responsable",
+          "mejor callar",
+          "no es mi asunto",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avisar para que se organice ayuda."
+      },
+      {
+        "prompt": "Reunirse con otros para orar…",
+        "options": [
+          "fortalece a la comunidad",
+          "la divide",
+          "es inútil",
+          "está prohibido"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fortalece la comunidad."
+      },
+      {
+        "prompt": "Las personas que sirven en la comunidad…",
+        "options": [
+          "lo hacen por amor y servicio",
+          "lo hacen por dinero siempre",
+          "no existen",
+          "mandan a todos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Por amor y servicio."
+      },
+      {
+        "prompt": "Si quiero ayudar en mi comunidad…",
+        "options": [
+          "puedo preguntar cómo colaborar",
+          "debo esperar a ser grande",
+          "no puedo hacer nada",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Preguntar cómo colaborar."
+      },
+      {
+        "prompt": "La fe se vive…",
+        "options": [
+          "en el encuentro con otros y en el servicio",
+          "solo en privado",
+          "solo en fiestas",
+          "nunca"
+        ],
+        "correctIndex": 0,
+        "explanation": "En el encuentro y el servicio."
+      }
+    ]
+  },
+  {
+    "title": "Mañakuy",
+    "objective": "Mañakuy Dioswan rimay kasqanta riqsiy.",
+    "explanation": "Mañakuyqa Dioswan rimaymi: añay niyta, mañakuyta, pampachay mañakuyta utaq ch'inlla kayta atinchik. Manam yachaysapa kananchikchu: cheqaq sunquwan ruwayqa aypan, sapalla utaq aylluntin.",
+    "example": "Mikhunamanta ñawpaqta, Anapa ayllunqa mikhunamanta añay nin.",
+    "guidedPractice": "Kunan punchaw imamantachus añay niyta munasqaykimanta yuyay.",
+    "learned": "Kunanqa mañakuy cheqaq sunquwan Dioswan rimay kasqanta yachani.",
+    "id": "g1.religion.qu.faithExperience.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, asume la experiencia del encuentro personal y comunitario con Dios, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Mañakuyqa…",
+        "options": [
+          "Dioswan rimaymi",
+          "hatunmanta takiymi",
+          "utqaylla ñawinchaymi",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dioswan rimaymi."
+      },
+      {
+        "prompt": "Mañakuypiqa atinchik…",
+        "options": [
+          "añay niyta, mañakuyta",
+          "qaparillayta",
+          "wiñaypaq upallayllata",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Añay niy, mañakuy, pampachay mañakuy."
+      },
+      {
+        "prompt": "Mañakunapaqqa munakun…",
+        "options": [
+          "cheqaq sunqu",
+          "sasa simikuna",
+          "hatun kay",
+          "achka qullqi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cheqaq sunqulla."
+      },
+      {
+        "prompt": "Anapa ayllunqa añay nin…",
+        "options": [
+          "mikhunamanta",
+          "parallamanta",
+          "mana imamantapas",
+          "qullqimanta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mikhunamanta."
+      },
+      {
+        "prompt": "Mañakuyta atinchik…",
+        "options": [
+          "sapalla utaq aylluntin",
+          "hatun huñullapi",
+          "iglesiallapi",
+          "mana haykappas wasipi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sapalla utaq qatisqa."
+      },
+      {
+        "prompt": "Mañakuypi ch'inlla kayqa…",
+        "options": [
+          "mañakuypa ñiqinmi",
+          "harkasqam",
+          "pacha usuchiymi",
+          "manam kanchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ch'inlla kayqa mañakuypa ñiqinmi."
+      },
+      {
+        "prompt": "Ima simikunawan rimayta mana yachaspa…",
+        "options": [
+          "kikiypa simiywan rimayta atini",
+          "mana mañakunaychu",
+          "wiñaypaq qupyanaymi",
+          "upallanaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kikiykipa simiykiwan."
+      },
+      {
+        "prompt": "Añay niyqa…",
+        "options": [
+          "chaskisqanchikta riqsiymi",
+          "aswanta mañakuymi",
+          "waqaykachaymi",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaskisqanchikta riqsiy."
+      },
+      {
+        "prompt": "Huk runamanta mañakuyqa…",
+        "options": [
+          "paymanta yuyariymi",
+          "kallpawan churaymi",
+          "kamachiymi",
+          "asipayaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paymanta yuyariy."
+      },
+      {
+        "prompt": "Mañakuyta ruwayta atinchik…",
+        "options": [
+          "mayqin pachapipas",
+          "domingollapi",
+          "tutallapi",
+          "raymillapi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mayqin pachapipas."
+      }
+    ]
+  },
+  {
+    "title": "Masinchikta khuyay",
+    "objective": "Sapa punchaw kawsaypi masinchikta khuyay ruwaykunata riqsiy.",
+    "explanation": "Masinchikta khuyayqa uchuy ruwaykunapi rikukun: mikhunata rakiy, sapallan kaqta yanapay, unquqta watukuy, musuq masita qatiy. Manam musyayllachu: ruwaykunam.",
+    "example": "Rosaqa t'antanta mana imata apamuq masinwan rakin.",
+    "guidedPractice": "Kunan punchaw ruwanaykipaq huk yanapay ruwaymanta yuyay.",
+    "learned": "Kunanqa masinchikta khuyay ruwaykunata riqsini.",
+    "id": "g1.religion.qu.faithExperience.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, asume la experiencia del encuentro personal y comunitario con Dios, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Masinchikta khuyayqa rikuchikun…",
+        "options": [
+          "ruwaykunawan",
+          "simillawan",
+          "yuyayllawan",
+          "mana haykappas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwaykunawanmi."
+      },
+      {
+        "prompt": "T'antata mana apamuqwan rakiyqa…",
+        "options": [
+          "khuyay ruwaymi",
+          "chinkachiymi",
+          "kamachiymi",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Khuyay ruwaymi."
+      },
+      {
+        "prompt": "Masiy samana pachapi sapallan kaptin…",
+        "options": [
+          "pukllayman waqyayta atini",
+          "qunqanaymi",
+          "asipayanaymi",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaskiyqa khuyaymi."
+      },
+      {
+        "prompt": "Unquq llaqta masita watukuyqa…",
+        "options": [
+          "qatiymi",
+          "wiñaypaq phiñachiymi",
+          "mana necesariochu",
+          "manchakuypaqmi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qatiymi."
+      },
+      {
+        "prompt": "Masinchikqa…",
+        "options": [
+          "qayllaypi mayqin runapas",
+          "aylluyllam",
+          "masiykunallam",
+          "manam pipas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mayqin runapas."
+      },
+      {
+        "prompt": "Imatapas kutichinanta suyaspa yanapayqa…",
+        "options": [
+          "manam masinchikta khuyaypa yuyayninchu",
+          "kikinllam",
+          "aswan allinmi",
+          "ruwanam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mana pagota suyaspa yanapanchik."
+      },
+      {
+        "prompt": "Huk llaqtamanta runa yanapayta munaptin…",
+        "options": [
+          "paypas masiymi",
+          "manam ñuqamanchu tupan",
+          "qullqita mañanaymi",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paypas masinchikmi."
+      },
+      {
+        "prompt": "Uchuy yanapay ruwayqa…",
+        "options": [
+          "chaniyuqmi",
+          "mana valeqmi",
+          "mana imapaqpas",
+          "hatunkunallam chaniyuq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uchuy ruwaykunapas chaniyuqmi."
+      },
+      {
+        "prompt": "Wasipi yanapaypas…",
+        "options": [
+          "cheqaq khuyaymi",
+          "mana chaniyuq ruwanam",
+          "mana imapas",
+          "pacha usuchiymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cheqaq khuyaymi."
+      },
+      {
+        "prompt": "Masinchikta khuyayqa hap'in…",
+        "options": [
+          "respetayta, ama waqllichiyta",
+          "kamachiyta",
+          "qhatiykachayta",
+          "karunchayta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Respetay, ama waqllichiy."
+      }
+    ]
+  },
+  {
+    "title": "Iñiy llaqtaypa raymikuna",
+    "objective": "Llaqtapa iñiy raymikunata, yuyayninta riqsiy.",
+    "explanation": "Llaqtakunaqa iñiyninta raymichanku: Navidadqa Jesuspa paqarisqanta yuyarichin; Semana Santaqa ñak'ariyninta, kawsarimpusqanta; llaqtapa raymikunaqa llaqtapa santonta yupaychan. Raymiqa ayllukunata huñun.",
+    "example": "Navidadpi, Teopa ayllunqa nacimientota wakichin, tuta mikhunatapas rakinakun.",
+    "guidedPractice": "Llaqtaykipa huk iñiy raymita sutichay, imata ruwasqankuta niy.",
+    "learned": "Kunanqa llaqtaypa raymikunata, yuyayninta riqsini.",
+    "id": "g1.religion.qu.faithExperience.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, asume la experiencia del encuentro personal y comunitario con Dios, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Navidadqa yuyarichin…",
+        "options": [
+          "Jesuspa paqarisqanta",
+          "cosechata",
+          "musuq watata",
+          "huk maqanakuyta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jesuspa paqarisqanta."
+      },
+      {
+        "prompt": "Semana Santaqa yuyarichin…",
+        "options": [
+          "Jesuspa ñak'ariynin, kawsarimpusqanta",
+          "paqarisqanta",
+          "llaqtapa raymita",
+          "cosechata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ñak'ariynin, kawsarimpusqan."
+      },
+      {
+        "prompt": "Llaqtapa raymikunaqa yupaychan…",
+        "options": [
+          "llaqtapa santonta",
+          "alcaldeta",
+          "watukuqkunata",
+          "mana pitapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llaqtapa santonta."
+      },
+      {
+        "prompt": "Llaqtantin raymichayqa…",
+        "options": [
+          "ayllukunata huñun",
+          "runakunata rakin",
+          "mana valenchu",
+          "kamachiypa ruwanan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayllukunata huñun."
+      },
+      {
+        "prompt": "Navidadpi achka ayllukuna…",
+        "options": [
+          "nacimientota wakichinku, rakinakunku",
+          "tukuy punchaw chakrapi llamk'anku",
+          "mana huñunakunkuchu",
+          "hinantin ch'inlla kanku"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nacimientota wakichinku, rakinakunku."
+      },
+      {
+        "prompt": "Raymikunaqa kan…",
+        "options": [
+          "yuyayniyuq, manam mikhunallachu",
+          "mikhunallayuq",
+          "tusuyllayuq",
+          "mana imayuq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ukhu yuyayniyuqmi."
+      },
+      {
+        "prompt": "Procesionpi yaykuyqa…",
+        "options": [
+          "iñiypa rikuchiyninmi",
+          "kamachiypa ruwanan",
+          "pukllaymi",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llaqtantin iñiy rikuchiy."
+      },
+      {
+        "prompt": "Huk ayllu hukniraymanta raymichaptin…",
+        "options": [
+          "ñanninta respetakun",
+          "allichakun",
+          "karunchakun",
+          "asipayakun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Respetakun."
+      },
+      {
+        "prompt": "Raymikunaqa yachachinpas…",
+        "options": [
+          "rakinakuy hina chaninchaykunata",
+          "atipanakuyta",
+          "maqanakuyta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rakinakuy hina chaninchaykunata."
+      },
+      {
+        "prompt": "Raymita llapanchik wakichiyqa…",
+        "options": [
+          "llaqtantin llamk'aymi",
+          "hukllapa ruwanan",
+          "mana necesariochu",
+          "harkasqam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llaqtantin llamk'aymi."
+      }
+    ]
+  },
+  {
+    "title": "Yachachiq willakuykuna",
+    "objective": "Pisi iñiy willakuypa yachachiyninta riqsiy.",
+    "explanation": "Iñiy llaqtakunaqa imayna kawsayta yachachinapaq willakuykunata willanku: ñak'ariqta yanapay, rakinakuy, pampachay. Willakuyta uyarispa tapukunchik: imataq yachachiwanchik, imaynataq kunan kawsasun.",
+    "example": "Huk willakuyqa nin huk k'irisqa puriqta mana riqsisqa runa sayaspa yanapasqanta: pi kasqanta mana tapuspa yanapayta yachachin.",
+    "guidedPractice": "Wasiykipi willawasusqaykimanta yuyay, imata yachachisqanta niy.",
+    "learned": "Kunanqa willakuypa yachachiyninta, imayna kawsayta riqsini.",
+    "id": "g1.religion.qu.faithExperience.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, asume la experiencia del encuentro personal y comunitario con Dios, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Iñiy willakuykunaqa willakun…",
+        "options": [
+          "imayna kawsayta yachachinapaq",
+          "manchachinapaq",
+          "kusichinallapaq",
+          "mana imapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Imayna kawsayta yachachinku."
+      },
+      {
+        "prompt": "Rikuchiypi, ¿pitaq k'irisqata yanaparqa?",
+        "options": [
+          "mana riqsisqa runa sayaspa",
+          "ayllun",
+          "manam pipas",
+          "huk soldado"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mana riqsisqa runa sayaspa yanaparqa."
+      },
+      {
+        "prompt": "¿Imataq chay willakuy yachachin?",
+        "options": [
+          "pi kasqanta mana tapuspa yanapayta",
+          "mana sayaspa pasayta",
+          "yanapaymanta qullqi mañayta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ñak'ariqta yanapayta."
+      },
+      {
+        "prompt": "Willakuyta uyarispa allinmi tapukuy…",
+        "options": [
+          "imataq yachachiwan",
+          "hayk'aqkamataq",
+          "pillataq qillqarqa",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Imataq yachachiwanchik."
+      },
+      {
+        "prompt": "Willakuyqa kawsakun…",
+        "options": [
+          "ruwaypi churaspa",
+          "mana yuyaspa kutipaspa",
+          "qunqaspa",
+          "qupyaspa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwaypi churaspa."
+      },
+      {
+        "prompt": "Willakuy rakinakuymanta rimaptin, atini…",
+        "options": [
+          "kunan imatapas rakiyta",
+          "llapanta hap'iyta",
+          "aswanta mañakuyta",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yachachisqanta ruwayta."
+      },
+      {
+        "prompt": "Willakuykunaqa chayan…",
+        "options": [
+          "miraymanta mirayman",
+          "qillqasqallapi",
+          "mana chayanchu",
+          "yachay wasillapi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Miraymanta mirayman."
+      },
+      {
+        "prompt": "Willakuyta mana hamutaspa…",
+        "options": [
+          "hatun runata tapuyta atini",
+          "yuyayninta yanqa ruwanaymi",
+          "upallanaymi",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hatun runata tapuy."
+      },
+      {
+        "prompt": "Ñak'ariq runapa ñawpaqninta mana sayaspa pasayqa…",
+        "options": [
+          "willakuypa yachachiyninta pisichan",
+          "chaninmi",
+          "wiñaypaq yuyaysapam",
+          "kikinllam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yachachiyninta pisichan."
+      },
+      {
+        "prompt": "Iñiy willakuykuna, llaqtaypa willakuyninkunapas…",
+        "options": [
+          "iskaynin chaninchaykunata yachachinman",
+          "mana imata yachachinchu",
+          "llapanpi kikinmi",
+          "wiñaypaq kontranpim"
+        ],
+        "correctIndex": 0,
+        "explanation": "Iskaynin chaninchaykunata yachachin."
+      }
+    ]
+  },
+  {
+    "title": "Iñiy llaqtay",
+    "objective": "Iñiy llaqtata tinkunapaq, yanapanapaq pacha kasqanta riqsiy.",
+    "explanation": "Iñiy llaqtaqa mañakunapaq, raymichanapaq, yanapanapaq huñunakuq huñumi: parroquia, capilla, templo. Yanapay ruwaykunatapas wakichin, ñak'ariq ayllukunata yanapaspa.",
+    "example": "Llaqtapa capillanpiqa p'achata, mikhunata huñunku para wasinta chinkachiq ayllupaq.",
+    "guidedPractice": "Llaqtayki munaqkunata imayna yanapasqanmanta hukta sutichay.",
+    "learned": "Kunanqa iñiy llaqtayta tinkunapaq, yanapanapaq pacha kasqanta riqsini.",
+    "id": "g1.religion.qu.faithExperience.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, asume la experiencia del encuentro personal y comunitario con Dios, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Iñiy llaqtaqa huñunakun…",
+        "options": [
+          "mañakunapaq, raymichanapaq, yanapanapaq",
+          "takillanapaq",
+          "maqanakunapaq",
+          "mana imapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mañakuy, raymichay, yanapay."
+      },
+      {
+        "prompt": "Rikuchiypi, ¿imapaqtaq p'achata, mikhunata huñunku?",
+        "options": [
+          "wasinta chinkachiq ayllupaq",
+          "rantikunapaq",
+          "wiñaypaq waqaychanapaq",
+          "mana pipaqpas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ñak'ariq ayllupaq."
+      },
+      {
+        "prompt": "Yanapay ruwaykunaqa…",
+        "options": [
+          "munaqkunaman churasqa yanapaymi",
+          "ranti ruwaymi",
+          "kamachiypa ruwanan",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Churasqa yanapaymi."
+      },
+      {
+        "prompt": "Huk warmaqa yaykuyta atin…",
+        "options": [
+          "watanman hina, p'achata huñuspa",
+          "mana haykappas",
+          "qhawayllawan",
+          "pagaptinlla"
+        ],
+        "correctIndex": 0,
+        "explanation": "Watanman hina yaykuyta atin."
+      },
+      {
+        "prompt": "Iñiy llaqtaqa…",
+        "options": [
+          "sasa pachakunapi qatin",
+          "raymikunallata ruwan",
+          "sasachakuykunata qunqan",
+          "yanapaymanta qullqi mañan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sasa pachakunapi qatin."
+      },
+      {
+        "prompt": "Huk ayllu yanapayta munaptin, mana pipas willaptin…",
+        "options": [
+          "ruwaq hatun runaman willay allinmi",
+          "aswan allin upallay",
+          "manam ñuqamanchu tupan",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Willay, yanapay wakichikunanpaq."
+      },
+      {
+        "prompt": "Hukkunawan mañakunapaq huñunakuyqa…",
+        "options": [
+          "llaqtata kallpanchan",
+          "rakin",
+          "mana valeqmi",
+          "harkasqam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llaqtata kallpanchan."
+      },
+      {
+        "prompt": "Llaqtapi yanapaq runakunaqa…",
+        "options": [
+          "khuyaywan, yanapaywan ruwanku",
+          "wiñaypaq qullqirayku ruwanku",
+          "manam kankuchu",
+          "llapanta kamachinku"
+        ],
+        "correctIndex": 0,
+        "explanation": "Khuyaywan, yanapaywan."
+      },
+      {
+        "prompt": "Llaqtaypi yanapayta munaspa…",
+        "options": [
+          "imayna yanapanaymanta tapuyta atini",
+          "hatun kanaykama suyanaymi",
+          "mana imata ruwayta atinichu",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Imayna yanapanata tapuy."
+      },
+      {
+        "prompt": "Iñiyqa kawsakun…",
+        "options": [
+          "hukkunawan tinkuypi, yanapaypi",
+          "sapaqllapi",
+          "raymillapi",
+          "mana haykappas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tinkuypi, yanapaypi."
+      }
+    ]
+  }
+]

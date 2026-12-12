@@ -1,1 +1,1832 @@
-[]
+[
+  {
+    "title": "Saludo y me presento en castellano",
+    "objective": "Saludar, despedirse y decir el nombre en castellano.",
+    "explanation": "En castellano saludamos: «Buenos días» (allin punchaw), «Buenas tardes» (allin sukha), «Hola». Para presentarnos decimos: «Me llamo…» (sutiymi…). Para despedirnos: «Hasta mañana» (paqarinkama).",
+    "example": "—Buenos días, me llamo Rosa. —Buenos días, Rosa.",
+    "guidedPractice": "Di en voz alta: «Buenos días, me llamo…» con tu nombre.",
+    "learned": "Ahora saludo y digo mi nombre en castellano.",
+    "id": "g1.spanishSecond.es.oral.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, se comunica oralmente en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "Por la mañana saludamos diciendo…",
+        "options": [
+          "Buenos días",
+          "Buenas noches",
+          "Hasta mañana",
+          "Gracias"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Buenos días» (allin punchaw)."
+      },
+      {
+        "prompt": "Por la tarde saludamos diciendo…",
+        "options": [
+          "Buenas tardes",
+          "Buenos días",
+          "Hasta luego",
+          "Permiso"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Buenas tardes» (allin sukha)."
+      },
+      {
+        "prompt": "Para decir tu nombre dices…",
+        "options": [
+          "Me llamo…",
+          "Hasta mañana",
+          "Gracias",
+          "Por favor"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Me llamo…» es «sutiymi…»."
+      },
+      {
+        "prompt": "«Hasta mañana» se dice al…",
+        "options": [
+          "despedirse",
+          "saludar",
+          "pedir algo",
+          "agradecer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es una despedida (paqarinkama)."
+      },
+      {
+        "prompt": "Si alguien te saluda, lo cortés es…",
+        "options": [
+          "responder el saludo",
+          "callarte",
+          "irte",
+          "reírte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se responde el saludo."
+      },
+      {
+        "prompt": "«¿Cómo te llamas?» pregunta…",
+        "options": [
+          "tu nombre",
+          "tu edad",
+          "dónde vives",
+          "qué comes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pregunta el nombre (ima sutiyki)."
+      },
+      {
+        "prompt": "Respondes «¿Cómo te llamas?» con…",
+        "options": [
+          "Me llamo Teo.",
+          "Tengo seis años.",
+          "Buenas noches.",
+          "Gracias."
+        ],
+        "correctIndex": 0,
+        "explanation": "Con tu nombre."
+      },
+      {
+        "prompt": "«Buenas noches» se usa…",
+        "options": [
+          "en la noche",
+          "en la mañana",
+          "al mediodía",
+          "al almorzar"
+        ],
+        "correctIndex": 0,
+        "explanation": "En la noche (allin tuta)."
+      },
+      {
+        "prompt": "Si no entiendes lo que te dicen, puedes decir…",
+        "options": [
+          "No entendí, repita por favor.",
+          "Gracias.",
+          "Hasta mañana.",
+          "Me llamo."
+        ],
+        "correctIndex": 0,
+        "explanation": "Pedir que repitan está bien."
+      },
+      {
+        "prompt": "Hablar quechua y aprender castellano…",
+        "options": [
+          "te sirve para las dos lenguas",
+          "hace que olvides el quechua",
+          "es malo",
+          "no sirve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Las dos lenguas suman; el quechua no se pierde."
+      }
+    ]
+  },
+  {
+    "title": "Pedir, agradecer y disculparse",
+    "objective": "Usar las fórmulas de cortesía más frecuentes en castellano.",
+    "explanation": "Para pedir algo: «Por favor» (allichu). Para agradecer: «Gracias» (añay / sulpayki) y se responde «De nada». Para pasar o entrar: «Permiso». Para disculparse: «Disculpe» o «Perdón».",
+    "example": "—¿Me prestas tu lápiz, por favor? —Sí, toma. —Gracias. —De nada.",
+    "guidedPractice": "Pide algo a alguien de tu casa usando «por favor» y agradece.",
+    "learned": "Ahora pido, agradezco y me disculpo en castellano.",
+    "id": "g1.spanishSecond.es.oral.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, se comunica oralmente en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "Para pedir algo con cortesía dices…",
+        "options": [
+          "por favor",
+          "gracias",
+          "permiso",
+          "de nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Por favor» es «allichu»."
+      },
+      {
+        "prompt": "Cuando te dan algo, respondes…",
+        "options": [
+          "gracias",
+          "permiso",
+          "disculpe",
+          "hola"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Gracias» (añay)."
+      },
+      {
+        "prompt": "A «gracias» se responde…",
+        "options": [
+          "de nada",
+          "por favor",
+          "permiso",
+          "buenos días"
+        ],
+        "correctIndex": 0,
+        "explanation": "«De nada»."
+      },
+      {
+        "prompt": "Para pasar entre personas dices…",
+        "options": [
+          "permiso",
+          "gracias",
+          "hasta luego",
+          "me llamo"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Permiso»."
+      },
+      {
+        "prompt": "Si te equivocas o molestas sin querer, dices…",
+        "options": [
+          "disculpe",
+          "gracias",
+          "de nada",
+          "hola"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Disculpe» o «perdón»."
+      },
+      {
+        "prompt": "«¿Me prestas tu lápiz, por favor?» es…",
+        "options": [
+          "un pedido cortés",
+          "una orden",
+          "un saludo",
+          "un insulto"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es un pedido cortés."
+      },
+      {
+        "prompt": "Pedir sin decir «por favor» suena…",
+        "options": [
+          "menos cortés",
+          "más cortés",
+          "igual de cortés",
+          "más amable"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Por favor» hace el pedido cortés."
+      },
+      {
+        "prompt": "Para pedir ayuda a la maestra dices…",
+        "options": [
+          "Señorita, ¿me ayuda, por favor?",
+          "¡Oye!",
+          "Ven.",
+          "Nada."
+        ],
+        "correctIndex": 0,
+        "explanation": "Se pide con cortesía."
+      },
+      {
+        "prompt": "«Sulpayki» en castellano es…",
+        "options": [
+          "gracias",
+          "por favor",
+          "permiso",
+          "disculpe"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Sulpayki» es «gracias»."
+      },
+      {
+        "prompt": "Usar palabras de cortesía ayuda a…",
+        "options": [
+          "convivir mejor",
+          "quedar mal",
+          "perder tiempo",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mejora la convivencia."
+      }
+    ]
+  },
+  {
+    "title": "Nombro las cosas de mi casa y mi aula",
+    "objective": "Nombrar en castellano objetos cotidianos conocidos en quechua.",
+    "explanation": "Las cosas que conoces en quechua también tienen nombre en castellano: wasi es «casa», yaku es «agua», t'anta es «pan», maki es «mano», allqu es «perro», mesa es «mesa».",
+    "example": "«Yaku» en castellano es «agua». Pides: «Agua, por favor».",
+    "guidedPractice": "Señala cinco cosas de tu casa y di su nombre en castellano.",
+    "learned": "Ahora nombro en castellano las cosas que conozco en quechua.",
+    "id": "g1.spanishSecond.es.oral.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, se comunica oralmente en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "«Yaku» en castellano es…",
+        "options": [
+          "agua",
+          "pan",
+          "mano",
+          "casa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yaku = agua."
+      },
+      {
+        "prompt": "«Wasi» en castellano es…",
+        "options": [
+          "casa",
+          "agua",
+          "perro",
+          "mesa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wasi = casa."
+      },
+      {
+        "prompt": "«T'anta» en castellano es…",
+        "options": [
+          "pan",
+          "agua",
+          "casa",
+          "mano"
+        ],
+        "correctIndex": 0,
+        "explanation": "T'anta = pan."
+      },
+      {
+        "prompt": "«Allqu» en castellano es…",
+        "options": [
+          "perro",
+          "gato",
+          "oveja",
+          "vaca"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allqu = perro."
+      },
+      {
+        "prompt": "«Maki» en castellano es…",
+        "options": [
+          "mano",
+          "pie",
+          "cabeza",
+          "ojo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Maki = mano."
+      },
+      {
+        "prompt": "«Uwiha» en castellano es…",
+        "options": [
+          "oveja",
+          "vaca",
+          "gallina",
+          "perro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uwiha = oveja."
+      },
+      {
+        "prompt": "«Papa» en castellano es…",
+        "options": [
+          "papa",
+          "maíz",
+          "trigo",
+          "haba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se dice igual: papa."
+      },
+      {
+        "prompt": "«Mikhuna» en castellano es…",
+        "options": [
+          "comida",
+          "agua",
+          "casa",
+          "ropa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mikhuna = comida."
+      },
+      {
+        "prompt": "Para pedir agua en castellano dices…",
+        "options": [
+          "Agua, por favor.",
+          "Yaku.",
+          "Gracias.",
+          "Permiso."
+        ],
+        "correctIndex": 0,
+        "explanation": "«Agua, por favor»."
+      },
+      {
+        "prompt": "Saber el nombre en las dos lenguas…",
+        "options": [
+          "te ayuda a comunicarte con más personas",
+          "confunde siempre",
+          "no sirve",
+          "borra el quechua"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amplía con quién puedes hablar."
+      }
+    ]
+  },
+  {
+    "title": "Entiendo instrucciones en castellano",
+    "objective": "Comprender y seguir instrucciones orales sencillas en castellano.",
+    "explanation": "En el aula escucharás instrucciones: «Siéntate», «Abre tu cuaderno», «Levanta la mano», «Guarda tus cosas», «Escucha». Si no entiendes, puedes decir: «No entendí, repita por favor».",
+    "example": "La maestra dice: «Abre tu cuaderno». Tú abres el cuaderno.",
+    "guidedPractice": "Pide a alguien que te dé una instrucción en castellano y cúmplela.",
+    "learned": "Ahora entiendo instrucciones sencillas en castellano.",
+    "id": "g1.spanishSecond.es.oral.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, se comunica oralmente en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "Si te dicen «Siéntate», debes…",
+        "options": [
+          "sentarte",
+          "pararte",
+          "salir",
+          "correr"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Siéntate» = tiyay."
+      },
+      {
+        "prompt": "«Abre tu cuaderno» significa…",
+        "options": [
+          "abrir el cuaderno",
+          "cerrar el cuaderno",
+          "guardar el cuaderno",
+          "botar el cuaderno"
+        ],
+        "correctIndex": 0,
+        "explanation": "Abrir el cuaderno."
+      },
+      {
+        "prompt": "«Levanta la mano» significa…",
+        "options": [
+          "alzar la mano",
+          "bajar la mano",
+          "aplaudir",
+          "escribir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Alzar la mano (makita hoqariy)."
+      },
+      {
+        "prompt": "«Guarda tus cosas» significa…",
+        "options": [
+          "ordenar y guardar",
+          "sacar todo",
+          "regalar",
+          "romper"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ordenar y guardar."
+      },
+      {
+        "prompt": "Si no entiendes una instrucción dices…",
+        "options": [
+          "No entendí, repita por favor.",
+          "Gracias.",
+          "Hasta luego.",
+          "Nada."
+        ],
+        "correctIndex": 0,
+        "explanation": "Pedir que repitan."
+      },
+      {
+        "prompt": "«Escucha con atención» pide que…",
+        "options": [
+          "prestes atención",
+          "hables",
+          "salgas",
+          "duermas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Prestar atención."
+      },
+      {
+        "prompt": "«Forma la fila» significa…",
+        "options": [
+          "ponerte en fila",
+          "sentarte",
+          "correr",
+          "gritar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ponerse en fila."
+      },
+      {
+        "prompt": "«Lávate las manos» se hace…",
+        "options": [
+          "con agua y jabón",
+          "con tierra",
+          "con papel seco",
+          "sin nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con agua y jabón."
+      },
+      {
+        "prompt": "Si una instrucción tiene dos partes…",
+        "options": [
+          "cumples las dos en orden",
+          "solo la primera",
+          "solo la última",
+          "ninguna"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se cumplen las dos en orden."
+      },
+      {
+        "prompt": "Preguntar cuando no entiendes es…",
+        "options": [
+          "correcto y útil",
+          "vergonzoso",
+          "prohibido",
+          "inútil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Preguntar es lo correcto."
+      }
+    ]
+  },
+  {
+    "title": "Cuento quién soy y dónde vivo",
+    "objective": "Dar información personal básica en castellano.",
+    "explanation": "Puedes contar en castellano: «Me llamo Teo», «Tengo seis años», «Vivo en Quinua», «Mi familia tiene ovejas», «Hablo quechua y estoy aprendiendo castellano».",
+    "example": "«Me llamo Teo. Tengo seis años. Vivo en Quinua con mi mamá y mi abuela.»",
+    "guidedPractice": "Di tres frases sobre ti en castellano.",
+    "learned": "Ahora cuento quién soy y dónde vivo en castellano.",
+    "id": "g1.spanishSecond.es.oral.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, se comunica oralmente en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "«Tengo seis años» responde a…",
+        "options": [
+          "¿Cuántos años tienes?",
+          "¿Cómo te llamas?",
+          "¿Dónde vives?",
+          "¿Qué comes?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Responde por la edad."
+      },
+      {
+        "prompt": "«Vivo en Quinua» responde a…",
+        "options": [
+          "¿Dónde vives?",
+          "¿Cómo te llamas?",
+          "¿Cuántos años tienes?",
+          "¿Quién eres?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Responde por el lugar."
+      },
+      {
+        "prompt": "Para decir con quién vives dices…",
+        "options": [
+          "Vivo con mi mamá.",
+          "Tengo seis años.",
+          "Me llamo Teo.",
+          "Gracias."
+        ],
+        "correctIndex": 0,
+        "explanation": "«Vivo con…»."
+      },
+      {
+        "prompt": "«Hablo quechua» significa que…",
+        "options": [
+          "el quechua es tu lengua",
+          "no sabes hablar",
+          "olvidaste el quechua",
+          "hablas inglés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Indica tu lengua."
+      },
+      {
+        "prompt": "Si te preguntan «¿Cómo estás?», respondes…",
+        "options": [
+          "Estoy bien, gracias.",
+          "Me llamo Ana.",
+          "Vivo en Quinua.",
+          "Tengo seis años."
+        ],
+        "correctIndex": 0,
+        "explanation": "«Estoy bien, gracias»."
+      },
+      {
+        "prompt": "Decir tu edad es decir…",
+        "options": [
+          "cuántos años tienes",
+          "dónde vives",
+          "tu nombre",
+          "tu lengua"
+        ],
+        "correctIndex": 0,
+        "explanation": "Los años que tienes."
+      },
+      {
+        "prompt": "«Mi familia tiene ovejas» cuenta sobre…",
+        "options": [
+          "tu familia",
+          "tu edad",
+          "tu nombre",
+          "tu escuela"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuenta sobre tu familia."
+      },
+      {
+        "prompt": "Hablar castellano despacio al empezar…",
+        "options": [
+          "está bien, se aprende con práctica",
+          "está mal",
+          "es vergonzoso",
+          "no sirve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se aprende con práctica."
+      },
+      {
+        "prompt": "Si te equivocas al hablar castellano…",
+        "options": [
+          "te corriges y sigues",
+          "dejas de hablar",
+          "te callas siempre",
+          "cambias de tema"
+        ],
+        "correctIndex": 0,
+        "explanation": "Te corriges y sigues."
+      },
+      {
+        "prompt": "Saber dos lenguas es…",
+        "options": [
+          "una ventaja",
+          "un problema",
+          "una falta",
+          "algo que ocultar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es una ventaja."
+      }
+    ]
+  },
+  {
+    "title": "Las cinco vocales del castellano",
+    "objective": "Reconocer las cinco vocales del castellano, incluidas e y o.",
+    "explanation": "El quechua usa tres vocales: a, i, u. El castellano usa cinco: a, e, i, o, u. Las nuevas son la e y la o: «mesa» lleva e; «oso» lleva o. Escucharlas y decirlas con cuidado ayuda a leer.",
+    "example": "«Mesa» empieza con m y lleva la vocal e; «oso» empieza con o.",
+    "guidedPractice": "Di despacio: a, e, i, o, u. Después busca una palabra con e y otra con o.",
+    "learned": "Ahora reconozco las cinco vocales del castellano.",
+    "id": "g1.spanishSecond.es.reading.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, lee diversos tipos de textos en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "¿Cuántas vocales tiene el castellano?",
+        "options": [
+          "5",
+          "3",
+          "4",
+          "6"
+        ],
+        "correctIndex": 0,
+        "explanation": "a, e, i, o, u."
+      },
+      {
+        "prompt": "¿Cuáles son las vocales que no están en el quechua?",
+        "options": [
+          "e y o",
+          "a e i",
+          "i y u",
+          "a y u"
+        ],
+        "correctIndex": 0,
+        "explanation": "La e y la o."
+      },
+      {
+        "prompt": "¿Con qué vocal empieza «oso»?",
+        "options": [
+          "o",
+          "a",
+          "u",
+          "e"
+        ],
+        "correctIndex": 0,
+        "explanation": "O-so empieza con o."
+      },
+      {
+        "prompt": "¿Qué vocal tiene «mesa» en la primera sílaba?",
+        "options": [
+          "e",
+          "a",
+          "i",
+          "u"
+        ],
+        "correctIndex": 0,
+        "explanation": "Me-sa: lleva e."
+      },
+      {
+        "prompt": "¿Con qué vocal empieza «escuela»?",
+        "options": [
+          "e",
+          "a",
+          "i",
+          "o"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es-cuela empieza con e."
+      },
+      {
+        "prompt": "¿Con qué vocal empieza «agua»?",
+        "options": [
+          "a",
+          "e",
+          "i",
+          "o"
+        ],
+        "correctIndex": 0,
+        "explanation": "A-gua empieza con a."
+      },
+      {
+        "prompt": "«Pelo» y «palo» se diferencian en…",
+        "options": [
+          "la vocal e y la vocal a",
+          "la letra p",
+          "la letra l",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cambia la vocal y cambia el significado."
+      },
+      {
+        "prompt": "«Oso» y «uso» se diferencian en…",
+        "options": [
+          "la primera vocal",
+          "la letra s",
+          "la última letra",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cambia o por u."
+      },
+      {
+        "prompt": "Decir bien la e y la o sirve para…",
+        "options": [
+          "que te entiendan en castellano",
+          "nada",
+          "olvidar el quechua",
+          "leer más rápido sin entender"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayuda a que te entiendan."
+      },
+      {
+        "prompt": "¿Cuál palabra tiene la vocal o?",
+        "options": [
+          "olla",
+          "silla",
+          "hilo",
+          "uña"
+        ],
+        "correctIndex": 0,
+        "explanation": "O-lla empieza con o."
+      }
+    ]
+  },
+  {
+    "title": "Leo sílabas y palabras del castellano",
+    "objective": "Unir sílabas para leer palabras frecuentes del castellano.",
+    "explanation": "Al juntar una consonante con una vocal se forma una sílaba: ma, me, mi, mo, mu. Al juntar sílabas se forman palabras: me-sa, pe-lo, ca-sa, o-lla.",
+    "example": "me + sa = mesa.",
+    "guidedPractice": "Lee en voz alta: ma, me, mi, mo, mu. Luego lee «mesa» y «pelo».",
+    "learned": "Ahora uno sílabas y leo palabras del castellano.",
+    "id": "g1.spanishSecond.es.reading.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, lee diversos tipos de textos en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "me + sa = …",
+        "options": [
+          "mesa",
+          "masa",
+          "misa",
+          "musa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se forma mesa."
+      },
+      {
+        "prompt": "pe + lo = …",
+        "options": [
+          "pelo",
+          "palo",
+          "pila",
+          "polo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se forma pelo."
+      },
+      {
+        "prompt": "ca + sa = …",
+        "options": [
+          "casa",
+          "cosa",
+          "caza",
+          "masa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se forma casa."
+      },
+      {
+        "prompt": "o + lla = …",
+        "options": [
+          "olla",
+          "ella",
+          "ola",
+          "alta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se forma olla."
+      },
+      {
+        "prompt": "¿Cuántas sílabas tiene «escuela»?",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es-cue-la: tres."
+      },
+      {
+        "prompt": "¿Cuántas sílabas tiene «pan»?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pan: una."
+      },
+      {
+        "prompt": "pa + pa = …",
+        "options": [
+          "papa",
+          "pala",
+          "pipa",
+          "pupa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se forma papa."
+      },
+      {
+        "prompt": "¿Qué palabra empieza con «me»?",
+        "options": [
+          "mesa",
+          "casa",
+          "olla",
+          "pelo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Me-sa empieza con me."
+      },
+      {
+        "prompt": "mo + no = …",
+        "options": [
+          "mono",
+          "mano",
+          "mina",
+          "mesa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se forma mono."
+      },
+      {
+        "prompt": "Separar en sílabas sirve para…",
+        "options": [
+          "leer con más facilidad",
+          "escribir sin leer",
+          "olvidar",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Facilita la lectura."
+      }
+    ]
+  },
+  {
+    "title": "Leo los carteles de mi escuela",
+    "objective": "Comprender carteles y rótulos frecuentes en castellano.",
+    "explanation": "En la escuela y la comunidad hay carteles en castellano: «Dirección», «Baño», «Salida», «Silencio», «Botadero de basura», «Posta de salud». Reconocerlos te ayuda a moverte con seguridad.",
+    "example": "Si el cartel dice «Baño», ahí están los servicios higiénicos.",
+    "guidedPractice": "Busca dos carteles de tu escuela y di qué dicen.",
+    "learned": "Ahora leo los carteles más comunes en castellano.",
+    "id": "g1.spanishSecond.es.reading.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, lee diversos tipos de textos en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "El cartel «Baño» indica…",
+        "options": [
+          "los servicios higiénicos",
+          "la dirección",
+          "la salida",
+          "el patio"
+        ],
+        "correctIndex": 0,
+        "explanation": "Indica el baño."
+      },
+      {
+        "prompt": "El cartel «Salida» indica…",
+        "options": [
+          "por dónde salir",
+          "por dónde entrar",
+          "el baño",
+          "la cocina"
+        ],
+        "correctIndex": 0,
+        "explanation": "Por dónde salir."
+      },
+      {
+        "prompt": "«Dirección» en la escuela es…",
+        "options": [
+          "la oficina del director",
+          "el baño",
+          "el patio",
+          "el aula de primero"
+        ],
+        "correctIndex": 0,
+        "explanation": "La oficina de dirección."
+      },
+      {
+        "prompt": "«Posta de salud» es el lugar donde…",
+        "options": [
+          "atienden a los enfermos",
+          "venden pan",
+          "se juega",
+          "se estudia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Atienden la salud."
+      },
+      {
+        "prompt": "«Silencio» pide…",
+        "options": [
+          "no hacer ruido",
+          "hablar fuerte",
+          "correr",
+          "cantar"
+        ],
+        "correctIndex": 0,
+        "explanation": "No hacer ruido."
+      },
+      {
+        "prompt": "«Botadero de basura» indica…",
+        "options": [
+          "dónde echar la basura",
+          "dónde comer",
+          "dónde jugar",
+          "dónde dormir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dónde echar la basura."
+      },
+      {
+        "prompt": "Si no entiendes un cartel…",
+        "options": [
+          "puedes preguntar a un adulto",
+          "debes adivinar",
+          "debes ignorarlo",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Preguntar a un adulto."
+      },
+      {
+        "prompt": "Los carteles usan…",
+        "options": [
+          "pocas palabras y letras grandes",
+          "muchos párrafos",
+          "letras muy pequeñas",
+          "solo dibujos siempre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pocas palabras, letra clara."
+      },
+      {
+        "prompt": "«Peligro» en un cartel avisa que…",
+        "options": [
+          "hay riesgo, hay que tener cuidado",
+          "puedes pasar",
+          "hay comida",
+          "es la salida"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avisa un riesgo."
+      },
+      {
+        "prompt": "Leer carteles en castellano sirve para…",
+        "options": [
+          "orientarte en la escuela y el pueblo",
+          "nada",
+          "olvidar el quechua",
+          "jugar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para orientarte."
+      }
+    ]
+  },
+  {
+    "title": "Leo oraciones en castellano",
+    "objective": "Leer y comprender oraciones cortas en castellano.",
+    "explanation": "Una oración dice algo completo: «Mi mamá cocina mote». Para entenderla, busca quién hace la acción y qué hace. Si hay una palabra que no conoces, pregunta su significado en quechua.",
+    "example": "«El perro cuida la casa»: quién = el perro; qué hace = cuida la casa.",
+    "guidedPractice": "Lee «Mi hermana lleva agua» y di quién lleva el agua.",
+    "learned": "Ahora leo oraciones cortas en castellano y las entiendo.",
+    "id": "g1.spanishSecond.es.reading.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, lee diversos tipos de textos en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "«Mi mamá cocina mote». ¿Quién cocina?",
+        "options": [
+          "mi mamá",
+          "el mote",
+          "mi hermana",
+          "el perro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mi mamá es quien cocina."
+      },
+      {
+        "prompt": "«El perro cuida la casa». ¿Qué hace el perro?",
+        "options": [
+          "cuida la casa",
+          "come la casa",
+          "corre al río",
+          "duerme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuida la casa."
+      },
+      {
+        "prompt": "«Mi hermana lleva agua». ¿Quién lleva el agua?",
+        "options": [
+          "mi hermana",
+          "mi mamá",
+          "el perro",
+          "el abuelo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mi hermana."
+      },
+      {
+        "prompt": "«La oveja come pasto». ¿Qué come la oveja?",
+        "options": [
+          "pasto",
+          "mote",
+          "pan",
+          "papa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Come pasto."
+      },
+      {
+        "prompt": "Si no conoces una palabra, puedes…",
+        "options": [
+          "preguntar qué significa",
+          "saltarla siempre",
+          "inventar",
+          "cerrar el libro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Preguntar su significado."
+      },
+      {
+        "prompt": "«Mi papá trabaja en la chacra». ¿Dónde trabaja?",
+        "options": [
+          "en la chacra",
+          "en la escuela",
+          "en la posta",
+          "en el mercado"
+        ],
+        "correctIndex": 0,
+        "explanation": "En la chacra."
+      },
+      {
+        "prompt": "Una oración empieza con…",
+        "options": [
+          "mayúscula",
+          "punto",
+          "coma",
+          "número"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con mayúscula."
+      },
+      {
+        "prompt": "Una oración termina con…",
+        "options": [
+          "punto",
+          "mayúscula",
+          "coma",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con punto."
+      },
+      {
+        "prompt": "«Teo barre el patio». ¿Qué hace Teo?",
+        "options": [
+          "barre",
+          "corre",
+          "lee",
+          "come"
+        ],
+        "correctIndex": 0,
+        "explanation": "Barre el patio."
+      },
+      {
+        "prompt": "Leer despacio al principio…",
+        "options": [
+          "ayuda a entender",
+          "es señal de que no sabes",
+          "está mal",
+          "no sirve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayuda a comprender."
+      }
+    ]
+  },
+  {
+    "title": "Comprendo un texto corto en castellano",
+    "objective": "Responder preguntas sobre un texto breve en castellano.",
+    "explanation": "Para comprender un texto en una lengua que estás aprendiendo: lee despacio, busca las palabras que ya conoces y vuelve a leer. Las respuestas están en el texto.",
+    "example": "«Teo vive en Quinua. Habla quechua en su casa y castellano en la escuela. Le gusta cuidar sus ovejas.»",
+    "guidedPractice": "Lee el texto del ejemplo y di qué le gusta hacer a Teo.",
+    "learned": "Ahora comprendo un texto corto en castellano.",
+    "id": "g1.spanishSecond.es.reading.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, lee diversos tipos de textos en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "¿Dónde vive Teo?",
+        "options": [
+          "en Quinua",
+          "en Lima",
+          "en la escuela",
+          "en el cerro"
+        ],
+        "correctIndex": 0,
+        "explanation": "El texto dice Quinua."
+      },
+      {
+        "prompt": "¿Qué lengua habla Teo en su casa?",
+        "options": [
+          "quechua",
+          "inglés",
+          "solo castellano",
+          "ninguna"
+        ],
+        "correctIndex": 0,
+        "explanation": "Habla quechua en casa."
+      },
+      {
+        "prompt": "¿Qué lengua usa en la escuela?",
+        "options": [
+          "castellano",
+          "inglés",
+          "solo quechua",
+          "ninguna"
+        ],
+        "correctIndex": 0,
+        "explanation": "Castellano en la escuela."
+      },
+      {
+        "prompt": "¿Qué le gusta hacer a Teo?",
+        "options": [
+          "cuidar sus ovejas",
+          "pescar",
+          "viajar a Lima",
+          "pintar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le gusta cuidar sus ovejas."
+      },
+      {
+        "prompt": "Teo habla…",
+        "options": [
+          "dos lenguas",
+          "una sola lengua",
+          "ninguna lengua",
+          "tres lenguas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quechua y castellano."
+      },
+      {
+        "prompt": "Para responder estas preguntas conviene…",
+        "options": [
+          "volver a leer el texto",
+          "adivinar",
+          "preguntar a otro",
+          "inventar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Volver a leer el texto."
+      },
+      {
+        "prompt": "Si una palabra del texto no la conoces…",
+        "options": [
+          "puedes preguntar su significado",
+          "dejas de leer",
+          "cambias el texto",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Preguntas su significado."
+      },
+      {
+        "prompt": "El texto trata principalmente de…",
+        "options": [
+          "Teo y sus dos lenguas",
+          "la escuela de Quinua",
+          "las ovejas del pueblo",
+          "un viaje"
+        ],
+        "correctIndex": 0,
+        "explanation": "De Teo y sus lenguas."
+      },
+      {
+        "prompt": "¿El texto dice que Teo tiene un perro?",
+        "options": [
+          "no lo dice",
+          "sí lo dice",
+          "dice que tiene dos",
+          "dice que no quiere"
+        ],
+        "correctIndex": 0,
+        "explanation": "Esa información no está en el texto."
+      },
+      {
+        "prompt": "Hablar quechua en casa y castellano en la escuela…",
+        "options": [
+          "es normal y valioso",
+          "es un error",
+          "confunde siempre",
+          "hay que evitarlo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es normal y valioso."
+      }
+    ]
+  },
+  {
+    "title": "Escribo mi nombre y palabras conocidas",
+    "objective": "Escribir el nombre propio y palabras frecuentes en castellano.",
+    "explanation": "Tu nombre se escribe igual en quechua y en castellano, con mayúscula al inicio: Rosa, Teo. También puedes escribir palabras que ya dices: casa, agua, pan, mesa.",
+    "example": "Se escribe «Rosa», con R mayúscula; y «agua», con a minúscula.",
+    "guidedPractice": "Escribe tu nombre y tres palabras en castellano.",
+    "learned": "Ahora escribo mi nombre y palabras conocidas en castellano.",
+    "id": "g1.spanishSecond.es.writing.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, escribe diversos tipos de textos en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "Los nombres de personas se escriben con…",
+        "options": [
+          "mayúscula al inicio",
+          "todo en minúscula",
+          "todo en mayúscula",
+          "números"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mayúscula inicial."
+      },
+      {
+        "prompt": "¿Cómo se escribe «agua»?",
+        "options": [
+          "agua",
+          "awa",
+          "agüa",
+          "agwa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe agua."
+      },
+      {
+        "prompt": "¿Cómo se escribe «casa»?",
+        "options": [
+          "casa",
+          "kasa",
+          "caza",
+          "cassa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe casa con c y s."
+      },
+      {
+        "prompt": "¿Cómo se escribe «pan»?",
+        "options": [
+          "pan",
+          "pam",
+          "ppan",
+          "paan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe pan."
+      },
+      {
+        "prompt": "¿Cómo se escribe «mesa»?",
+        "options": [
+          "mesa",
+          "meza",
+          "messa",
+          "mes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe mesa con s."
+      },
+      {
+        "prompt": "Las palabras se escriben…",
+        "options": [
+          "de izquierda a derecha",
+          "de derecha a izquierda",
+          "de abajo arriba",
+          "en círculo"
+        ],
+        "correctIndex": 0,
+        "explanation": "De izquierda a derecha."
+      },
+      {
+        "prompt": "Dentro de una palabra…",
+        "options": [
+          "no se dejan espacios",
+          "se deja un espacio por letra",
+          "se ponen puntos",
+          "se usan números"
+        ],
+        "correctIndex": 0,
+        "explanation": "No se dejan espacios."
+      },
+      {
+        "prompt": "Si escribo «rosa» para el nombre de una persona, falta…",
+        "options": [
+          "la mayúscula inicial",
+          "un punto",
+          "una coma",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Falta la mayúscula."
+      },
+      {
+        "prompt": "Escribir tu nombre sirve para…",
+        "options": [
+          "identificar tus trabajos",
+          "nada",
+          "dibujar",
+          "contar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Identifica lo que es tuyo."
+      },
+      {
+        "prompt": "Si no sabes cómo se escribe una palabra…",
+        "options": [
+          "puedes preguntar o buscarla en un cartel",
+          "la inventas",
+          "no la escribes nunca",
+          "la borras"
+        ],
+        "correctIndex": 0,
+        "explanation": "Preguntar o buscar un modelo."
+      }
+    ]
+  },
+  {
+    "title": "Copio oraciones con mayúscula y punto",
+    "objective": "Copiar oraciones en castellano respetando mayúscula inicial y punto final.",
+    "explanation": "Al copiar una oración, se mira letra por letra, se empieza con mayúscula y se termina con punto. Entre palabra y palabra se deja un espacio.",
+    "example": "Copio: «Mi mamá cocina mote.»",
+    "guidedPractice": "Copia dos oraciones del cartel de tu aula.",
+    "learned": "Ahora copio oraciones con mayúscula y punto.",
+    "id": "g1.spanishSecond.es.writing.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, escribe diversos tipos de textos en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "Al copiar una oración, empiezo con…",
+        "options": [
+          "mayúscula",
+          "minúscula",
+          "punto",
+          "coma"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con mayúscula."
+      },
+      {
+        "prompt": "Y termino con…",
+        "options": [
+          "punto",
+          "coma",
+          "espacio",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con punto."
+      },
+      {
+        "prompt": "Entre palabra y palabra dejo…",
+        "options": [
+          "un espacio",
+          "ningún espacio",
+          "un punto",
+          "una coma"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un espacio."
+      },
+      {
+        "prompt": "¿Cuál copia está bien hecha?",
+        "options": [
+          "Mi mamá cocina mote.",
+          "mi mamá cocina mote (sin mayúscula ni punto)",
+          "MiMamáCocinaMote. (sin espacios)",
+          "Mi Mamá Cocina Mote. (mayúscula en cada palabra)"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mayúscula inicial, espacios y punto."
+      },
+      {
+        "prompt": "Al copiar conviene mirar…",
+        "options": [
+          "letra por letra",
+          "solo la primera palabra",
+          "nada",
+          "el dibujo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Letra por letra."
+      },
+      {
+        "prompt": "Si copio «mi mamá cocina mote» me falta…",
+        "options": [
+          "la mayúscula y el punto",
+          "un espacio",
+          "una palabra",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mayúscula inicial y punto final."
+      },
+      {
+        "prompt": "Copiar bien ayuda a…",
+        "options": [
+          "aprender cómo se escribe",
+          "olvidar",
+          "leer menos",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aprender la escritura correcta."
+      },
+      {
+        "prompt": "Después de copiar conviene…",
+        "options": [
+          "revisar lo escrito",
+          "borrar todo",
+          "esconderlo",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Revisar lo escrito."
+      },
+      {
+        "prompt": "Si mi letra no se entiende…",
+        "options": [
+          "escribo con más cuidado",
+          "no importa",
+          "el lector adivina",
+          "está bien igual"
+        ],
+        "correctIndex": 0,
+        "explanation": "Escribir con más cuidado."
+      },
+      {
+        "prompt": "Copiar no es lo mismo que…",
+        "options": [
+          "escribir mis propias ideas",
+          "leer",
+          "mirar",
+          "revisar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Copiar es un paso previo a escribir solo."
+      }
+    ]
+  },
+  {
+    "title": "Escribo una lista en castellano",
+    "objective": "Escribir listas sencillas de uso cotidiano en castellano.",
+    "explanation": "Una lista ayuda a recordar. Se escribe una palabra debajo de otra. Ejemplo de lista para la feria: papa, sal, fósforos, jabón.",
+    "example": "Lista para la escuela: cuaderno, lápiz, borrador.",
+    "guidedPractice": "Escribe una lista de tres cosas que necesitas mañana.",
+    "learned": "Ahora escribo listas en castellano.",
+    "id": "g1.spanishSecond.es.writing.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, escribe diversos tipos de textos en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "Una lista sirve para…",
+        "options": [
+          "no olvidar cosas",
+          "contar un cuento",
+          "saludar",
+          "cantar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayuda a recordar."
+      },
+      {
+        "prompt": "En una lista, las palabras van…",
+        "options": [
+          "una debajo de otra",
+          "todas pegadas",
+          "en una sola línea sin separar",
+          "sin orden"
+        ],
+        "correctIndex": 0,
+        "explanation": "Una debajo de otra."
+      },
+      {
+        "prompt": "¿Cuál es una lista para la escuela?",
+        "options": [
+          "cuaderno, lápiz, borrador",
+          "arroz, sal, aceite",
+          "oveja, vaca, cuy",
+          "lluvia, sol, viento"
+        ],
+        "correctIndex": 0,
+        "explanation": "Son útiles escolares."
+      },
+      {
+        "prompt": "¿Cuál es una lista de alimentos?",
+        "options": [
+          "papa, sal, aceite",
+          "cuaderno, lápiz",
+          "mesa, silla",
+          "lluvia, sol"
+        ],
+        "correctIndex": 0,
+        "explanation": "Son alimentos."
+      },
+      {
+        "prompt": "Si olvidé un producto en la lista…",
+        "options": [
+          "lo agrego al final",
+          "empiezo de nuevo",
+          "borro todo",
+          "no se puede"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se agrega al final."
+      },
+      {
+        "prompt": "Las listas pueden llevar…",
+        "options": [
+          "guiones o números",
+          "solo dibujos",
+          "muchas oraciones",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Guiones o números."
+      },
+      {
+        "prompt": "Antes de ir a la tienda conviene…",
+        "options": [
+          "leer la lista",
+          "olvidarla",
+          "romperla",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Leer la lista."
+      },
+      {
+        "prompt": "Una lista es un texto…",
+        "options": [
+          "corto y práctico",
+          "largo",
+          "con muchas oraciones",
+          "secreto"
+        ],
+        "correctIndex": 0,
+        "explanation": "Corto y práctico."
+      },
+      {
+        "prompt": "Si escribo una palabra mal en la lista…",
+        "options": [
+          "la corrijo",
+          "la dejo igual",
+          "boto la hoja",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se corrige."
+      },
+      {
+        "prompt": "Escribir listas en castellano me ayuda a…",
+        "options": [
+          "practicar palabras nuevas",
+          "olvidar el quechua",
+          "nada",
+          "leer menos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Practicar vocabulario nuevo."
+      }
+    ]
+  },
+  {
+    "title": "Escribo una oración sobre un dibujo",
+    "objective": "Escribir una oración en castellano que describa una imagen.",
+    "explanation": "Mira el dibujo: ¿quién aparece? ¿qué hace? Escribe una oración con esas dos partes, con mayúscula al inicio y punto al final. Si una palabra te falta en castellano, pregúntala.",
+    "example": "Dibujo: una niña riega una planta. Oración: «La niña riega la planta.»",
+    "guidedPractice": "Dibuja algo de tu casa y escribe una oración sobre tu dibujo.",
+    "learned": "Ahora escribo una oración en castellano sobre un dibujo.",
+    "id": "g1.spanishSecond.es.writing.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, escribe diversos tipos de textos en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "Antes de escribir sobre un dibujo…",
+        "options": [
+          "lo observo",
+          "escribo sin mirar",
+          "lo tapo",
+          "lo borro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primero se observa."
+      },
+      {
+        "prompt": "Dibujo: una niña riega una planta. La mejor oración es…",
+        "options": [
+          "La niña riega la planta.",
+          "Niña planta riega.",
+          "Riega.",
+          "La planta niña."
+        ],
+        "correctIndex": 0,
+        "explanation": "Dice quién y qué hace."
+      },
+      {
+        "prompt": "Una oración sobre un dibujo debe…",
+        "options": [
+          "decir lo que se ve",
+          "contar otra cosa",
+          "ser solo una palabra",
+          "no tener punto"
+        ],
+        "correctIndex": 0,
+        "explanation": "Decir lo que se ve."
+      },
+      {
+        "prompt": "Dibujo: un hombre carga leña. Oración correcta…",
+        "options": [
+          "El hombre carga leña.",
+          "Hombre leña carga el.",
+          "Carga.",
+          "El carga hombre leña."
+        ],
+        "correctIndex": 0,
+        "explanation": "El hombre carga leña."
+      },
+      {
+        "prompt": "Si me falta una palabra en castellano…",
+        "options": [
+          "pregunto cómo se dice",
+          "escribo en quechua y ya",
+          "dejo en blanco",
+          "borro la oración"
+        ],
+        "correctIndex": 0,
+        "explanation": "Preguntar amplía tu vocabulario."
+      },
+      {
+        "prompt": "Mi oración termina con…",
+        "options": [
+          "punto",
+          "coma",
+          "nada",
+          "número"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con punto."
+      },
+      {
+        "prompt": "Mi oración empieza con…",
+        "options": [
+          "mayúscula",
+          "minúscula",
+          "punto",
+          "espacio"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con mayúscula."
+      },
+      {
+        "prompt": "Si escribo algo que no está en el dibujo…",
+        "options": [
+          "no describe la imagen",
+          "está mejor",
+          "da igual",
+          "es más correcto"
+        ],
+        "correctIndex": 0,
+        "explanation": "No describe lo que se ve."
+      },
+      {
+        "prompt": "Después de escribir conviene…",
+        "options": [
+          "leer y corregir",
+          "borrar",
+          "esconder",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Leer y corregir."
+      },
+      {
+        "prompt": "Escribir una oración propia es…",
+        "options": [
+          "más que copiar: son tus ideas",
+          "lo mismo que copiar",
+          "imposible",
+          "solo para grandes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Son tus propias ideas."
+      }
+    ]
+  },
+  {
+    "title": "Escribo un recado en castellano",
+    "objective": "Escribir un recado breve en castellano con destinatario, mensaje y nombre.",
+    "explanation": "Un recado corto tiene: a quién va dirigido, el mensaje y tu nombre. Sirve para avisar algo cuando no estás.",
+    "example": "«Mamá: fui a la chacra con mi tío. Vuelvo a las cinco. Teo.»",
+    "guidedPractice": "Escribe un recado en castellano para alguien de tu casa.",
+    "learned": "Ahora escribo un recado corto en castellano.",
+    "id": "g1.spanishSecond.es.writing.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=94 — Castellano como segunda lengua, escribe diversos tipos de textos en castellano como segunda lengua, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Apoyos en quechua pendientes de revisión.",
+    "questions": [
+      {
+        "prompt": "Un recado tiene…",
+        "options": [
+          "destinatario, mensaje y nombre",
+          "solo dibujos",
+          "solo números",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Esas tres partes."
+      },
+      {
+        "prompt": "En «Mamá: fui a la chacra…», el destinatario es…",
+        "options": [
+          "mamá",
+          "el tío",
+          "Teo",
+          "la chacra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Va dirigido a mamá."
+      },
+      {
+        "prompt": "¿Quién escribe ese recado?",
+        "options": [
+          "Teo",
+          "mamá",
+          "el tío",
+          "no se sabe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lo firma Teo."
+      },
+      {
+        "prompt": "El recado avisa…",
+        "options": [
+          "adónde fue y cuándo vuelve",
+          "qué comió",
+          "qué estudió",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Adónde fue y cuándo vuelve."
+      },
+      {
+        "prompt": "Un recado debe ser…",
+        "options": [
+          "corto y claro",
+          "largo y confuso",
+          "secreto",
+          "sin nombre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Corto y claro."
+      },
+      {
+        "prompt": "Si no pongo mi nombre…",
+        "options": [
+          "no sabrán quién lo escribió",
+          "igual lo saben",
+          "es mejor",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "No sabrán quién escribió."
+      },
+      {
+        "prompt": "El recado se deja…",
+        "options": [
+          "donde lo puedan ver",
+          "escondido",
+          "en la calle",
+          "en el río"
+        ],
+        "correctIndex": 0,
+        "explanation": "Donde puedan verlo."
+      },
+      {
+        "prompt": "Avisar la hora de regreso sirve para…",
+        "options": [
+          "que la familia no se preocupe",
+          "nada",
+          "confundir",
+          "molestar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Evita preocupaciones."
+      },
+      {
+        "prompt": "¿Cuál es un buen recado?",
+        "options": [
+          "Abuela: traje tu pan. Ana.",
+          "pan",
+          "Había una vez un pan.",
+          "¿Pan?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tiene destinatario, mensaje y firma."
+      },
+      {
+        "prompt": "Escribir recados en castellano sirve para…",
+        "options": [
+          "comunicarte con quien no habla quechua",
+          "nada",
+          "olvidar el quechua",
+          "jugar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Te comunica con más personas."
+      }
+    ]
+  }
+]
