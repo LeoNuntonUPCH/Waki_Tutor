@@ -66,6 +66,9 @@ class _ResultCardState extends State<ResultCard> {
   @override
   Widget build(BuildContext context) {
     final t = widget.text;
+    final name = widget.studentName.trim().isEmpty
+        ? t('Sin nombre', 'Mana sutiyuq')
+        : widget.studentName;
     final slot = widget.slot;
     final attempt = widget.attempt;
     final date = attempt.finishedAt.toLocal();
@@ -109,7 +112,7 @@ class _ResultCardState extends State<ResultCard> {
                       ),
                       const Divider(),
                       Text(
-                        '${t("Nombre", "Suti")}: ${widget.studentName}',
+                        '${t("Nombre", "Suti")}: $name',
                         style: const TextStyle(fontWeight: FontWeight.bold),
                       ),
                       Text('${t("Grado", "Ñiqi")}: ${slot.grade}.º'),

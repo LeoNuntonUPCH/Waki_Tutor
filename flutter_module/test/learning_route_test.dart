@@ -219,6 +219,7 @@ void main() {
       expect(find.text('Kunan yachasaq…'), findsOneWidget);
       await answerRound(tester, 6);
       expect(find.text('6/10 · A'), findsOneWidget);
+      expect(find.text('Suti: Mana sutiyuq'), findsOneWidget);
       expect(tester.takeException(), isNull);
     },
   );
