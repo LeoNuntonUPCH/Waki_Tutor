@@ -23,4 +23,4 @@ Desde la raíz Android ejecutar:
 
     .\gradlew.bat :app:assembleDebug :app:testDebugUnitTest
 
-El selector, la visualización del archivo en destino y la revisión lingüística quedan pendientes de comprobación humana.
+El usuario confirmó «3.5 validado» el 12/12/2026 para el APK con la muestra. La revisión lingüística y las pruebas con ambos grados completos siguen pendientes.
