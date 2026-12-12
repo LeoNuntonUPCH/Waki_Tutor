@@ -11,6 +11,15 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.KawsayEdge">
 
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.results"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/result_paths" />
+        </provider>
+
         <activity
             android:name=".ui.FlutterPreviewActivity"
             android:exported="true"

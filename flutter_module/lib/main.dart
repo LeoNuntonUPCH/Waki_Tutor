@@ -118,12 +118,26 @@ class _WasiTutorState extends State<WasiTutor> {
               .length,
   };
 
+  void saveLessonProgress(
+    String lessonId,
+    int questionIndex,
+    int correctCount,
+  ) => changeState(() {
+    lessonProgress[lessonId] = [questionIndex, correctCount];
+  });
+
+  void clearLessonProgress(String lessonId) {
+    if (!lessonProgress.containsKey(lessonId)) return;
+    changeState(() => lessonProgress.remove(lessonId));
+  }
+
   Future<void> saveLearningAttempt(LearningAttempt attempt) async {
     final owner = activeProfileId;
     final index = profiles.indexWhere((profile) => profile.id == owner);
     if (index < 0) throw StateError('Missing student profile');
     setState(() {
       final profile = profiles[index];
+      lessonProgress.remove(attempt.lessonId);
       profiles[index] = StudentProfile.fromJson({
         ...profile.toJson(),
         'learningProgress': (profile.learningProgress ?? LearningProgress())
@@ -609,9 +623,12 @@ class _WasiTutorState extends State<WasiTutor> {
                               ? HomeLanguage.quechua
                               : HomeLanguage.spanish,
                           progress: learningProgress,
+                          lessonProgress: lessonProgress,
                           studentName: studentName,
                           changeGrade: (g) => changeState(() => grade = g),
                           onAttempt: saveLearningAttempt,
+                          onLessonProgress: saveLessonProgress,
+                          onClearLessonProgress: clearLessonProgress,
                         ),
                         TutorPage(
                           profileId: activeProfileId,
