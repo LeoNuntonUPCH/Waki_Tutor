@@ -1,5 +1,127 @@
 [
   {
+    "title": "Contamos hasta cinco",
+    "objective": "Contar hasta cinco objetos tocando cada uno una sola vez.",
+    "explanation": "Toca cada cosa mientras dices un número: uno, dos, tres, cuatro, cinco. El último número que dices es cuántas cosas hay.",
+    "example": "Hay tres papas: ● ● ●. Las tocas y dices: uno, dos, tres. Son 3 papas.",
+    "guidedPractice": "Levanta dos dedos y cúentalos en voz alta. Ahora levanta cinco y vuelve a contar.",
+    "learned": "Ahora puedo contar hasta cinco objetos sin saltarme ninguno.",
+    "id": "g1.math.es.quantity.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor.",
+    "questions": [
+      {
+        "prompt": "¿Cuántas papas hay?\n\n● ●",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tocas dos veces: uno, dos. Hay 2 papas."
+      },
+      {
+        "prompt": "¿Cuántas papas hay?\n\n● ● ● ●",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cuentas: uno, dos, tres, cuatro. Hay 4 papas."
+      },
+      {
+        "prompt": "¿Cuántas papas hay?\n\n●",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hay una sola papa."
+      },
+      {
+        "prompt": "¿Cuántas papas hay?\n\n● ● ● ● ●",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cuentas hasta cinco. Hay 5 papas."
+      },
+      {
+        "prompt": "¿Cuántas papas hay?\n\n● ● ●",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cuentas: uno, dos, tres. Hay 3 papas."
+      },
+      {
+        "prompt": "Cuentas: uno, dos, tres. ¿Qué número sigue?",
+        "options": [
+          "cinco",
+          "cuatro",
+          "dos",
+          "seis"
+        ],
+        "correctIndex": 1,
+        "explanation": "Después de tres viene cuatro."
+      },
+      {
+        "prompt": "Mariana cuenta sus ovejas: uno, dos, tres, cuatro. ¿Cuántas ovejas tiene?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "correctIndex": 1,
+        "explanation": "El último número que dijo fue cuatro. Tiene 4 ovejas."
+      },
+      {
+        "prompt": "¿Cuál grupo tiene cinco semillas?",
+        "options": [
+          "● ● ● ●",
+          "● ● ● ● ●",
+          "● ● ●",
+          "● ●"
+        ],
+        "correctIndex": 1,
+        "explanation": "El segundo grupo tiene cinco puntos."
+      },
+      {
+        "prompt": "Si tocas la misma papa dos veces al contar, ¿qué pasa?",
+        "options": [
+          "Cuentas de más",
+          "Cuentas bien",
+          "Cuentas de menos",
+          "No pasa nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cada cosa se toca una sola vez; si no, el número sale más grande."
+      },
+      {
+        "prompt": "¿Cuántos cuyes hay?\n\n● ● ● ● ●",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "3"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuentas uno por uno hasta cinco. Hay 5 cuyes."
+      }
+    ]
+  },
+  {
     "title": "Contamos semillas hasta diez",
     "objective": "Contar hasta diez objetos sin saltar ni repetir ninguno.",
     "explanation": "Señala cada semilla una sola vez y di un número: uno, dos, tres… El último número te dice cuántas semillas hay.",
@@ -122,6 +244,1104 @@
     ]
   },
   {
+    "title": "Más, menos o igual",
+    "objective": "Comparar dos grupos y decir cuál tiene más, cuál menos o si son iguales.",
+    "explanation": "Cuenta cada grupo y compara los números. El grupo con el número más grande tiene más. Si los dos números son el mismo, hay la misma cantidad.",
+    "example": "Grupo A: ● ● ● ● y grupo B: ● ●. A tiene 4 y B tiene 2, así que A tiene más.",
+    "guidedPractice": "Pon tres piedritas en una mano y cinco en la otra. ¿Cuál mano tiene menos?",
+    "learned": "Ahora puedo comparar dos grupos y decir cuál tiene más o menos.",
+    "id": "g1.math.es.quantity.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor.",
+    "questions": [
+      {
+        "prompt": "¿Qué grupo tiene más?\n\nA: ● ● ●\nB: ● ● ● ● ● ●",
+        "options": [
+          "A",
+          "B",
+          "Los dos igual",
+          "Ninguno"
+        ],
+        "correctIndex": 1,
+        "explanation": "A tiene 3 y B tiene 6. B tiene más."
+      },
+      {
+        "prompt": "¿Qué grupo tiene menos?\n\nA: ● ●\nB: ● ● ● ● ●",
+        "options": [
+          "A",
+          "B",
+          "Los dos igual",
+          "Ninguno"
+        ],
+        "correctIndex": 0,
+        "explanation": "A tiene 2 y B tiene 5. A tiene menos."
+      },
+      {
+        "prompt": "¿Son iguales?\n\nA: ● ● ● ●\nB: ● ● ● ●",
+        "options": [
+          "Sí, los dos tienen 4",
+          "No, A tiene más",
+          "No, B tiene más",
+          "No se puede saber"
+        ],
+        "correctIndex": 0,
+        "explanation": "Los dos grupos tienen 4. Son iguales."
+      },
+      {
+        "prompt": "Juan tiene 7 mazorcas y Rosa tiene 5. ¿Quién tiene más?",
+        "options": [
+          "Juan",
+          "Rosa",
+          "Los dos igual",
+          "Nadie"
+        ],
+        "correctIndex": 0,
+        "explanation": "7 es mayor que 5, así que Juan tiene más."
+      },
+      {
+        "prompt": "¿Qué número es mayor: 8 o 6?",
+        "options": [
+          "6",
+          "8",
+          "Son iguales",
+          "Ninguno"
+        ],
+        "correctIndex": 1,
+        "explanation": "8 viene después de 6 al contar, así que 8 es mayor."
+      },
+      {
+        "prompt": "¿Qué número es menor: 3 o 9?",
+        "options": [
+          "3",
+          "9",
+          "Son iguales",
+          "Ninguno"
+        ],
+        "correctIndex": 0,
+        "explanation": "3 viene antes que 9 al contar, así que 3 es menor."
+      },
+      {
+        "prompt": "En el corral hay 6 ovejas y 6 cabras. ¿Qué es cierto?",
+        "options": [
+          "Hay más ovejas",
+          "Hay más cabras",
+          "Hay la misma cantidad",
+          "No hay animales"
+        ],
+        "correctIndex": 2,
+        "explanation": "6 y 6 son el mismo número: hay la misma cantidad."
+      },
+      {
+        "prompt": "Para saber qué grupo tiene más, ¿qué haces primero?",
+        "options": [
+          "Cuento cada grupo",
+          "Adivino",
+          "Miro el color",
+          "Miro el tamaño"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primero cuentas cada grupo y después comparas los números."
+      },
+      {
+        "prompt": "¿Qué grupo tiene más?\n\nA: ● ● ● ● ● ● ● ●\nB: ● ● ● ● ● ● ●",
+        "options": [
+          "A",
+          "B",
+          "Los dos igual",
+          "Ninguno"
+        ],
+        "correctIndex": 0,
+        "explanation": "A tiene 8 y B tiene 7. A tiene más, por uno."
+      },
+      {
+        "prompt": "Ana tiene 4 panes y Luis tiene 9. ¿Cuántos panes de más tiene Luis?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 2,
+        "explanation": "De 4 a 9 hay 5. Luis tiene 5 panes más."
+      }
+    ]
+  },
+  {
+    "title": "Contamos hasta veinte",
+    "objective": "Contar y reconocer cantidades hasta veinte.",
+    "explanation": "Después de diez sigues contando: once, doce, trece… hasta veinte. Cuando llegas a diez puedes hacer un grupo y seguir con los que sobran.",
+    "example": "Hay 10 semillas en un montón y 3 sueltas. En total son trece: 13.",
+    "guidedPractice": "Junta diez piedritas en un grupo. Agrega cuatro más. ¿Cuántas tienes?",
+    "learned": "Ahora puedo contar hasta veinte y sé cómo siguen los números después del diez.",
+    "id": "g1.math.es.quantity.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor.",
+    "questions": [
+      {
+        "prompt": "¿Qué número sigue después del diez?",
+        "options": [
+          "once",
+          "doce",
+          "nueve",
+          "veinte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Después de diez viene once."
+      },
+      {
+        "prompt": "¿Qué número va entre 13 y 15?",
+        "options": [
+          "12",
+          "14",
+          "16",
+          "11"
+        ],
+        "correctIndex": 1,
+        "explanation": "El orden es 13, 14, 15."
+      },
+      {
+        "prompt": "Hay 10 papas en un saco y 5 fuera. ¿Cuántas hay?",
+        "options": [
+          "14",
+          "15",
+          "16",
+          "13"
+        ],
+        "correctIndex": 1,
+        "explanation": "10 y 5 más son 15."
+      },
+      {
+        "prompt": "¿Cuál es el número más grande?",
+        "options": [
+          "12",
+          "18",
+          "9",
+          "15"
+        ],
+        "correctIndex": 1,
+        "explanation": "18 es el mayor de los cuatro."
+      },
+      {
+        "prompt": "¿Qué número viene antes del 20?",
+        "options": [
+          "18",
+          "19",
+          "21",
+          "17"
+        ],
+        "correctIndex": 1,
+        "explanation": "Antes de veinte viene diecinueve."
+      },
+      {
+        "prompt": "Cuenta de dos en dos: 2, 4, 6, ¿qué sigue?",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "correctIndex": 1,
+        "explanation": "Contando de dos en dos después de 6 viene 8."
+      },
+      {
+        "prompt": "¿Cómo se escribe diecisiete?",
+        "options": [
+          "16",
+          "17",
+          "18",
+          "70"
+        ],
+        "correctIndex": 1,
+        "explanation": "Diecisiete se escribe 17."
+      },
+      {
+        "prompt": "Hay 11 cuyes. ¿Cuántos faltan para llegar a 15?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "correctIndex": 1,
+        "explanation": "De 11 a 15 hay 4."
+      },
+      {
+        "prompt": "¿Qué número es menor: 16 o 12?",
+        "options": [
+          "16",
+          "12",
+          "Son iguales",
+          "Ninguno"
+        ],
+        "correctIndex": 1,
+        "explanation": "12 viene antes que 16."
+      },
+      {
+        "prompt": "Si tengo 20 semillas y todas están en montones de diez, ¿cuántos montones hay?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "20"
+        ],
+        "correctIndex": 1,
+        "explanation": "Veinte son dos montones de diez."
+      }
+    ]
+  },
+  {
+    "title": "El que va antes y el que va después",
+    "objective": "Decir qué número va antes y cuál va después de otro, hasta veinte.",
+    "explanation": "Los números van en fila, como las paradas de un camino. El que va antes es uno menos y el que va después es uno más.",
+    "example": "Para el 7: antes va el 6 y después va el 8.",
+    "guidedPractice": "Di en voz alta del 5 al 12. Ahora dilo al revés, del 12 al 5.",
+    "learned": "Ahora puedo decir el número anterior y el siguiente hasta veinte.",
+    "id": "g1.math.es.quantity.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor.",
+    "questions": [
+      {
+        "prompt": "¿Qué número va después del 6?",
+        "options": [
+          "5",
+          "7",
+          "8",
+          "4"
+        ],
+        "correctIndex": 1,
+        "explanation": "Después de 6 viene 7, uno más."
+      },
+      {
+        "prompt": "¿Qué número va antes del 9?",
+        "options": [
+          "10",
+          "8",
+          "7",
+          "11"
+        ],
+        "correctIndex": 1,
+        "explanation": "Antes de 9 viene 8, uno menos."
+      },
+      {
+        "prompt": "Completa: 11, 12, __, 14",
+        "options": [
+          "10",
+          "13",
+          "15",
+          "16"
+        ],
+        "correctIndex": 1,
+        "explanation": "Entre 12 y 14 va el 13."
+      },
+      {
+        "prompt": "Completa: 17, 18, 19, __",
+        "options": [
+          "16",
+          "20",
+          "21",
+          "15"
+        ],
+        "correctIndex": 1,
+        "explanation": "Después de 19 viene 20."
+      },
+      {
+        "prompt": "¿Qué número va antes del 1 al contar?",
+        "options": [
+          "El cero",
+          "El dos",
+          "El diez",
+          "Ninguno, el 1 es el primero al contar objetos"
+        ],
+        "correctIndex": 3,
+        "explanation": "Al contar objetos empezamos en 1; el cero significa que no hay nada."
+      },
+      {
+        "prompt": "Ordena de menor a mayor: 9, 4, 7",
+        "options": [
+          "4, 7, 9",
+          "9, 7, 4",
+          "7, 4, 9",
+          "4, 9, 7"
+        ],
+        "correctIndex": 0,
+        "explanation": "El más pequeño es 4 y el más grande 9."
+      },
+      {
+        "prompt": "Ordena de mayor a menor: 12, 20, 15",
+        "options": [
+          "12, 15, 20",
+          "20, 15, 12",
+          "15, 20, 12",
+          "20, 12, 15"
+        ],
+        "correctIndex": 1,
+        "explanation": "Empiezas por el más grande: 20, luego 15 y al final 12."
+      },
+      {
+        "prompt": "La parada 8 del camino ya está hecha. ¿Cuál sigue?",
+        "options": [
+          "7",
+          "9",
+          "10",
+          "8"
+        ],
+        "correctIndex": 1,
+        "explanation": "Después de la 8 sigue la 9."
+      },
+      {
+        "prompt": "¿Cuál es el número que está justo entre 15 y 17?",
+        "options": [
+          "14",
+          "16",
+          "18",
+          "15"
+        ],
+        "correctIndex": 1,
+        "explanation": "Entre 15 y 17 está el 16."
+      },
+      {
+        "prompt": "Si cuentas hacia atrás desde 5, ¿qué dices después de 4?",
+        "options": [
+          "5",
+          "3",
+          "6",
+          "2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hacia atrás: 5, 4, 3."
+      }
+    ]
+  },
+  {
+    "title": "Juntamos: sumas hasta diez",
+    "objective": "Juntar dos cantidades y decir cuántas hay en total, hasta diez.",
+    "explanation": "Juntar es poner los dos grupos y contar todo. Puedes empezar desde el número más grande y seguir contando.",
+    "example": "3 papas y 2 papas: cuentas 3… 4, 5. En total 5 papas.",
+    "guidedPractice": "Pon 4 piedritas y agrega 3. Cuenta todas. ¿Cuántas son?",
+    "learned": "Ahora puedo juntar dos grupos y decir el total hasta diez.",
+    "id": "g1.math.es.quantity.l06",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor.",
+    "questions": [
+      {
+        "prompt": "2 + 3 =",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Empiezas en 3 y cuentas dos más: 4, 5."
+      },
+      {
+        "prompt": "4 + 4 =",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "6"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cuatro y cuatro son ocho."
+      },
+      {
+        "prompt": "Hay 5 ovejas y llegan 2 más. ¿Cuántas hay?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "5"
+        ],
+        "correctIndex": 1,
+        "explanation": "5 y 2 más son 7 ovejas."
+      },
+      {
+        "prompt": "1 + 6 =",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "5"
+        ],
+        "correctIndex": 1,
+        "explanation": "Empiezas en 6 y cuentas uno más: 7."
+      },
+      {
+        "prompt": "Juntas ● ● ● y ● ● ● ●. ¿Cuántos puntos hay?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tres y cuatro son siete."
+      },
+      {
+        "prompt": "3 + 0 =",
+        "options": [
+          "0",
+          "3",
+          "4",
+          "6"
+        ],
+        "correctIndex": 1,
+        "explanation": "Si no agregas nada, sigue habiendo 3."
+      },
+      {
+        "prompt": "¿Cuánto falta para llegar a 10 si tengo 6?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "explanation": "De 6 a 10 hay 4."
+      },
+      {
+        "prompt": "Mamá trajo 5 panes y papá trajo 5. ¿Cuántos panes hay?",
+        "options": [
+          "9",
+          "10",
+          "11",
+          "8"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cinco y cinco son diez."
+      },
+      {
+        "prompt": "2 + 2 + 2 =",
+        "options": [
+          "4",
+          "6",
+          "8",
+          "5"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dos tres veces: 2, 4, 6."
+      },
+      {
+        "prompt": "¿Cuál suma da 9?",
+        "options": [
+          "4 + 4",
+          "5 + 4",
+          "6 + 2",
+          "3 + 5"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cinco y cuatro son nueve."
+      }
+    ]
+  },
+  {
+    "title": "Quitamos: restas hasta diez",
+    "objective": "Quitar una cantidad de otra y decir cuántas quedan, hasta diez.",
+    "explanation": "Quitar es sacar algunos del grupo y contar los que quedan. También puedes contar hacia atrás desde el número mayor.",
+    "example": "Hay 6 choclos y se comen 2: cuentas hacia atrás 5, 4. Quedan 4 choclos.",
+    "guidedPractice": "Pon 7 piedritas y saca 3. Cuenta las que quedan.",
+    "learned": "Ahora puedo quitar y decir cuántos quedan, hasta diez.",
+    "id": "g1.math.es.quantity.l07",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor.",
+    "questions": [
+      {
+        "prompt": "5 - 2 =",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "1"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cuentas hacia atrás desde 5: 4, 3. Quedan 3."
+      },
+      {
+        "prompt": "8 - 3 =",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "3"
+        ],
+        "correctIndex": 1,
+        "explanation": "Desde 8 cuentas atrás tres veces: 7, 6, 5."
+      },
+      {
+        "prompt": "Había 9 cuyes y se fueron 4. ¿Cuántos quedan?",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "3"
+        ],
+        "correctIndex": 1,
+        "explanation": "9 menos 4 son 5 cuyes."
+      },
+      {
+        "prompt": "7 - 7 =",
+        "options": [
+          "0",
+          "1",
+          "7",
+          "14"
+        ],
+        "correctIndex": 0,
+        "explanation": "Si quitas todos, no queda ninguno: 0."
+      },
+      {
+        "prompt": "10 - 1 =",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uno menos que diez es nueve."
+      },
+      {
+        "prompt": "Tenías ● ● ● ● ● ● y tachas dos. ¿Cuántos quedan?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Seis menos dos son cuatro."
+      },
+      {
+        "prompt": "6 - 0 =",
+        "options": [
+          "0",
+          "6",
+          "5",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Si no quitas nada, quedan los mismos 6."
+      },
+      {
+        "prompt": "En el nido había 5 huevos y empollaron 3. ¿Cuántos huevos quedan?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 1,
+        "explanation": "5 menos 3 son 2 huevos."
+      },
+      {
+        "prompt": "¿Qué resta da 4?",
+        "options": [
+          "9 - 4",
+          "8 - 4",
+          "6 - 1",
+          "7 - 2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ocho menos cuatro son cuatro."
+      },
+      {
+        "prompt": "Si a 3 le quitas 5, ¿se puede?",
+        "options": [
+          "Sí, quedan 2",
+          "No, 3 es menor que 5",
+          "Sí, queda 0",
+          "Sí, quedan 8"
+        ],
+        "correctIndex": 1,
+        "explanation": "No puedes quitar más de lo que hay: 3 es menor que 5."
+      }
+    ]
+  },
+  {
+    "title": "Montones de diez",
+    "objective": "Agrupar de diez en diez y decir cuántas decenas y unidades hay, hasta veinte.",
+    "explanation": "Cuando juntas diez objetos haces un montón de diez. Lo que sobra son las unidades. 14 es un montón de diez y cuatro sueltas.",
+    "example": "16 semillas = 1 montón de diez + 6 sueltas.",
+    "guidedPractice": "Cuenta doce piedritas y haz un montón de diez. ¿Cuántas quedan fuera?",
+    "learned": "Ahora sé que los números hasta veinte tienen montones de diez y unidades sueltas.",
+    "id": "g1.math.es.quantity.l08",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor.",
+    "questions": [
+      {
+        "prompt": "13 es un montón de diez y…",
+        "options": [
+          "1 suelta",
+          "2 sueltas",
+          "3 sueltas",
+          "4 sueltas"
+        ],
+        "correctIndex": 2,
+        "explanation": "13 son 10 y 3 sueltas."
+      },
+      {
+        "prompt": "1 montón de diez y 7 sueltas son…",
+        "options": [
+          "16",
+          "17",
+          "18",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "10 y 7 son 17."
+      },
+      {
+        "prompt": "¿Cuántos montones de diez hay en 20?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "20"
+        ],
+        "correctIndex": 1,
+        "explanation": "Veinte son dos montones de diez."
+      },
+      {
+        "prompt": "11 es…",
+        "options": [
+          "10 y 1",
+          "1 y 1",
+          "10 y 10",
+          "11 montones"
+        ],
+        "correctIndex": 0,
+        "explanation": "Once es un montón de diez y una suelta."
+      },
+      {
+        "prompt": "Si tengo 10 semillas y agrego 10 más, ¿cuántas tengo?",
+        "options": [
+          "11",
+          "15",
+          "20",
+          "100"
+        ],
+        "correctIndex": 2,
+        "explanation": "Dos montones de diez son veinte."
+      },
+      {
+        "prompt": "¿Cuántas sueltas tiene el 19?",
+        "options": [
+          "1",
+          "8",
+          "9",
+          "10"
+        ],
+        "correctIndex": 2,
+        "explanation": "19 son 10 y 9 sueltas."
+      },
+      {
+        "prompt": "¿Qué número tiene 1 montón de diez y ninguna suelta?",
+        "options": [
+          "1",
+          "10",
+          "11",
+          "0"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un montón de diez es 10."
+      },
+      {
+        "prompt": "Juntar de diez en diez sirve para…",
+        "options": [
+          "contar más rápido",
+          "contar más lento",
+          "perder semillas",
+          "no contar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Agrupar de diez en diez hace el conteo más rápido y seguro."
+      },
+      {
+        "prompt": "15 es mayor que…",
+        "options": [
+          "18",
+          "20",
+          "12",
+          "16"
+        ],
+        "correctIndex": 2,
+        "explanation": "15 es mayor que 12."
+      },
+      {
+        "prompt": "Tengo 1 montón de diez y 5 sueltas; se me caen 2 sueltas. ¿Cuántas quedan?",
+        "options": [
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "correctIndex": 1,
+        "explanation": "15 menos 2 son 13."
+      }
+    ]
+  },
+  {
+    "title": "Problemas de la chacra",
+    "objective": "Resolver problemas sencillos de juntar y quitar con cosas de la comunidad.",
+    "explanation": "Lee el problema, piensa si tienes que juntar o quitar, y cuenta. Si llegan más cosas, juntas. Si se van o se gastan, quitas.",
+    "example": "Había 6 ovejas y llegaron 2: juntas, son 8.",
+    "guidedPractice": "Inventa un problema con papas de tu casa y resuélvelo contando.",
+    "learned": "Ahora puedo decidir si un problema pide juntar o quitar, y resolverlo.",
+    "id": "g1.math.es.quantity.l09",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor.",
+    "questions": [
+      {
+        "prompt": "Había 7 mazorcas y se vendieron 3. ¿Cuántas quedan?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "10"
+        ],
+        "correctIndex": 1,
+        "explanation": "Se vendieron: hay que quitar. 7 menos 3 son 4."
+      },
+      {
+        "prompt": "Mamá cosechó 4 papas y papá 5. ¿Cuántas juntaron?",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Juntan: 4 y 5 son 9 papas."
+      },
+      {
+        "prompt": "En el corral hay 10 ovejas y salen 6 al cerro. ¿Cuántas quedan en el corral?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "explanation": "Salen: hay que quitar. 10 menos 6 son 4."
+      },
+      {
+        "prompt": "Tengo 8 semillas y siembro todas menos 2. ¿Cuántas siembro?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "2"
+        ],
+        "correctIndex": 1,
+        "explanation": "8 menos 2 son 6 semillas sembradas."
+      },
+      {
+        "prompt": "El Ayni: tres vecinos traen 2 costales cada uno. ¿Cuántos costales hay?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "correctIndex": 1,
+        "explanation": "2 tres veces: 2, 4, 6 costales."
+      },
+      {
+        "prompt": "Había 5 cuyes y nacieron 4. ¿Cuántos hay ahora?",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nacieron: se juntan. 5 y 4 son 9."
+      },
+      {
+        "prompt": "Llevo 12 panes y regalo 2. ¿Cuántos me quedan?",
+        "options": [
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "correctIndex": 1,
+        "explanation": "12 menos 2 son 10 panes."
+      },
+      {
+        "prompt": "Este problema dice: «llegaron». ¿Qué debes hacer?",
+        "options": [
+          "Juntar",
+          "Quitar",
+          "Nada",
+          "Contar hacia atrás"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuando llegan más cosas, se juntan."
+      },
+      {
+        "prompt": "En la feria compré 3 quesos el lunes y 3 el martes. ¿Cuántos compré?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "3"
+        ],
+        "correctIndex": 1,
+        "explanation": "3 y 3 son 6 quesos."
+      },
+      {
+        "prompt": "Había 9 litros de agua en el balde y se usaron 9. ¿Cuánto queda?",
+        "options": [
+          "0",
+          "1",
+          "9",
+          "18"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se usó todo: queda 0."
+      }
+    ]
+  },
+  {
+    "title": "El primero, el segundo y el tercero",
+    "objective": "Usar los números ordinales hasta el quinto lugar y repasar el conteo.",
+    "explanation": "Los números ordinales dicen el lugar: primero, segundo, tercero, cuarto, quinto. Sirven para una fila, una carrera o las paradas del camino.",
+    "example": "En la fila: Ana es la primera, Luis el segundo y Rosa la tercera.",
+    "guidedPractice": "Forma una fila con cinco piedritas y señala la tercera.",
+    "learned": "Ahora puedo decir en qué lugar está cada uno y repasar lo aprendido.",
+    "id": "g1.math.es.quantity.l10",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor.",
+    "questions": [
+      {
+        "prompt": "En la fila: Ana, Luis, Rosa. ¿Quién es la segunda?",
+        "options": [
+          "Ana",
+          "Luis",
+          "Rosa",
+          "Nadie"
+        ],
+        "correctIndex": 1,
+        "explanation": "Luis está en el segundo lugar."
+      },
+      {
+        "prompt": "¿Qué lugar ocupa el que llega al final de cinco corredores?",
+        "options": [
+          "Primero",
+          "Tercero",
+          "Quinto",
+          "Segundo"
+        ],
+        "correctIndex": 2,
+        "explanation": "De cinco corredores, el último es el quinto."
+      },
+      {
+        "prompt": "Después del tercero viene…",
+        "options": [
+          "el segundo",
+          "el cuarto",
+          "el quinto",
+          "el primero"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tercero, cuarto, quinto."
+      },
+      {
+        "prompt": "¿Cuántas semillas hay?\n\n● ● ● ● ● ● ● ● ●",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cuentas una por una: 9 semillas."
+      },
+      {
+        "prompt": "6 + 3 =",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Seis y tres son nueve."
+      },
+      {
+        "prompt": "10 - 4 =",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "4"
+        ],
+        "correctIndex": 1,
+        "explanation": "Diez menos cuatro son seis."
+      },
+      {
+        "prompt": "¿Qué número es mayor: 14 o 18?",
+        "options": [
+          "14",
+          "18",
+          "Son iguales",
+          "Ninguno"
+        ],
+        "correctIndex": 1,
+        "explanation": "18 viene después de 14."
+      },
+      {
+        "prompt": "17 es un montón de diez y…",
+        "options": [
+          "5 sueltas",
+          "6 sueltas",
+          "7 sueltas",
+          "8 sueltas"
+        ],
+        "correctIndex": 2,
+        "explanation": "17 son 10 y 7 sueltas."
+      },
+      {
+        "prompt": "Si en la parada tercera gano una estrella y en la cuarta otra, ¿cuántas tengo?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 1,
+        "explanation": "Una y una son dos estrellas."
+      },
+      {
+        "prompt": "¿Quién va primero en el camino: la parada 1 o la parada 2?",
+        "options": [
+          "La parada 1",
+          "La parada 2",
+          "Las dos juntas",
+          "Ninguna"
+        ],
+        "correctIndex": 0,
+        "explanation": "La parada 1 va primero."
+      }
+    ]
+  },
+  {
+    "title": "Pichqakama yupasun",
+    "objective": "Pichqakama yupay, sapa imata huk kutillata llamispa.",
+    "explanation": "Sapa imata llamispa yupay: huk, iskay, kimsa, tawa, pichqa. Qhipa yupaymi hayka kasqanta willasunki.",
+    "example": "Kimsa papa kachkan: ● ● ●. Llamispa ninki: huk, iskay, kimsa. 3 papa.",
+    "guidedPractice": "Iskay ruk’anaykita rikuchispa yupay. Kunan pichqata rikuchiy, yupaykullaytaq.",
+    "learned": "Kunanqa pichqakama yupayta atini, mana imatapas saqispa.",
+    "id": "g1.math.qu.quantity.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Hayka papataq kachkan?\n\n● ●",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 1,
+        "explanation": "Iskay kutilla yupay: 2 papa."
+      },
+      {
+        "prompt": "Hayka papataq kachkan?\n\n● ● ● ●",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correctIndex": 2,
+        "explanation": "Huk, iskay, kimsa, tawa: 4 papa."
+      },
+      {
+        "prompt": "Hayka papataq kachkan?\n\n●",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huk papalla kachkan."
+      },
+      {
+        "prompt": "Hayka papataq kachkan?\n\n● ● ● ● ●",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pichqakama yupay: 5 papa."
+      },
+      {
+        "prompt": "Hayka papataq kachkan?\n\n● ● ●",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Huk, iskay, kimsa: 3 papa."
+      },
+      {
+        "prompt": "Yupanki: huk, iskay, kimsa. Ima yupaytaq qatin?",
+        "options": [
+          "pichqa",
+          "tawa",
+          "iskay",
+          "suqta"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kimsa qhipata tawa qatin."
+      },
+      {
+        "prompt": "Mariana uwihankunata yupan: huk, iskay, kimsa, tawa. Hayka uwihayuqmi?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Qhipa yupay tawa karqan: 4 uwiha."
+      },
+      {
+        "prompt": "Mayqin huñutaq pichqa muhuyuq?",
+        "options": [
+          "● ● ● ●",
+          "● ● ● ● ●",
+          "● ● ●",
+          "● ●"
+        ],
+        "correctIndex": 1,
+        "explanation": "Iskay kaq huñupi pichqa chiku kachkan."
+      },
+      {
+        "prompt": "Kaqlla papata iskay kuti llamispa yupaspaqa, imataq kanman?",
+        "options": [
+          "Aswanta yupanchik",
+          "Allinta yupanchik",
+          "Pisita yupanchik",
+          "Mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sapa imata huk kutillam llamina; mana chayqa aswan hatun yupaymi lluqsin."
+      },
+      {
+        "prompt": "Hayka quwitaq kachkan?\n\n● ● ● ● ●",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "3"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hukmanta hukmanta yupaspa pichqakama: 5 quwi."
+      }
+    ]
+  },
+  {
     "title": "Muhukunata chunkakama yupasun",
     "objective": "Chunkakama yupay, mana saqispa nitaq kutipaspa.",
     "explanation": "Sapa muhuta huk kutillata rikuchiy, hinaspa yupay: huk, iskay, kimsa… Qhipa yupayqa hayka muhu kasqanta willasunki.",
@@ -240,6 +1460,982 @@
         ],
         "correctIndex": 1,
         "explanation": "Sapa chikuta huk kutillata yupay. 9 muhukuna kachkan."
+      }
+    ]
+  },
+  {
+    "title": "Aswan, pisi utaq kaqlla",
+    "objective": "Iskay huñuta tupachiy, mayqinmi aswan, mayqinmi pisi utaq kaqlla kasqanta niy.",
+    "explanation": "Sapa huñuta yupay, hinaspa yupaykunata tupachiy. Aswan hatun yupayniyuq huñumi aswan kapun. Kaqlla yupay kaptinqa kuskam kanku.",
+    "example": "A huñu: ● ● ● ●, B huñu: ● ●. A tawayuq, B iskayniyuq: A aswan kapun.",
+    "guidedPractice": "Huk makiykipi kimsa rumita churay, huk makiykipitaq pichqata. Mayqin makitaq pisi kapun?",
+    "learned": "Kunanqa iskay huñuta tupachispa mayqin aswan utaq pisi kasqanta niyta atini.",
+    "id": "g1.math.qu.quantity.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Mayqin huñutaq aswan kapun?\n\nA: ● ● ●\nB: ● ● ● ● ● ●",
+        "options": [
+          "A",
+          "B",
+          "Kuskam",
+          "Manam"
+        ],
+        "correctIndex": 1,
+        "explanation": "A kimsayuq, B suqtayuq: B aswan kapun."
+      },
+      {
+        "prompt": "Mayqin huñutaq pisi kapun?\n\nA: ● ●\nB: ● ● ● ● ●",
+        "options": [
+          "A",
+          "B",
+          "Kuskam",
+          "Manam"
+        ],
+        "correctIndex": 0,
+        "explanation": "A iskayniyuq, B pichqayuq: A pisi kapun."
+      },
+      {
+        "prompt": "Kuskachu kanku?\n\nA: ● ● ● ●\nB: ● ● ● ●",
+        "options": [
+          "Arí, iskaynin tawayuq",
+          "Manam, A aswan",
+          "Manam, B aswan",
+          "Mana yachakunchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Iskaynin huñupi tawa kachkan: kuskam."
+      },
+      {
+        "prompt": "Juanpa qanchis saran, Rosapa pichqan. Pitaq aswan kapun?",
+        "options": [
+          "Juan",
+          "Rosa",
+          "Kuskam",
+          "Manam pipas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qanchisqa pichqamanta aswanmi."
+      },
+      {
+        "prompt": "Mayqin yupaytaq aswan hatun: 8 icha 6?",
+        "options": [
+          "6",
+          "8",
+          "Kuskam",
+          "Manam"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pusaqqa suqtamanta qhipapi kachkan, chayrayku aswan hatun."
+      },
+      {
+        "prompt": "Mayqin yupaytaq aswan huch’uy: 3 icha 9?",
+        "options": [
+          "3",
+          "9",
+          "Kuskam",
+          "Manam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kimsaqa isqunmanta ñawpaqpi kachkan."
+      },
+      {
+        "prompt": "Kanchapi suqta uwiha, suqta kabra kachkan. Imataq chiqaq?",
+        "options": [
+          "Aswan uwiha",
+          "Aswan kabra",
+          "Kuska kanku",
+          "Mana uywa kanchu"
+        ],
+        "correctIndex": 2,
+        "explanation": "Suqta, suqta: kuskam kanku."
+      },
+      {
+        "prompt": "Mayqin huñu aswan kasqanta yachanapaq, imatataq ñawpaqta ruwanki?",
+        "options": [
+          "Sapa huñuta yupani",
+          "Yuyaylla nini",
+          "Llimphinta qhawani",
+          "Sayayninta qhawani"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ñawpaqta sapa huñuta yupana, chaymantaraq tupachina."
+      },
+      {
+        "prompt": "Mayqin huñutaq aswan kapun?\n\nA: ● ● ● ● ● ● ● ●\nB: ● ● ● ● ● ● ●",
+        "options": [
+          "A",
+          "B",
+          "Kuskam",
+          "Manam"
+        ],
+        "correctIndex": 0,
+        "explanation": "A pusaqniyuq, B qanchisniyuq: A hukwan aswan."
+      },
+      {
+        "prompt": "Anapa tawa t’antan, Luispa isqunnin. Hayka t’antawantaq Luis aswan kapun?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tawamanta isqunkama pichqa kachkan."
+      }
+    ]
+  },
+  {
+    "title": "Iskay chunkakama yupasun",
+    "objective": "Iskay chunkakama yupay, hinaspa chay yupaykunata riqsiy.",
+    "explanation": "Chunka qhipataqa yupaspa qatinki: chunka hukniyuq, chunka iskayniyuq, chunka kimsayuq… iskay chunkakama. Chunkaman chayaspaqa huk huñuta ruwaspa puchuqkunawan qatinki.",
+    "example": "Chunka muhu huk huñupi, kimsa puchuq: chunka kimsayuqmi, 13.",
+    "guidedPractice": "Chunka rumita huk huñupi churay. Tawata yapay. Hayka kapusunki?",
+    "learned": "Kunanqa iskay chunkakama yupani, chunka qhipa yupaykunatapas riqsini.",
+    "id": "g1.math.qu.quantity.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Chunka qhipata ima yupaytaq qatin?",
+        "options": [
+          "chunka hukniyuq",
+          "chunka iskayniyuq",
+          "isqun",
+          "iskay chunka"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chunka qhipata chunka hukniyuq (11) qatin."
+      },
+      {
+        "prompt": "13 ukhu 15 chawpipi ima yupaytaq kachkan?",
+        "options": [
+          "12",
+          "14",
+          "16",
+          "11"
+        ],
+        "correctIndex": 1,
+        "explanation": "13, 14, 15 niraqmi."
+      },
+      {
+        "prompt": "Chunka papa kustalpi, pichqa hawapi. Hayka kachkan?",
+        "options": [
+          "14",
+          "15",
+          "16",
+          "13"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chunkawan pichqawan: 15."
+      },
+      {
+        "prompt": "Mayqintaq aswan hatun?",
+        "options": [
+          "12",
+          "18",
+          "9",
+          "15"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chunka pusaqniyuqmi (18) aswan hatun."
+      },
+      {
+        "prompt": "Iskay chunka ñawpaqpi ima yupaytaq kachkan?",
+        "options": [
+          "18",
+          "19",
+          "21",
+          "17"
+        ],
+        "correctIndex": 1,
+        "explanation": "Iskay chunka ñawpaqpi chunka isqunniyuq (19)."
+      },
+      {
+        "prompt": "Iskaymanta iskay yupay: 2, 4, 6. Imataq qatin?",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "correctIndex": 1,
+        "explanation": "Iskaymanta iskay: suqta qhipata pusaq."
+      },
+      {
+        "prompt": "Chunka qanchisniyuq imaynatataq qillqakun?",
+        "options": [
+          "16",
+          "17",
+          "18",
+          "70"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chunka qanchisniyuqqa 17."
+      },
+      {
+        "prompt": "Chunka hukniyuq quwi kachkan. Hayka pisitaq 15-man chayanapaq?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "correctIndex": 1,
+        "explanation": "11-manta 15-kama tawa pisin."
+      },
+      {
+        "prompt": "Mayqintaq aswan huch’uy: 16 icha 12?",
+        "options": [
+          "16",
+          "12",
+          "Kuskam",
+          "Manam"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chunka iskayniyuqqa ñawpaqpim kachkan."
+      },
+      {
+        "prompt": "Iskay chunka muhu chunkamanta chunka huñusqa kaptin, hayka huñutaq kachkan?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "20"
+        ],
+        "correctIndex": 1,
+        "explanation": "Iskay chunkaqa iskay chunka huñum."
+      }
+    ]
+  },
+  {
+    "title": "Ñawpaqpi kaq, qhipapi kaq",
+    "objective": "Iskay chunkakama, mayqin yupaymi ñawpaqpi, mayqinmi qhipapi kasqanta niy.",
+    "explanation": "Yupaykunaqa ñanpa samanankuna hina sayanku. Ñawpaqpi kaqqa hukwan pisi, qhipapi kaqqa hukwan aswan.",
+    "example": "Qanchispaq: ñawpaqpi suqta, qhipapi pusaq.",
+    "guidedPractice": "Pichqamanta chunka iskayniyuqkama kunkaykiwan yupay. Kunan kutichispa yupay.",
+    "learned": "Kunanqa ñawpaq hinaspa qhipa yupayta niyta atini, iskay chunkakama.",
+    "id": "g1.math.qu.quantity.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Suqta qhipata ima yupaytaq kachkan?",
+        "options": [
+          "5",
+          "7",
+          "8",
+          "4"
+        ],
+        "correctIndex": 1,
+        "explanation": "Suqta qhipata qanchis, hukwan aswan."
+      },
+      {
+        "prompt": "Isqun ñawpaqpi ima yupaytaq kachkan?",
+        "options": [
+          "10",
+          "8",
+          "7",
+          "11"
+        ],
+        "correctIndex": 1,
+        "explanation": "Isqun ñawpaqpi pusaq, hukwan pisi."
+      },
+      {
+        "prompt": "Hunt’achiy: 11, 12, __, 14",
+        "options": [
+          "10",
+          "13",
+          "15",
+          "16"
+        ],
+        "correctIndex": 1,
+        "explanation": "12 ukhu 14 chawpipi 13."
+      },
+      {
+        "prompt": "Hunt’achiy: 17, 18, 19, __",
+        "options": [
+          "16",
+          "20",
+          "21",
+          "15"
+        ],
+        "correctIndex": 1,
+        "explanation": "19 qhipata iskay chunka (20)."
+      },
+      {
+        "prompt": "Imata yupaspaqa huk ñawpaqpi kachkan?",
+        "options": [
+          "Ch’usaq (0)",
+          "Iskay",
+          "Chunka",
+          "Manam, hukmantam yupayta qallarinchik"
+        ],
+        "correctIndex": 3,
+        "explanation": "Imakunata yupaspaqa hukmantam qallarinchik; ch’usaqqa mana imapas kasqanta nin."
+      },
+      {
+        "prompt": "Huch’uymanta hatunman churay: 9, 4, 7",
+        "options": [
+          "4, 7, 9",
+          "9, 7, 4",
+          "7, 4, 9",
+          "4, 9, 7"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aswan huch’uy tawa, aswan hatun isqun."
+      },
+      {
+        "prompt": "Hatunmanta huch’uyman churay: 12, 20, 15",
+        "options": [
+          "12, 15, 20",
+          "20, 15, 12",
+          "15, 20, 12",
+          "20, 12, 15"
+        ],
+        "correctIndex": 1,
+        "explanation": "Aswan hatunmanta qallariy: 20, 15, 12."
+      },
+      {
+        "prompt": "Pusaq ñiqin samana tukusqaña. Mayqintaq qatin?",
+        "options": [
+          "7",
+          "9",
+          "10",
+          "8"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pusaq qhipata isqun samana."
+      },
+      {
+        "prompt": "15 ukhu 17 chawpipi ima yupaytaq kachkan?",
+        "options": [
+          "14",
+          "16",
+          "18",
+          "15"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chawpipi chunka suqtayuq (16)."
+      },
+      {
+        "prompt": "Pichqamanta kutichispa yupaspa, tawa qhipata imatataq ninki?",
+        "options": [
+          "5",
+          "3",
+          "6",
+          "2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kutichispa: 5, 4, 3."
+      }
+    ]
+  },
+  {
+    "title": "Huñusun: yapay chunkakama",
+    "objective": "Iskay yupayta huñuspa hayka llapan kasqanta niy, chunkakama.",
+    "explanation": "Huñuyqa iskaynin huñuta churaspa llapanta yupaymi. Aswan hatun yupaymanta qallarispapas yupayta atinki.",
+    "example": "Kimsa papa, iskay papa: kimsamanta qallarispa 4, 5. Llapan 5 papa.",
+    "guidedPractice": "Tawa rumita churay, kimsata yapay. Llapanta yupay. Hayka kachkan?",
+    "learned": "Kunanqa iskay huñuta huñuspa llapanta niyta atini, chunkakama.",
+    "id": "g1.math.qu.quantity.l06",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "2 + 3 =",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kimsamanta qallarispa iskayta yupay: 4, 5."
+      },
+      {
+        "prompt": "4 + 4 =",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "6"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tawawan tawawan pusaqmi."
+      },
+      {
+        "prompt": "Pichqa uwiha kachkan, iskay chayamun. Hayka kachkan?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "5"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pichqawan iskaywan qanchis uwiha."
+      },
+      {
+        "prompt": "1 + 6 =",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "5"
+        ],
+        "correctIndex": 1,
+        "explanation": "Suqtamanta qallarispa hukta yupay: qanchis."
+      },
+      {
+        "prompt": "● ● ● hinaspa ● ● ● ● huñunki. Hayka chikutaq kachkan?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kimsawan tawawan qanchismi."
+      },
+      {
+        "prompt": "3 + 0 =",
+        "options": [
+          "0",
+          "3",
+          "4",
+          "6"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mana imata yapaspaqa kimsallam kapun."
+      },
+      {
+        "prompt": "Suqtayuq kaspa, hayka pisitaq chunkaman chayanapaq?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "explanation": "Suqtamanta chunkakama tawa."
+      },
+      {
+        "prompt": "Mamay pichqa t’antata apamun, taytaypas pichqata. Hayka t’antataq kachkan?",
+        "options": [
+          "9",
+          "10",
+          "11",
+          "8"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pichqawan pichqawan chunkam."
+      },
+      {
+        "prompt": "2 + 2 + 2 =",
+        "options": [
+          "4",
+          "6",
+          "8",
+          "5"
+        ],
+        "correctIndex": 1,
+        "explanation": "Iskay kimsa kuti: 2, 4, 6."
+      },
+      {
+        "prompt": "Mayqin yupaytaq isqunta qun?",
+        "options": [
+          "4 + 4",
+          "5 + 4",
+          "6 + 2",
+          "3 + 5"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pichqawan tawawan isqunmi."
+      }
+    ]
+  },
+  {
+    "title": "Qichusun: pisiyachiy chunkakama",
+    "objective": "Huk yupaymanta qichuspa hayka puchun nispa niy, chunkakama.",
+    "explanation": "Qichuyqa huñumanta wakinta urquspa puchuqkunata yupaymi. Aswan hatun yupaymanta kutichispapas yupayta atinki.",
+    "example": "Suqta sara kachkan, iskayta mikhunku: kutichispa 5, 4. Tawa sara puchun.",
+    "guidedPractice": "Qanchis rumita churay, kimsata urquy. Puchuqkunata yupay.",
+    "learned": "Kunanqa qichuspa hayka puchusqanta niyta atini, chunkakama.",
+    "id": "g1.math.qu.quantity.l07",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "5 - 2 =",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "1"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pichqamanta kutichispa: 4, 3. Kimsa puchun."
+      },
+      {
+        "prompt": "8 - 3 =",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "3"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pusaqmanta kimsa kuti kutichiy: 7, 6, 5."
+      },
+      {
+        "prompt": "Isqun quwi karqan, tawa ripun. Hayka puchun?",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "3"
+        ],
+        "correctIndex": 1,
+        "explanation": "Isqunmanta tawa qichusqa: pichqa."
+      },
+      {
+        "prompt": "7 - 7 =",
+        "options": [
+          "0",
+          "1",
+          "7",
+          "14"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llapanta qichuspaqa mana imapas puchunchu: ch’usaq."
+      },
+      {
+        "prompt": "10 - 1 =",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chunkamanta hukwan pisi: isqun."
+      },
+      {
+        "prompt": "● ● ● ● ● ● karqan, iskayta ch’illmirqanki. Hayka puchun?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Suqtamanta iskay: tawa."
+      },
+      {
+        "prompt": "6 - 0 =",
+        "options": [
+          "0",
+          "6",
+          "5",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mana imata qichuspaqa suqtallam puchun."
+      },
+      {
+        "prompt": "Q’isapi pichqa runtu karqan, kimsa p’itirqun. Hayka runtu puchun?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pichqamanta kimsa: iskay."
+      },
+      {
+        "prompt": "Mayqintaq tawata qun?",
+        "options": [
+          "9 - 4",
+          "8 - 4",
+          "6 - 1",
+          "7 - 2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pusaqmanta tawa: tawa."
+      },
+      {
+        "prompt": "Kimsamanta pichqata qichuy atikunchu?",
+        "options": [
+          "Arí, iskay puchun",
+          "Manam, kimsaqa pichqamanta pisi",
+          "Arí, ch’usaq puchun",
+          "Arí, pusaq puchun"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kaqmanta aswanta mana qichuyta atikunchu: kimsaqa pichqamanta pisim."
+      }
+    ]
+  },
+  {
+    "title": "Chunkamanta huñukuna",
+    "objective": "Chunkamanta chunka huñuspa, hayka chunka hinaspa hayka ch’ulla kasqanta niy, iskay chunkakama.",
+    "explanation": "Chunka imata huñuspaqa huk chunka huñutam ruwanki. Puchuqkunaqa ch’ullakunam. Chunka tawayuqqa huk chunka huñu hinaspa tawa ch’ulla.",
+    "example": "Chunka suqtayuq muhu = huk chunka huñu + suqta ch’ulla.",
+    "guidedPractice": "Chunka iskayniyuq rumita yupaspa huk chunka huñuta ruway. Hayka hawapi puchun?",
+    "learned": "Kunanqa iskay chunkakama yupaykunapi chunka huñu hinaspa ch’ulla kasqanta yachani.",
+    "id": "g1.math.qu.quantity.l08",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "13 kayqa huk chunka huñu hinaspa…",
+        "options": [
+          "1 ch’ulla",
+          "2 ch’ulla",
+          "3 ch’ulla",
+          "4 ch’ulla"
+        ],
+        "correctIndex": 2,
+        "explanation": "13 = 10 hinaspa 3."
+      },
+      {
+        "prompt": "Huk chunka huñu hinaspa qanchis ch’ulla…",
+        "options": [
+          "16",
+          "17",
+          "18",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chunkawan qanchiswan 17."
+      },
+      {
+        "prompt": "20 ukhupi hayka chunka huñutaq kachkan?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "20"
+        ],
+        "correctIndex": 1,
+        "explanation": "Iskay chunka = iskay chunka huñu."
+      },
+      {
+        "prompt": "11 kayqa…",
+        "options": [
+          "10 hinaspa 1",
+          "1 hinaspa 1",
+          "10 hinaspa 10",
+          "11 huñu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chunka hukniyuqqa chunkawan hukwan."
+      },
+      {
+        "prompt": "Chunka muhuyuq kaspa chunkata yapaspa, hayka kapusunki?",
+        "options": [
+          "11",
+          "15",
+          "20",
+          "100"
+        ],
+        "correctIndex": 2,
+        "explanation": "Iskay chunka huñu = 20."
+      },
+      {
+        "prompt": "19 hayka ch’ullayuqtaq?",
+        "options": [
+          "1",
+          "8",
+          "9",
+          "10"
+        ],
+        "correctIndex": 2,
+        "explanation": "19 = 10 hinaspa 9."
+      },
+      {
+        "prompt": "Mayqin yupaytaq huk chunka huñuyuq, mana ch’ullayuq?",
+        "options": [
+          "1",
+          "10",
+          "11",
+          "0"
+        ],
+        "correctIndex": 1,
+        "explanation": "Huk chunka huñuqa 10."
+      },
+      {
+        "prompt": "Chunkamanta chunka huñuyqa imapaqtaq allin?",
+        "options": [
+          "Utqaylla yupanapaq",
+          "Allillamanta yupanapaq",
+          "Muhu chinkachinapaq",
+          "Mana yupanapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chunkamanta huñuspa aswan utqayllam hinaspa allinmi yupanchik."
+      },
+      {
+        "prompt": "15 aswan hatunmi…",
+        "options": [
+          "18",
+          "20",
+          "12",
+          "16"
+        ],
+        "correctIndex": 2,
+        "explanation": "Chunka pichqayuqqa chunka iskayniyuqmanta aswan hatun."
+      },
+      {
+        "prompt": "Huk chunka huñu hinaspa pichqa ch’ulla kachkan; iskay ch’ulla urman. Hayka puchun?",
+        "options": [
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "correctIndex": 1,
+        "explanation": "15 menos 2: chunka kimsayuq (13)."
+      }
+    ]
+  },
+  {
+    "title": "Chakrapi yupay llamk’aykuna",
+    "objective": "Huñuy hinaspa qichuy llamk’aykunata ayllu kawsaywan allichay.",
+    "explanation": "Llamk’ayta ñawinchay, huñunaykichu utaq qichunaykichu kasqanta yuyay, hinaspa yupay. Aswan chayamuptinqa huñunki. Ripuptin utaq tukukuptinqa qichunki.",
+    "example": "Suqta uwiha karqan, iskay chayamun: huñuspa pusaqmi.",
+    "guidedPractice": "Wasiykipi papakunawan huk llamk’ayta ruway, hinaspa yupaspa allichay.",
+    "learned": "Kunanqa llamk’ay huñuyta utaq qichuyta mañakusqanta riqsispa allichayta atini.",
+    "id": "g1.math.qu.quantity.l09",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Qanchis sara karqan, kimsa rantikurqan. Hayka puchun?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "10"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rantikurqan: qichuna. 7 - 3 = 4."
+      },
+      {
+        "prompt": "Mamay tawa papata, taytay pichqata hallmarqanku. Hayka huñunku?",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Huñuy: 4 + 5 = 9 papa."
+      },
+      {
+        "prompt": "Kanchapi chunka uwiha kachkan, suqta urquman lluqsin. Hayka kanchapi puchun?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lluqsin: qichuna. 10 - 6 = 4."
+      },
+      {
+        "prompt": "Pusaq muhuyuq kani, iskayta saqispa llapanta tarpuni. Hayka tarpuni?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "2"
+        ],
+        "correctIndex": 1,
+        "explanation": "8 - 2 = 6 muhu."
+      },
+      {
+        "prompt": "Ayni: kimsa wasimasi sapanka iskay kustalta apamun. Hayka kustaltaq kachkan?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "correctIndex": 1,
+        "explanation": "Iskay kimsa kuti: 2, 4, 6 kustal."
+      },
+      {
+        "prompt": "Pichqa quwi karqan, tawa paqarirqan. Hayka kunan kachkan?",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paqarirqan: huñuna. 5 + 4 = 9."
+      },
+      {
+        "prompt": "Chunka iskayniyuq t’antata apani, iskayta quni. Hayka puchun?",
+        "options": [
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "correctIndex": 1,
+        "explanation": "12 - 2 = 10 t’anta."
+      },
+      {
+        "prompt": "Kay llamk’ay «chayamun» nin. Imatataq ruwanayki?",
+        "options": [
+          "Huñuy",
+          "Qichuy",
+          "Mana imapas",
+          "Kutichispa yupay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aswan chayamuptinqa huñunam."
+      },
+      {
+        "prompt": "Qhatupi kimsa quesota lunespi, kimsata martespi rantirqani. Hayka rantirqani?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "3"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kimsawan kimsawan suqta queso."
+      },
+      {
+        "prompt": "Baldepi isqun litro yaku karqan, isqunta llamk’achirqanku. Hayka puchun?",
+        "options": [
+          "0",
+          "1",
+          "9",
+          "18"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llapan llamk’achisqa: ch’usaq puchun."
+      }
+    ]
+  },
+  {
+    "title": "Ñawpaq kaq, iskay ñiqin, kimsa ñiqin",
+    "objective": "Pichqa ñiqinkama ñiqi yupaykunata llamk’achiy, hinaspa yupayta yuyarichiy.",
+    "explanation": "Ñiqi yupaykunaqa mayqin cheqaspi kasqanta ninku: ñawpaq kaq, iskay ñiqin, kimsa ñiqin, tawa ñiqin, pichqa ñiqin. Sinripaq, phawaypaq, ñanpa samanankunapaqpas allinmi.",
+    "example": "Sinripi: Ana ñawpaq kaq, Luis iskay ñiqin, Rosa kimsa ñiqin.",
+    "guidedPractice": "Pichqa rumiwan sinrita ruway, hinaspa kimsa ñiqinta rikuchiy.",
+    "learned": "Kunanqa mayqin cheqaspi sapanka kasqanta nini, yachasqaytapas yuyarichini.",
+    "id": "g1.math.qu.quantity.l10",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, resuelve problemas de cantidad, primer grado: conteo, comparación y operaciones con cantidades hasta 20. Actividad original de WasiTutor. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Sinripi: Ana, Luis, Rosa. Pitaq iskay ñiqin?",
+        "options": [
+          "Ana",
+          "Luis",
+          "Rosa",
+          "Manam pipas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Luismi iskay ñiqinpi kachkan."
+      },
+      {
+        "prompt": "Pichqa phawaqmanta qhipa chayaqqa mayqin ñiqinpitaq?",
+        "options": [
+          "Ñawpaq kaq",
+          "Kimsa ñiqin",
+          "Pichqa ñiqin",
+          "Iskay ñiqin"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pichqamanta qhipa kaqqa pichqa ñiqin."
+      },
+      {
+        "prompt": "Kimsa ñiqin qhipata…",
+        "options": [
+          "iskay ñiqin",
+          "tawa ñiqin",
+          "pichqa ñiqin",
+          "ñawpaq kaq"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kimsa, tawa, pichqa ñiqin."
+      },
+      {
+        "prompt": "Hayka muhutaq kachkan?\n\n● ● ● ● ● ● ● ● ●",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hukmanta hukmanta: isqun muhu."
+      },
+      {
+        "prompt": "6 + 3 =",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Suqtawan kimsawan isqunmi."
+      },
+      {
+        "prompt": "10 - 4 =",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "4"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chunkamanta tawa: suqta."
+      },
+      {
+        "prompt": "Mayqintaq aswan hatun: 14 icha 18?",
+        "options": [
+          "14",
+          "18",
+          "Kuskam",
+          "Manam"
+        ],
+        "correctIndex": 1,
+        "explanation": "18 qhipapim kachkan."
+      },
+      {
+        "prompt": "17 kayqa huk chunka huñu hinaspa…",
+        "options": [
+          "5 ch’ulla",
+          "6 ch’ulla",
+          "7 ch’ulla",
+          "8 ch’ulla"
+        ],
+        "correctIndex": 2,
+        "explanation": "17 = 10 hinaspa 7."
+      },
+      {
+        "prompt": "Kimsa ñiqin samanapi huk quyllurta, tawa ñiqinpipas hukta ganani. Hayka kapuwan?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hukwan hukwan iskay quyllur."
+      },
+      {
+        "prompt": "Ñanpi mayqintaq ñawpaqta rin: 1 samana icha 2 samana?",
+        "options": [
+          "1 samana",
+          "2 samana",
+          "Kuska",
+          "Manam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huk ñiqin samanam ñawpaqta rin."
       }
     ]
   }
