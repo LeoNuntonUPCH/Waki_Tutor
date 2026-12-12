@@ -1355,7 +1355,9 @@ class _RoutePageState extends State<RoutePage> {
                                     vertical: 3,
                                   ),
                                   child: Text(
-                                    routeNodeLabel(node, text),
+                                    node.isFinal
+                                        ? text('Desafío final', 'Tukuy atipay')
+                                        : routeNodeLabel(node, text),
                                     maxLines: node.isFinal ? 2 : 1,
                                     overflow: TextOverflow.ellipsis,
                                     textAlign: TextAlign.center,
