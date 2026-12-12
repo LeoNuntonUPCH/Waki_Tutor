@@ -8,6 +8,7 @@ import pe.kawsayedge.app.domain.parser.QuizOutputParser
 import pe.kawsayedge.app.domain.parser.RunawayGuard
 import pe.kawsayedge.app.domain.parser.SummaryOutputParser
 import pe.kawsayedge.app.domain.parser.cleanModelText
+import pe.kawsayedge.app.domain.parser.keepSingleQuestion
 
 class GemmaOutputParsersTest {
 
@@ -100,5 +101,26 @@ class GemmaOutputParsersTest {
         val long = (1..400).joinToString(" ") { "palabra$it" }
         assertTrue(RunawayGuard.shouldStop(long))
         assertTrue(RunawayGuard.trim(long).length <= RunawayGuard.MAX_ANSWER_CHARS + 1)
+    }
+
+    @Test
+    fun `deja una sola pregunta de cierre`() {
+        val raw = "Allillanchu. 7 + 6 es 13. Imagina que tienes 7 mariposas y te das 6 mas. " +
+            "¿Cuantas mariposas tendras en total? ¿Quieres saber mas sobre los animales de Ocongate?"
+        val out = keepSingleQuestion(raw)
+        assertTrue(out.endsWith("¿Cuantas mariposas tendras en total?"))
+        assertEquals(1, out.count { it == '?' })
+    }
+
+    @Test
+    fun `no toca una respuesta con una sola pregunta`() {
+        val ok = "Allillanchu. 7 + 6 es 13. Si juntas 7 papas y 6 papas tienes 13. ¿Cuanto seria 7 + 7?"
+        assertEquals(ok, keepSingleQuestion(ok))
+    }
+
+    @Test
+    fun `no corta cuando el modelo repite la pregunta al inicio`() {
+        val raw = "¿Cuanto es 7 + 6? Es 13, muy bien. ¿Cuanto seria 7 + 7?"
+        assertEquals(raw, keepSingleQuestion(raw))
     }
 }

@@ -15,6 +15,7 @@ import pe.kawsayedge.app.domain.model.QuizItem
 import pe.kawsayedge.app.domain.model.ReadingSummary
 import pe.kawsayedge.app.domain.model.RuralContext
 import pe.kawsayedge.app.domain.parser.RunawayGuard
+import pe.kawsayedge.app.domain.parser.keepSingleQuestion
 import pe.kawsayedge.app.domain.parser.SummaryOutputParser
 import pe.kawsayedge.app.domain.route.StudyRoute
 import pe.kawsayedge.app.domain.tutor.LibraryCard
@@ -84,7 +85,7 @@ class GenerateTutorResponseUseCase @Inject constructor(
                 .collect { emit(it) }
         }.flowOn(Dispatchers.IO).onCompletion { error ->
             if (error != null) return@onCompletion
-            val finalResponse = RunawayGuard.trim(buffer.toString().trim()).ifBlank { fallback }
+            val finalResponse = keepSingleQuestion(RunawayGuard.trim(buffer.toString().trim())).ifBlank { fallback }
             studyRepo.saveTutorTurn(
                 codigoModular = school.codigoModular,
                 subject = subject,
