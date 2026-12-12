@@ -3,6 +3,13 @@
 **Estado:** propuesta acordada; todavía no es una descripción de funciones implementadas.  
 **Contexto:** hackathon DevFest Lima, tracks *IA para Impacto Social* e *IA Local e Inteligencia Edge*.
 
+## Acuerdo de desarrollo y comprobación (12/12/2026)
+
+- El agente se encarga del desarrollo completo: revisar el código fuente, implementar y corregir, y realizar análisis y compilación técnica de los cambios.
+- La persona propietaria realiza las auditorías visuales y las pruebas **a nivel de usuario** en su celular. El agente avisará cuando haya una versión lista y dará una lista breve de acciones a comprobar; la persona compartirá capturas, archivos o fallos observados.
+- No marcar una pantalla o función como validada en el teléfono hasta recibir evidencia de esa comprobación. Registrar por separado lo que pasó análisis/compilación y lo que fue comprobado por la persona usuaria.
+- Trabajar por lotes de funciones relacionadas y evitar repetir pruebas técnicas que ya pasaron si el cambio no las afecta.
+
 ## Decisiones confirmadas
 
 - WasiTutor será una aplicación **Flutter para Android**. Kotlin se usará únicamente como puente hacia la inferencia local de Google AI Edge.

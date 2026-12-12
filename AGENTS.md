@@ -37,6 +37,6 @@ Estado actual: `data` (Room, MediaPipe, assets) → `domain` (modelos, parsers, 
 - Para compilar el host en esta máquina: JDK 21 en `C:/Users/leona/.jdks/jbr-21.0.11`, luego `./gradlew :app:assembleDebug`.
 
 ## Antes de terminar un cambio
-1. Ejecuta el análisis y las pruebas pertinentes, y compila el APK Android.
-2. Antes de cerrar la fase 1, abre `FlutterPreviewActivity` en el teléfono y compara las cinco pantallas con Compose/Stitch; documenta diferencias y correcciones en `ESTADO_IMPLEMENTACION.md`.
-3. Prueba las funciones reales con y sin el modelo cuando estén conectadas en Flutter.
+1. El agente implementa el lote, ejecuta análisis y pruebas técnicas pertinentes, y compila el APK Android. Evita repetir comprobaciones no afectadas por el cambio.
+2. La persona propietaria realiza las auditorías visuales y pruebas a nivel de usuario en su celular. Avísale cuando haya una versión lista y qué acciones concretas comprobar; revisa las capturas y archivos que facilite.
+3. Registra por separado análisis/compilación y comprobaciones de usuario en `ESTADO_IMPLEMENTACION.md`. No cierres la fase 1 hasta recibir evidencia de equivalencia visual y funcional; la inferencia Gemma real pertenece a la fase 4.

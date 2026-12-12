@@ -658,7 +658,7 @@ class HomePage extends StatelessWidget {
                       Text(
                         text(
                           'Parada ${completed.clamp(0, 12) + 1} / 13 • avanza',
-                          'Samana ${completed.clamp(0, 12) + 1} / 13 • puriy',
+                          'Parada ${completed.clamp(0, 12) + 1} / 13 • puriy',
                         ),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -791,10 +791,16 @@ class HomePage extends StatelessWidget {
                         ),
                         child: Column(
                           children: [
-                            Text('${index + 1}°'),
+                            Text(
+                              '${index + 1}°',
+                              style: const TextStyle(color: Colors.white),
+                            ),
                             Text(
                               '${gradeProgress[index + 1] ?? 0}/13',
-                              style: const TextStyle(fontSize: 10),
+                              style: const TextStyle(
+                                fontSize: 10,
+                                color: Colors.white,
+                              ),
                             ),
                           ],
                         ),
@@ -1585,6 +1591,25 @@ class _RouteScenery extends CustomPainter {
         colors: [Color(0xFFBAE6FD), Color(0xFFE0F2FE), Color(0xFFDCFCE7)],
       ).createShader(Offset.zero & size);
     canvas.drawRect(Offset.zero & size, background);
+    final mountains = Path()
+      ..moveTo(0, 170)
+      ..lineTo(size.width * .13, 88)
+      ..lineTo(size.width * .24, 155)
+      ..lineTo(size.width * .42, 65)
+      ..lineTo(size.width * .62, 170)
+      ..lineTo(size.width * .83, 105)
+      ..lineTo(size.width, 178)
+      ..close();
+    canvas.drawPath(mountains, Paint()..color = const Color(0xFFB7EFE8));
+    final snow = Path()
+      ..moveTo(size.width * .34, 105)
+      ..lineTo(size.width * .42, 65)
+      ..lineTo(size.width * .50, 108)
+      ..lineTo(size.width * .45, 99)
+      ..lineTo(size.width * .41, 108)
+      ..lineTo(size.width * .38, 97)
+      ..close();
+    canvas.drawPath(snow, Paint()..color = const Color(0xFFF8FAFC));
     final hills = Path()
       ..moveTo(0, 150)
       ..quadraticBezierTo(size.width * .3, 70, size.width * .55, 180)
@@ -1593,6 +1618,20 @@ class _RouteScenery extends CustomPainter {
       ..lineTo(0, size.height)
       ..close();
     canvas.drawPath(hills, Paint()..color = const Color(0xFF86EFAC));
+    for (var i = 0; i < 13; i++) {
+      final y = 235.0 + i * 112;
+      final x = i.isEven ? size.width * .93 : size.width * .07;
+      canvas.drawRect(
+        Rect.fromCenter(center: Offset(x, y + 12), width: 6, height: 27),
+        Paint()..color = const Color(0xFF8B5E3C),
+      );
+      final crown = Path()
+        ..moveTo(x, y - 15)
+        ..lineTo(x - 17, y + 10)
+        ..lineTo(x + 17, y + 10)
+        ..close();
+      canvas.drawPath(crown, Paint()..color = const Color(0xFF16A34A));
+    }
     canvas.drawCircle(
       Offset(size.width - 55, 65),
       28,
@@ -1624,6 +1663,18 @@ class _RouteScenery extends CustomPainter {
         ..strokeWidth = 29
         ..strokeCap = StrokeCap.round,
     );
+    for (final metric in road.computeMetrics()) {
+      for (var distance = 0.0; distance < metric.length; distance += 22) {
+        canvas.drawPath(
+          metric.extractPath(distance, (distance + 8).clamp(0, metric.length)),
+          Paint()
+            ..color = const Color(0xCCFFFFFF)
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = 2.5
+            ..strokeCap = StrokeCap.round,
+        );
+      }
+    }
     final current = completed.clamp(0, 11);
     final left = current.isEven;
     canvas.drawLine(
