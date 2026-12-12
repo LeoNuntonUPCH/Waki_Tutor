@@ -1,1 +1,2442 @@
-[]
+[
+  {
+    "title": "Dignidad humana, libertad y Creación",
+    "objective": "Comprender el amor de Dios reflejado en la dignidad, valor y libertad de toda persona humana.",
+    "explanation": "Cada ser humano posee dignidad única e irrepetible: merece respeto, cuidado y libertad responsable para elegir el bien. Reconocer esa dignidad nos llama a tratar a todas las personas sin exclusión.",
+    "example": "Cuando ayudamos a un compañero nuevo a integrarse y defendemos su derecho a participar, reconocemos su dignidad humana.",
+    "guidedPractice": "Piensa en una cualidad valiosa de cada persona de tu equipo y cómo el trato amable la hace sentir valorada.",
+    "learned": "Ahora comprendo el valor de la dignidad humana y la libertad orientada al bien.",
+    "id": "g6.religion.es.identity.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "¿Qué significa afirmar que toda persona posee dignidad humana?",
+        "options": [
+          "Que la dignidad se compra",
+          "Que solo algunas personas tienen valor",
+          "Que el valor depende de cuánto dinero tienes",
+          "Que cada persona merece respeto absoluto por el solo hecho de existir, sin importar origen o condición"
+        ],
+        "correctIndex": 3,
+        "explanation": "La dignidad es inherente a todo ser humano."
+      },
+      {
+        "prompt": "¿Cómo se vive la verdadera libertad en sexto grado?",
+        "options": [
+          "Actuando sin pensar nunca",
+          "Haciendo lo que dañe a otros sin importar consecuencias",
+          "Impidiendo que los demás opinen",
+          "Eligiendo con responsabilidad aquello que hace bien a uno mismo y a los demás"
+        ],
+        "correctIndex": 3,
+        "explanation": "La libertad responsable va unida al respeto por la dignidad ajena."
+      },
+      {
+        "prompt": "¿Qué actitud contradice el respeto a la dignidad y libertad de los compañeros?",
+        "options": [
+          "La burla, discriminación o imposición violenta",
+          "El diálogo respetuoso",
+          "La ayuda solidaria",
+          "La escucha atenta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Maltratar o excluir desconoce el valor sagrado de cada persona."
+      },
+      {
+        "prompt": "¿Qué enseñanza central transmite reconocer a las personas como valiosas e iguales?",
+        "options": [
+          "Que solo los mayores importan",
+          "Que nadie es superior ni inferior a otro en derechos y trato humano",
+          "Que hay que competir humillando",
+          "Que las normas sobran"
+        ],
+        "correctIndex": 1,
+        "explanation": "Todas las personas comparten igual dignidad."
+      },
+      {
+        "prompt": "Si ves a un estudiante mayor quitando la lonchera a uno de primer grado, ¿qué acción defiende la dignidad?",
+        "options": [
+          "Reírse mirando desde lejos",
+          "Acompañar al pequeño, pedir detener el abuso con respeto y avisar a un docente",
+          "Quitarle también su cuaderno",
+          "Aplaudir al mayor"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cuidar a los más vulnerables respeta su dignidad."
+      },
+      {
+        "prompt": "¿Por qué el ser humano se diferencia de objetos materiales que se compran y venden?",
+        "options": [
+          "No existe diferencia",
+          "Porque las personas son iguales a piedras",
+          "Porque los objetos sienten tristeza",
+          "Porque las personas tienen vida interior, conciencia, afectos y valor único irreemplazable"
+        ],
+        "correctIndex": 3,
+        "explanation": "Las personas nunca deben tratarse como cosas o medios."
+      },
+      {
+        "prompt": "¿Cómo fortalecemos la autoestima y el respeto propio en nuestra vida espiritual?",
+        "options": [
+          "Comparándonos con envidia",
+          "Despreciándonos cuando cometemos un error",
+          "Reconociendo nuestras capacidades como dones valiosos para servir y crecer",
+          "Aislándonos de todos"
+        ],
+        "correctIndex": 2,
+        "explanation": "Valorarse con gratitud y humildad impulsa el bien."
+      },
+      {
+        "prompt": "¿Qué implica tomar decisiones libres y conscientes frente a presiones del grupo?",
+        "options": [
+          "Copiar todo lo malo que hace el grupo",
+          "Reflexionar si una acción es justa y buena antes de seguir a la mayoría",
+          "Decir sí a todo por temor",
+          "No pensar en nadie"
+        ],
+        "correctIndex": 1,
+        "explanation": "La conciencia libre elige el bien incluso cuando cuesta."
+      },
+      {
+        "prompt": "¿Cómo muestra gratitud una comunidad por el don de la vida?",
+        "options": [
+          "Cuidando la salud, protegiendo a niños y ancianos y cultivando paz",
+          "Descuidando el entorno",
+          "Fomentando pleitos",
+          "Olvidando a quienes sufren"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuidar la vida concreta es signo de gratitud."
+      },
+      {
+        "prompt": "¿Cuál frase resume dignidad y trascendencia humana?",
+        "options": [
+          "«La libertad es dañar sin límite»",
+          "«Solo importa mi propio beneficio»",
+          "«Quien grita más tiene más valor»",
+          "«Cada persona es valiosa, libre para hacer el bien y llamada a amar y servir»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Une dignidad, libertad responsable y vocación al bien."
+      }
+    ]
+  },
+  {
+    "title": "Cuidado de la Creación y casa común",
+    "objective": "Comprender el amor de Dios desde el cuidado responsable de la Creación y toda vida en nuestra comunidad.",
+    "explanation": "La tierra, el agua, las plantas, los animales y el aire forman nuestra casa común. Cuidar la Creación significa usar los recursos con gratitud y moderación, sin destruir ni contaminar lo que sostiene la vida.",
+    "example": "Sembrar árboles nativos, no desperdiciar el agua de los manantiales y cuidar con ternura a los animales de la chacra reflejan respeto por la Creación.",
+    "guidedPractice": "Elige una acción concreta para cuidar el agua o las plantas de tu escuela durante esta semana.",
+    "learned": "Ahora reconozco que cuidar la naturaleza es cuidar nuestra casa común y la vida.",
+    "id": "g6.religion.es.identity.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "¿Por qué cuidar la tierra, el agua y los animales expresa respeto por la Creación?",
+        "options": [
+          "Porque los ríos nunca se agotan",
+          "Porque la naturaleza no tiene relación con nosotros",
+          "Solo para ganar concursos de fotos",
+          "Porque toda vida forma parte de la casa común que sostiene a las generaciones presentes y futuras"
+        ],
+        "correctIndex": 3,
+        "explanation": "Somos guardianes responsables, no dueños destructivos de la Tierra."
+      },
+      {
+        "prompt": "¿Qué actitud muestra un estudiante comprometido con el cuidado de la Creación?",
+        "options": [
+          "Ahorrar agua, plantar árboles y evitar ensuciar ríos y caminos",
+          "Quebrar ramas jóvenes por diversión",
+          "Tirar plásticos al río",
+          "Maltratar animales del campo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Las acciones cotidianas cuidan y protegen la vida."
+      },
+      {
+        "prompt": "¿Qué ocurre cuando se explota un bosque o río pensando solo en ganancia rápida sin reponer ni cuidar?",
+        "options": [
+          "Limpia el agua sola",
+          "Mejora automáticamente la salud del valle",
+          "Se rompe la armonía natural y sufren primero las familias más vulnerables",
+          "No afecta a nadie"
+        ],
+        "correctIndex": 2,
+        "explanation": "El deterioro ambiental daña también la justicia social."
+      },
+      {
+        "prompt": "En la tradición bíblica y espiritual, ¿qué significa «cultivar y cuidar» la Tierra?",
+        "options": [
+          "Trabajarla con respeto asegurando su fertilidad y vida para todos",
+          "Destruirla lo más rápido posible",
+          "No sembrar jamás",
+          "Envenenar la tierra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Significa custodia responsable, nunca destrucción."
+      },
+      {
+        "prompt": "¿Cómo se une el cuidado de la Creación con la vida de las comunidades rurales andinas?",
+        "options": [
+          "En abandonar las chacras con basura",
+          "En quemar todos los pastizales",
+          "En el respeto profundo al agua, la tierra fértil (Pachamama) y la gratitud por cada cosecha",
+          "No tienen relación"
+        ],
+        "correctIndex": 2,
+        "explanation": "El respeto espiritual a la naturaleza dialoga con la sabiduría andina."
+      },
+      {
+        "prompt": "¿Qué ejemplo muestra consumo moderado y cuidado de los bienes creados?",
+        "options": [
+          "Dejar luces encendidas de día",
+          "Tirar comida entera a la basura cada día",
+          "Servirse solo la comida que vas a comer sin botarla y reutilizar cuadernos",
+          "Romper lápices nuevos"
+        ],
+        "correctIndex": 2,
+        "explanation": "Evitar el desperdicio respeta el trabajo humano y los bienes naturales."
+      },
+      {
+        "prompt": "¿Qué valor ético nos mueve a proteger el planeta también para los niños que aún no nacen?",
+        "options": [
+          "El egoísmo inmediato",
+          "La solidaridad intergeneracional y responsabilidad",
+          "La indiferencia",
+          "La prisa sin reflexión"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cuidar hoy asegura agua y alimento para futuras generaciones."
+      },
+      {
+        "prompt": "Si ves a unos chicos apedreando un nido de aves, ¿qué actitud defiende la Creación?",
+        "options": [
+          "Reírse",
+          "Tirar más piedras",
+          "Pedirles con calma que respeten la vida de las aves y cuidar su hábitat",
+          "Romper el árbol"
+        ],
+        "correctIndex": 2,
+        "explanation": "Proteger la vida frágil refleja compasión y responsabilidad."
+      },
+      {
+        "prompt": "¿Por qué la gratitud antes de las comidas nos conecta con la Creación y la comunidad?",
+        "options": [
+          "Sirve para comer menos",
+          "Es solo una costumbre vacía sin sentido",
+          "Hace más frío el plato",
+          "Nos hace conscientes del agua, sol, tierra y manos campesinas que hicieron posible ese alimento"
+        ],
+        "correctIndex": 3,
+        "explanation": "Agradecer cultiva humildad y respeto por quienes producen alimentos."
+      },
+      {
+        "prompt": "¿Cuál frase expresa mejor el cuidado de nuestra casa común?",
+        "options": [
+          "«Cada uno use lo que quiera sin pensar en mañana»",
+          "«La Creación es un regalo compartido; la cuidamos con gratitud, respeto y justicia»",
+          "«Solo importa el cemento»",
+          "«El agua no necesita protección»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Resume gratitud, custodia y justicia."
+      }
+    ]
+  },
+  {
+    "title": "Historia de la Salvación y nuestra propia historia",
+    "objective": "Reconocer la presencia de Dios en los grandes relatos bíblicos y en la historia personal y familiar.",
+    "explanation": "La Historia de la Salvación narra cómo Dios acompaña con fidelidad al ser humano en distintos momentos (Abraham, Moisés, los profetas, Jesús y las primeras comunidades). También nuestra propia historia familiar guarda momentos de esperanza, superación y fe.",
+    "example": "Así como el pueblo halló esperanza en momentos difíciles de travesía, nuestras familias superan pruebas mediante la fe, el trabajo y la unión comunitaria.",
+    "guidedPractice": "Recuerda un momento importante en la historia de tu familia donde la unión y la esperanza les ayudaron a salir adelante.",
+    "learned": "Ahora relaciono los relatos de la Historia de la Salvación con el valor de mi propia historia.",
+    "id": "g6.religion.es.identity.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "¿Qué relata principalmente la Historia de la Salvación en la tradición cristiana?",
+        "options": [
+          "Solo batallas sin sentido",
+          "El acompañamiento cercano y fiel de Dios a las personas y pueblos a lo largo del tiempo",
+          "Una guía de matemáticas",
+          "Únicamente reglas comerciales"
+        ],
+        "correctIndex": 1,
+        "explanation": "Muestra una relación de alianza, amor y liberación."
+      },
+      {
+        "prompt": "¿Quién es una figura central del Antiguo Testamento recordada por guiar la liberación de un pueblo esclavizado?",
+        "options": [
+          "Marco Polo",
+          "Julio César",
+          "Arquímedes",
+          "Moisés"
+        ],
+        "correctIndex": 3,
+        "explanation": "Moisés lideró la salida de la esclavitud hacia la libertad."
+      },
+      {
+        "prompt": "¿Por qué se recuerda a los profetas bíblicos?",
+        "options": [
+          "Porque vivían aislados sin importarles el pueblo",
+          "Porque predecían números de lotería",
+          "Porque denunciaron injusticias, defendieron a los pobres y llamaron a vivir con rectitud",
+          "Porque acumulaban riquezas ajenas"
+        ],
+        "correctIndex": 2,
+        "explanation": "Los profetas unieron fe con justicia social."
+      },
+      {
+        "prompt": "Para los cristianos, ¿quién representa la plenitud de la revelación del amor de Dios en la historia?",
+        "options": [
+          "Un comerciante antiguo",
+          "Un rey poderoso con ejército",
+          "Jesucristo",
+          "Un filósofo griego"
+        ],
+        "correctIndex": 2,
+        "explanation": "Jesús muestra el rostro cercano, compasivo y liberador de Dios."
+      },
+      {
+        "prompt": "¿Cómo se conecta tu propia historia personal con una historia de esperanza y sentido?",
+        "options": [
+          "Copiando la vida de otro",
+          "Olvidando a tu familia",
+          "Pensando que tu vida no importa",
+          "Valorando tus orígenes, aprendizajes, personas que te cuidan y las metas buenas que construyes"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cada historia personal tiene valor y propósito único."
+      },
+      {
+        "prompt": "¿Qué valor enseñan los relatos de Abraham y Rut sobre confiar y caminar hacia adelante?",
+        "options": [
+          "La pereza",
+          "El rencor eterno",
+          "La confianza, hospitalidad y fidelidad en momentos de cambio o migración",
+          "El miedo que paraliza"
+        ],
+        "correctIndex": 2,
+        "explanation": "Muestran coraje, acogida al forastero y esperanza."
+      },
+      {
+        "prompt": "¿Qué libro sagrado reúne los textos fundamentales del Antiguo y Nuevo Testamento?",
+        "options": [
+          "La Biblia",
+          "La Constitución Política",
+          "El diccionario geográfico",
+          "El atlas vial"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Biblia contiene los libros del Antiguo y Nuevo Testamento."
+      },
+      {
+        "prompt": "En las Sagradas Escrituras, ¿qué parte narra directamente la vida, enseñanzas, muerte y resurrección de Jesús?",
+        "options": [
+          "Un tratado de astronomía",
+          "El libro de los Números solamente",
+          "Los Evangelios (Mateo, Marcos, Lucas y Juan) en el Nuevo Testamento",
+          "Un código de tránsito"
+        ],
+        "correctIndex": 2,
+        "explanation": "Los cuatro Evangelios son el corazón del Nuevo Testamento."
+      },
+      {
+        "prompt": "¿Por qué recordar la memoria de nuestros abuelos fortalece nuestra identidad espiritual?",
+        "options": [
+          "Porque transmiten valores de fe, trabajo, servicio y agradecimiento vividos en la familia",
+          "Para vivir solo en el pasado sin hacer nada hoy",
+          "Para repetir errores",
+          "No tiene importancia"
+        ],
+        "correctIndex": 0,
+        "explanation": "La historia familiar es raíz viva de valores."
+      },
+      {
+        "prompt": "¿Qué actitud ayuda a descubrir sentido incluso en momentos difíciles de la vida?",
+        "options": [
+          "El egoísmo",
+          "La desesperación sin pedir ayuda",
+          "Culpar siempre a los inocentes",
+          "La esperanza, el apoyo mutuo en comunidad y el aprendizaje paciente"
+        ],
+        "correctIndex": 3,
+        "explanation": "La esperanza activa impulsa a seguir construyendo el bien."
+      }
+    ]
+  },
+  {
+    "title": "Amor al prójimo y atención a quien lo necesita",
+    "objective": "Demostrar amor al prójimo mediante acciones concretas de servicio hacia personas vulnerables.",
+    "explanation": "La fe auténtica se nota en obras concretas de cariño, justicia y ayuda hacia quien sufre, está solo, enfermo o necesita apoyo. En la parábola del Buen Samaritano, el prójimo es cualquier persona a quien nos acercamos para ayudar sin prejuicios.",
+    "example": "Compartir apuntes con un compañero que faltó por enfermedad, visitar con la familia a un abuelito solo o colaborar en una campaña solidaria escolar.",
+    "guidedPractice": "Piensa en alguien de tu aula o vecindario que necesite hoy una palabra amable o ayuda sencilla.",
+    "learned": "Ahora comprendo que el amor al prójimo se demuestra sirviendo con respeto a quienes más lo necesitan.",
+    "id": "g6.religion.es.identity.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "En la parábola del Buen Samaritano contada por Jesús, ¿quién demostró verdadero amor al prójimo?",
+        "options": [
+          "Nadie ayudó",
+          "Quienes pasaron de largo mirando hacia otro lado",
+          "Quienes asaltaron al viajero",
+          "Quien se detuvo, curó y ayudó al herido sin importarle diferencias ni prejuicios"
+        ],
+        "correctIndex": 3,
+        "explanation": "La compasión concreta supera barreras culturales o religiosas."
+      },
+      {
+        "prompt": "¿Quién es nuestro «prójimo» según esta enseñanza?",
+        "options": [
+          "Nadie fuera de nuestra calle",
+          "Únicamente quienes piensan idéntico a nosotros",
+          "Solo los familiares ricos",
+          "Cualquier ser humano, especialmente quien está cerca o necesita ayuda y cuidado"
+        ],
+        "correctIndex": 3,
+        "explanation": "El prójimo abarca a toda persona sin exclusión."
+      },
+      {
+        "prompt": "¿Qué diferencia a una palabra bonita de una solidaridad verdadera?",
+        "options": [
+          "No hay diferencia",
+          "La solidaridad verdadera se traduce en acciones concretas de apoyo y respeto",
+          "La solidaridad es solo gritar fuerte",
+          "Solo consiste en prometer sin cumplir"
+        ],
+        "correctIndex": 1,
+        "explanation": "Obras de servicio muestran amor auténtico."
+      },
+      {
+        "prompt": "Si una familia de la comunidad pierde parte de su techo por el granizo, ¿qué acción refleja amor al prójimo?",
+        "options": [
+          "Cerrarles la puerta",
+          "Burlarse de su situación",
+          "Subirles el precio del pan",
+          "Organizar ayuda solidaria con ropa, alimentos y mano de obra comunitaria con respeto"
+        ],
+        "correctIndex": 3,
+        "explanation": "Acompañar y compartir alivia el sufrimiento ajeno."
+      },
+      {
+        "prompt": "¿Cómo debe ofrecerse la ayuda a alguien que pasa necesidad?",
+        "options": [
+          "Con respeto a su dignidad, cercanía y discreción, sin humillarlo",
+          "Presumiendo delante de todos para humillarlo",
+          "Reprochándole cada favor",
+          "Obligándolo a agradecer de rodillas"
+        ],
+        "correctIndex": 0,
+        "explanation": "El servicio dignifica tanto a quien da como a quien recibe."
+      },
+      {
+        "prompt": "¿Por qué atender las necesidades del prójimo también fortalece nuestro crecimiento personal?",
+        "options": [
+          "No influye en la persona",
+          "Porque nos vuelve egoístas",
+          "Porque quita todos los amigos",
+          "Porque desarrolla empatía, generosidad, gratitud y sentido de comunidad"
+        ],
+        "correctIndex": 3,
+        "explanation": "Servir transforma positivamente el propio corazón."
+      },
+      {
+        "prompt": "En la escuela, ¿qué gesto cotidiano muestra atención al prójimo?",
+        "options": [
+          "Incluir al compañero tímido en el equipo y ayudar a quien le cuesta un tema sin burlas",
+          "Dejar solo a quien no corre rápido",
+          "Esconder la mochila de alguien",
+          "Ignorar a quien llora"
+        ],
+        "correctIndex": 0,
+        "explanation": "La caridad empieza en la convivencia diaria del aula."
+      },
+      {
+        "prompt": "¿Qué enseña Jesús en Mateo 25 sobre «tuve hambre y me diste de comer, fui forastero y me acogiste»?",
+        "options": [
+          "Que debemos rechazar al migrante",
+          "Que solo importan los discursos largos",
+          "Que servir a quien sufre o es vulnerable es amar directamente a Dios",
+          "Que no hay que compartir nada"
+        ],
+        "correctIndex": 2,
+        "explanation": "Identifica el servicio al necesitado con el encuentro con Dios."
+      },
+      {
+        "prompt": "¿Qué cualidad distingue al servicio desinteresado?",
+        "options": [
+          "Ayudar únicamente ante cámaras",
+          "Ayudar solo si pagan mucho",
+          "Ayudar buscando el bien del otro, no un premio o fama para uno mismo",
+          "Ayudar para controlar al otro"
+        ],
+        "correctIndex": 2,
+        "explanation": "La gratuidad caracteriza el amor cristiano."
+      },
+      {
+        "prompt": "¿Cuál frase resume este aprendizaje?",
+        "options": [
+          "«La fe crece cuando se vuelve compasión, escucha y ayuda concreta hacia los demás»",
+          "«Cada uno se salva solo sin mirar a nadie»",
+          "«Ayudar es perder el tiempo»",
+          "«Solo ayudo a quien me cae bien»"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une espiritualidad y compromiso solidario."
+      }
+    ]
+  },
+  {
+    "title": "Convivencia fraterna y libertad religiosa",
+    "objective": "Fomentar una convivencia fraterna basada en el diálogo, el perdón y el respeto a la libertad religiosa.",
+    "explanation": "En nuestras escuelas y comunidades conviven familias católicas, evangélicas, de otras religiones o sin confesión religiosa. La Ley N.° 29635 garantiza la libertad religiosa en el Perú: vivir la propia fe con convicción mientras respetamos con diálogo y amor fraterno a quienes creen distinto.",
+    "example": "En un grupo escolar pueden trabajar juntos estudiantes de distintas iglesias colaborando por el bien común sin imponerse creencias ni burlarse.",
+    "guidedPractice": "Piensa cómo puedes demostrar respeto y amistad hacia un compañero cuya familia celebra fiestas o prácticas religiosas distintas.",
+    "learned": "Ahora promuevo la convivencia fraterna, el diálogo y el respeto a la libertad de creencias.",
+    "id": "g6.religion.es.identity.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "¿Qué garantiza la Ley de Libertad Religiosa en el Perú (citada en el programa educativo)?",
+        "options": [
+          "Permitir burlarse de otras creencias",
+          "Obligar a todos a tener una sola iglesia por fuerza",
+          "Prohibir cualquier celebración comunitaria",
+          "El derecho de toda persona a profesar libremente su fe o creencia, o solicitar exoneración si profesa otra confesión distinta"
+        ],
+        "correctIndex": 3,
+        "explanation": "Protege la libertad de conciencia y respeto plural."
+      },
+      {
+        "prompt": "¿Cómo se practica el diálogo respetuoso entre personas con distintas creencias religiosas?",
+        "options": [
+          "Discutiendo con insultos para imponer ideas",
+          "Escuchando con respeto, buscando valores comunes (paz, justicia, ayuda) y evitando ofensas",
+          "Excluyendo al que piensa distinto",
+          "Inventando mentiras sobre otras iglesias"
+        ],
+        "correctIndex": 1,
+        "explanation": "El diálogo ecuménico e interreligioso construye paz social."
+      },
+      {
+        "prompt": "¿Qué significa promover «amor fraterno y comprensión» en la escuela?",
+        "options": [
+          "Tratarnos como hermanas y hermanos capaces de perdonar, escuchar y apoyarnos",
+          "Guardar rencor todo el año",
+          "Formar bandos enemigos",
+          "Responder violencia con más violencia"
+        ],
+        "correctIndex": 0,
+        "explanation": "La fraternidad es pilar de convivencia cristiana y humana."
+      },
+      {
+        "prompt": "¿Qué papel cumple el perdón sincero en la comunidad?",
+        "options": [
+          "Sirve para humillar más",
+          "Significa aceptar seguir recibiendo abuso en silencio",
+          "Sana heridas, rompe cadenas de rencor y permite reconstruir la convivencia",
+          "Empeora los conflictos"
+        ],
+        "correctIndex": 2,
+        "explanation": "Perdonar libera del odio, siempre acompañado de respeto y reparación justa."
+      },
+      {
+        "prompt": "Si una compañera no participa en una celebración religiosa por su fe familiar, ¿qué actitud es fraterna?",
+        "options": [
+          "Obligarla o burlarse de ella",
+          "Respetar su decisión con naturalidad y seguir incluyéndola en todas las actividades comunes",
+          "Decir que ya no es amiga del salón",
+          "Ignorarla todo el mes"
+        ],
+        "correctIndex": 1,
+        "explanation": "El respeto a la conciencia ajena fortalece la amistad."
+      },
+      {
+        "prompt": "¿Qué valores comparten muchas tradiciones religiosas y espirituales del Perú y el mundo?",
+        "options": [
+          "El odio y la mentira",
+          "El amor al prójimo, la verdad, la paz, la gratitud y el cuidado de la vida y la naturaleza",
+          "El desprecio a los pobres",
+          "La destrucción del ambiente"
+        ],
+        "correctIndex": 1,
+        "explanation": "Los valores éticos compartidos permiten trabajar juntos por el bien común."
+      },
+      {
+        "prompt": "¿Por qué el diálogo es preferible a la imposición en temas de fe y valores?",
+        "options": [
+          "Porque la fe auténtica nace de la libertad interior y el respeto, nunca del miedo o la fuerza",
+          "Porque dialogar prohíbe tener convicciones",
+          "Porque imponer siempre crea paz real",
+          "No hay motivo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Libertad y convicción van juntas."
+      },
+      {
+        "prompt": "¿Qué actitud fomenta la paz en las fiestas patronales y celebraciones comunitarias?",
+        "options": [
+          "Excluir a visitantes",
+          "Generar pleitos y desperdicio",
+          "Participar con alegría, orden, respeto a todos y cuidado de los espacios compartidos",
+          "Dañar plazas"
+        ],
+        "correctIndex": 2,
+        "explanation": "Las celebraciones unen a la comunidad en fraternidad."
+      },
+      {
+        "prompt": "Si ofendiste a un amigo por impaciencia, ¿qué paso fraterno restaura la relación?",
+        "options": [
+          "Reírte",
+          "Culpar al amigo de todo",
+          "Dejar de hablarle un año",
+          "Reconocer el error, pedir perdón con sinceridad y procurar no repetirlo"
+        ],
+        "correctIndex": 3,
+        "explanation": "La humildad y reconciliación renuevan vínculos."
+      },
+      {
+        "prompt": "¿Cuál frase expresa convivencia fraterna abierta al diálogo?",
+        "options": [
+          "«Nunca debemos perdonar»",
+          "«Solo quienes creen igual que yo merecen amistad»",
+          "«El diálogo es inútil»",
+          "«Vivo mis convicciones con alegría mientras respeto, escucho y colaboro con quienes creen distinto»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Une identidad propia y apertura dialogante."
+      }
+    ]
+  },
+  {
+    "title": "Coherencia entre lo que creo, digo y hago",
+    "objective": "Expresar coherencia entre fe, palabras y acciones cotidianas iluminadas por textos bíblicos.",
+    "explanation": "Tener coherencia significa que nuestras acciones diarias coinciden con los valores que decimos creer. No basta hablar de bondad, justicia o verdad: hace falta vivirlas en casa, en el patio y en la comunidad.",
+    "example": "Quien dice creer en la honestidad y solidaridad demuestra coherencia devolviendo lo prestado y ayudando sin esperar recompensa.",
+    "guidedPractice": "Elige un valor que consideres muy importante y piensa una acción concreta de hoy para hacerlo realidad.",
+    "learned": "Ahora comprendo la importancia de vivir con coherencia entre lo que creo, digo y hago.",
+    "id": "g6.religion.es.faithExperience.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "¿Qué significa vivir con coherencia en la vida cotidiana?",
+        "options": [
+          "Hablar bonito solo en actos públicos",
+          "Decir una cosa y hacer lo contrario",
+          "Que tus actos diarios reflejen verdaderamente los buenos valores y fe que dices profesar",
+          "Cambiar de valores según convenga esconder errores"
+        ],
+        "correctIndex": 2,
+        "explanation": "La coherencia une palabras, conciencia y acciones."
+      },
+      {
+        "prompt": "¿Qué enseña la cita bíblica «No todo el que dice Señor, Señor… sino el que hace la voluntad del Padre»?",
+        "options": [
+          "Que nunca hay que hablar",
+          "Que los hechos concretos de amor y justicia valen más que las palabras vacías",
+          "Que las obras no importan",
+          "Que basta aparentar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Llama a pasar del discurso a la práctica coherente."
+      },
+      {
+        "prompt": "Un estudiante dice defender la paz, pero en el recreo excluye y pone apodos. ¿Qué le falta?",
+        "options": [
+          "Nada",
+          "Más discursos largos",
+          "Una medalla",
+          "Coherencia entre sus palabras y su conducta"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sus acciones contradicen lo que afirma valorar."
+      },
+      {
+        "prompt": "¿Cómo se refleja la coherencia en el aula de sexto grado?",
+        "options": [
+          "Cuidando los útiles ajenos, diciendo la verdad, cumpliendo tareas y tratando con justicia",
+          "Copiando en silencio",
+          "Mintiendo para evitar responsabilidades",
+          "Ignorando las normas"
+        ],
+        "correctIndex": 0,
+        "explanation": "La vida escolar cotidiana es el primer terreno de coherencia."
+      },
+      {
+        "prompt": "¿Qué texto bíblico ilumina el camino hacia decisiones justas y fraternas?",
+        "options": [
+          "Un manual de ajedrez",
+          "Una guía de ventas",
+          "Un horóscopo",
+          "Las Bienaventuranzas y enseñanzas de los Evangelios sobre humildad, justicia y misericordia"
+        ],
+        "correctIndex": 3,
+        "explanation": "Las Bienaventuranzas proponen valores transformadores."
+      },
+      {
+        "prompt": "Si prometes ser justo como árbitro de un partido entre amigos, ¿qué exige la coherencia?",
+        "options": [
+          "Cambiar las reglas al final",
+          "Favorecer siempre a tu amigo",
+          "Aplicar las mismas reglas para ambos equipos, incluso si tu amigo cometió falta",
+          "Salir corriendo"
+        ],
+        "correctIndex": 2,
+        "explanation": "La justicia imparcial demuestra integridad."
+      },
+      {
+        "prompt": "¿Por qué cuesta a veces ser coherente y requiere valentía?",
+        "options": [
+          "Porque nadie puede ser honesto",
+          "Porque hacer lo correcto puede implicar decir no a presiones del grupo o aceptar un error propio",
+          "Porque ser coherente es aburrido",
+          "Porque siempre te castigan por decir la verdad"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sostener principios exige firmeza interior."
+      },
+      {
+        "prompt": "¿Qué ayuda a revisar cada noche si fuimos coherentes durante el día?",
+        "options": [
+          "Hacer una breve reflexión personal: qué hice bien, a quién ayudé y qué debo corregir mañana",
+          "Culpar a los demás antes de dormir",
+          "Olvidar todo",
+          "Presumir de los errores"
+        ],
+        "correctIndex": 0,
+        "explanation": "El examen de conciencia orienta la mejora continua."
+      },
+      {
+        "prompt": "En una campaña de ayuda comunitaria, ¿qué muestra coherencia?",
+        "options": [
+          "Quedarse con lo mejor para uno",
+          "Anotarse y no ir nunca",
+          "Colaborar activamente en organizar y compartir, no solo firmar la lista",
+          "Criticar sin ayudar"
+        ],
+        "correctIndex": 2,
+        "explanation": "El compromiso real se prueba participando."
+      },
+      {
+        "prompt": "¿Cuál frase expresa un proyecto de vida coherente?",
+        "options": [
+          "«Lo que hago a escondidas no importa»",
+          "«Quiero que mis acciones en familia y escuela hablen tan claro como mis palabras»",
+          "«Basta prometer para quedar bien»",
+          "«Los valores son solo para los libros»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Resume integridad y compromiso personal."
+      }
+    ]
+  },
+  {
+    "title": "Enseñanzas de Jesús: solidaridad, humildad y paz",
+    "objective": "Asumir actitudes de humildad, servicio, perdón y paz inspiradas en el mensaje de Jesucristo.",
+    "explanation": "En los Evangelios, Jesús enseña valores transformadores: servir con humildad, construir la paz («Felices los que trabajan por la paz»), perdonar y poner a las personas por encima de intereses egoístas.",
+    "example": "Al lavar los pies a sus discípulos, Jesús enseñó que liderar un grupo no es mandar con orgullo, sino servir con humildad y cuidado.",
+    "guidedPractice": "Si eres líder o coordinador de un equipo en clase, piensa cómo puedes liderar sirviendo y escuchando en lugar de imponer.",
+    "learned": "Ahora reconozco las enseñanzas de Jesús sobre humildad, paz y servicio en mi vida diaria.",
+    "id": "g6.religion.es.faithExperience.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "¿Qué enseña Jesús sobre el liderazgo cuando sirve a sus discípulos?",
+        "options": [
+          "Que quien manda nunca ayuda",
+          "Que el verdadero líder sirve con humildad y cuida al grupo en lugar de dominar con orgullo",
+          "Que los más pequeños no cuentan",
+          "Que el orgullo es mejor que el servicio"
+        ],
+        "correctIndex": 1,
+        "explanation": "Invierte la idea de poder como dominio por poder como servicio."
+      },
+      {
+        "prompt": "¿Qué significa ser «constructor de paz» en la escuela y familia?",
+        "options": [
+          "Responder golpe con golpe",
+          "Guardar silencio ante injusticias graves",
+          "Buscar el diálogo, calmar pleitos, decir la verdad con respeto y evitar agresiones",
+          "Fomentar chismes"
+        ],
+        "correctIndex": 2,
+        "explanation": "La paz activa requiere justicia, escucha y no violencia."
+      },
+      {
+        "prompt": "¿Qué es la humildad según el Evangelio?",
+        "options": [
+          "Dejar que otros nos humillen sin defendernos",
+          "Reconocer nuestro valor y límites sin creernos superiores a nadie y estando dispuestos a aprender",
+          "Pensar que no valemos nada",
+          "Ocultar nuestras ganas de ayudar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Humildad es verdad sobre uno mismo, opuesta a la soberbia."
+      },
+      {
+        "prompt": "En la multiplicación de los panes y peces, ¿qué actitud comunitaria resalta este relato?",
+        "options": [
+          "Desperdiciar el pan",
+          "Esconder la comida para que nadie vea",
+          "Comer solos en secreto",
+          "Compartir lo poco que cada uno tiene hace que alcance para todos en solidaridad"
+        ],
+        "correctIndex": 3,
+        "explanation": "El compartir multiplica frutos frente al egoísmo."
+      },
+      {
+        "prompt": "¿Por qué el mensaje «Bienaventurados los misericordiosos» sigue siendo actual hoy?",
+        "options": [
+          "Porque la sociedad necesita compasión, capacidad de perdonar y apoyo mutuo frente al sufrimiento",
+          "Porque nadie comete errores hoy",
+          "Porque solo valía hace dos mil años",
+          "Porque prohíbe ayudar"
+        ],
+        "correctIndex": 0,
+        "explanation": "La misericordia humaniza las relaciones sociales."
+      },
+      {
+        "prompt": "Cuando un equipo gana un torneo escolar, ¿cómo actúa un estudiante que practica humildad?",
+        "options": [
+          "Dice que ganó él solo sin ayuda",
+          "Se burla del que perdió",
+          "Celebra con alegría, agradece el esfuerzo de todos y felicita respetuosamente al equipo rival",
+          "Se niega a dar la mano"
+        ],
+        "correctIndex": 2,
+        "explanation": "Une alegría por el logro y respeto al rival."
+      },
+      {
+        "prompt": "¿Qué valor ilustra la parábola de la oveja perdida?",
+        "options": [
+          "Que las matemáticas no importan",
+          "Que solo importa la mayoría y uno no vale",
+          "Que los pastores abandonan ovejas",
+          "Que cada persona única importa y merece ser buscada, cuidada e incluida sin dejar a nadie atrás"
+        ],
+        "correctIndex": 3,
+        "explanation": "Destaca el valor insustituible de cada persona."
+      },
+      {
+        "prompt": "Si surge un malentendido en tu barrio, ¿qué refleja las enseñanzas de paz?",
+        "options": [
+          "Esparcir rumores",
+          "Acercarse a aclarar con respeto y buscar reconciliación sin alimentar rencor",
+          "Dejar de saludar",
+          "Armar bandos"
+        ],
+        "correctIndex": 1,
+        "explanation": "La reconciliación activa previene divisiones."
+      },
+      {
+        "prompt": "¿Qué enseña el pasaje sobre construir la casa sobre roca frente a construir sobre arena?",
+        "options": [
+          "Que no hay que pensar en el futuro",
+          "Que solo importa construir casas de cemento",
+          "Que el agua destruye rocas primero",
+          "Que una vida basada en valores sólidos de amor y verdad resiste las dificultades"
+        ],
+        "correctIndex": 3,
+        "explanation": "Simboliza la firmeza ética ante pruebas de la vida."
+      },
+      {
+        "prompt": "¿Cómo puedes imitar la actitud de servicio en casa hoy?",
+        "options": [
+          "Exigiendo que otros hagan todo por ti",
+          "Colaborando con alegría en tareas domésticas y cuidando a hermanos o mayores sin que te lo rueguen",
+          "Encerrándote sin ayudar",
+          "Quejándote de todo"
+        ],
+        "correctIndex": 1,
+        "explanation": "El servicio cotidiano empieza en el hogar."
+      }
+    ]
+  },
+  {
+    "title": "Encuentro personal, oración y comunidad de fe",
+    "objective": "Comprender el valor de la oración personal, las celebraciones comunitarias y el silencio interior.",
+    "explanation": "El encuentro con Dios se cultiva en lo personal (silencio, gratitud, oración sencilla) y en comunidad (celebraciones, cantos, sacramentos, compartir solidario), fortaleciendo la esperanza y el compromiso con los demás.",
+    "example": "Un momento de silencio al empezar el día para agradecer por la familia y pedir fortaleza para tratar bien a los demás es oración personal sencilla.",
+    "guidedPractice": "Toma un minuto de calma para agradecer tres cosas buenas de tu semana y pensar cómo apoyar a alguien mañana.",
+    "learned": "Ahora comprendo el sentido de la oración personal y la vida en comunidad de fe.",
+    "id": "g6.religion.es.faithExperience.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "¿Qué es principalmente la oración en la experiencia espiritual cristiana?",
+        "options": [
+          "Un examen de memoria difícil",
+          "Repetir palabras rápido sin sentir nada",
+          "Gritar para ser visto",
+          "Un diálogo cercano, sencillo y sincero de gratitud, petición y escucha interior"
+        ],
+        "correctIndex": 3,
+        "explanation": "Es comunicación confiada del corazón, no fórmulas mecánicas."
+      },
+      {
+        "prompt": "¿Por qué el encuentro comunitario (reunirse, celebrar, cantar, compartir) es importante junto con la oración personal?",
+        "options": [
+          "Para competir en ropa nueva",
+          "Porque en casa no se puede agradecer",
+          "Porque fortalece el sentido de familia, el apoyo mutuo y el compromiso solidario con el pueblo",
+          "Para excluir a los vecinos"
+        ],
+        "correctIndex": 2,
+        "explanation": "La fe vivida en comunidad sostiene y orienta al servicio."
+      },
+      {
+        "prompt": "¿Qué significa la celebración de los sacramentos (como Bautismo, Eucaristía o Reconciliación) en la tradición católica?",
+        "options": [
+          "Obligaciones comerciales",
+          "Simples fiestas sin sentido ético",
+          "Signos visibles de la cercanía de Dios y del compromiso renovado con la comunidad y el bien",
+          "Competencias escolares"
+        ],
+        "correctIndex": 2,
+        "explanation": "Unen espiritualidad personal y vida comunitaria."
+      },
+      {
+        "prompt": "¿Para qué ayuda cultivar unos minutos de silencio y calma interior?",
+        "options": [
+          "Para no estudiar",
+          "Para ignorar a la familia siempre",
+          "Para escuchar la propia conciencia, agradecer y tomar decisiones serenas",
+          "Para sentir miedo"
+        ],
+        "correctIndex": 2,
+        "explanation": "El silencio interior favorece reflexión y paz."
+      },
+      {
+        "prompt": "¿Qué muestra incoherencia en una celebración religiosa comunitaria?",
+        "options": [
+          "Escuchar con atención",
+          "Agradecer juntos y luego organizar ayuda solidaria",
+          "Cantar con alegría y respetar a los vecinos",
+          "Rezar con fervor adentro y luego salir a maltratar o engañar al prójimo afuera"
+        ],
+        "correctIndex": 3,
+        "explanation": "La fe celebrada debe traducirse en amor concreto."
+      },
+      {
+        "prompt": "En la oración del Padre Nuestro, ¿qué expresa decir «Padre nuestro» y «el pan nuestro de cada día»?",
+        "options": [
+          "Que el pan cae sin esfuerzo",
+          "Que cada uno pide solo para sí olvidando al resto",
+          "Que no hace falta trabajar",
+          "Que somos hermanos en comunidad y debemos procurar que a nadie le falte el sustento"
+        ],
+        "correctIndex": 3,
+        "explanation": "Subraya fraternidad y solidaridad («nuestro», no «mío solo»)."
+      },
+      {
+        "prompt": "¿Cómo colaboran muchas parroquias y comunidades de fe rurales en el bienestar del pueblo?",
+        "options": [
+          "Prohibiendo ayudar a vecinos",
+          "Cerrando puertas ante emergencias",
+          "Organizando comedores solidarios, catequesis con valores, visitas a enfermos y ayuda en emergencias",
+          "Cobrando por saludar"
+        ],
+        "correctIndex": 2,
+        "explanation": "La pastoral social sirve concretamente a la comunidad."
+      },
+      {
+        "prompt": "¿Qué actitud se espera en un templo, capilla o espacio de oración de cualquier religión?",
+        "options": [
+          "Interrumpir a propósito",
+          "Correr gritando y burlarse",
+          "Respeto, silencio atento y consideración por quienes están orando",
+          "Dañar objetos del lugar"
+        ],
+        "correctIndex": 2,
+        "explanation": "El respeto a los espacios sagrados expresa cultura de paz."
+      },
+      {
+        "prompt": "¿Por qué el agradecimiento es una parte esencial de la vida espiritual?",
+        "options": [
+          "Nos abre los ojos para valorar la vida, la familia, la naturaleza y el apoyo de otros",
+          "Hace olvidar metas",
+          "Nos vuelve orgullosos",
+          "No sirve en la escuela"
+        ],
+        "correctIndex": 0,
+        "explanation": "La gratitud cultiva alegría y humildad."
+      },
+      {
+        "prompt": "¿Cuál frase une fe personal y encuentro comunitario?",
+        "options": [
+          "«Agradezco en silencio y comparto con alegría la fe y solidaridad junto a mi comunidad»",
+          "«La oración reemplaza toda ayuda al prójimo»",
+          "«No necesito respetar espacios ajenos»",
+          "«Solo importa asistir sin cambiar por dentro»"
+        ],
+        "correctIndex": 0,
+        "explanation": "Integra interioridad, comunidad y compromiso."
+      }
+    ]
+  },
+  {
+    "title": "Conciencia moral y decisiones responsables",
+    "objective": "Actuar conforme a la conciencia moral reflexionando sobre lo justo y bueno en situaciones concretas.",
+    "explanation": "La conciencia moral es esa voz interior formada por valores y reflexión que nos ayuda a discernir si una acción construye o daña antes de realizarla. Formar la conciencia evita seguir impulsos ciegos o presiones injustas.",
+    "example": "Si te ofrecen un celular o bicicleta sospechosa a precio regalado sabiendo que podría ser robada, tu conciencia moral te indica rechazarlo para no ser cómplice.",
+    "guidedPractice": "Antes de decidir algo difícil, aplica tres preguntas: ¿es verdad?, ¿es justo?, ¿cuida la dignidad mía y ajena?",
+    "learned": "Ahora puedo usar mi conciencia moral para tomar decisiones responsables y justas.",
+    "id": "g6.religion.es.faithExperience.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "¿Qué es la conciencia moral?",
+        "options": [
+          "La capacidad interior de discernir entre lo bueno y lo malo evaluando valores y consecuencias",
+          "Un reloj de pulsera",
+          "Obedecer cualquier moda sin pensar",
+          "El miedo a perder un juego"
+        ],
+        "correctIndex": 0,
+        "explanation": "Orienta decisiones responsables desde principios éticos."
+      },
+      {
+        "prompt": "Un amigo te pide mentir a la profesora para encubrir que rompió el mapa del salón. ¿Qué indica una conciencia moral recta?",
+        "options": [
+          "Culpar a otro estudiante",
+          "Mentir con calma para quedar bien",
+          "Acompañar a tu amigo a decir la verdad y buscar cómo reparar el mapa entre todos",
+          "Esconder el mapa roto"
+        ],
+        "correctIndex": 2,
+        "explanation": "Combina honestidad, reparación y amistad leal."
+      },
+      {
+        "prompt": "¿Por qué no basta decir «todos lo hacen» para justificar una acción incorrecta (como botar basura al río)?",
+        "options": [
+          "Porque el río limpia todo solo",
+          "Porque la mayoría siempre manda en moral",
+          "Porque algo dañino no se vuelve correcto por el número de personas que lo hacen",
+          "Porque nadie mira"
+        ],
+        "correctIndex": 2,
+        "explanation": "La conciencia crítica evalúa la bondad real del acto, no solo la costumbre."
+      },
+      {
+        "prompt": "¿Qué ayuda a formar una conciencia moral madura en sexto grado?",
+        "options": [
+          "Hacer siempre lo más cómodo sin pensar",
+          "Dialogar en familia, estudiar dilemas éticos, leer textos de sabiduría y asumir consecuencias",
+          "No escuchar consejos jamás",
+          "Actuar por impulso inmediato"
+        ],
+        "correctIndex": 1,
+        "explanation": "La conciencia se educa con reflexión, valores y experiencia."
+      },
+      {
+        "prompt": "Si recibes vuelto de más en la tienda por error de la vendedora, ¿qué acción sigue la conciencia moral?",
+        "options": [
+          "Devolver el dinero sobrante con honestidad porque no te pertenece",
+          "Guardarlo rápido y festejar el error",
+          "Volver a pedir más vuelto",
+          "Esconderse"
+        ],
+        "correctIndex": 0,
+        "explanation": "La honradez respeta el trabajo y bien ajeno."
+      },
+      {
+        "prompt": "¿Qué diferencia hay entre actuar por miedo al castigo y actuar por conciencia moral?",
+        "options": [
+          "Por conciencia haces el bien porque sabes que es justo incluso cuando nadie vigila",
+          "Por miedo eres más honesto siempre",
+          "Son exactamente iguales",
+          "La conciencia busca castigos"
+        ],
+        "correctIndex": 0,
+        "explanation": "La autonomía moral nace de convicción interior."
+      },
+      {
+        "prompt": "¿Qué debes hacer si te das cuenta de que tomaste una decisión equivocada que dañó a un compañero?",
+        "options": [
+          "Asumir tu responsabilidad, disculparte sinceramente y reparar el daño en lo posible",
+          "Negarlo aunque todos vieron",
+          "Echarle la culpa al compañero",
+          "Repetirlo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Asumir errores fortalece el carácter ético."
+      },
+      {
+        "prompt": "En las redes o mensajería, ¿qué regla sigue una conciencia moral responsable?",
+        "options": [
+          "Crear perfiles falsos para burlarse",
+          "Reenviar todo chisme al instante",
+          "Pensar antes de enviar: si lastima, humilla o es mentira sin comprobar, no compartirlo",
+          "Insultar ocultando tu nombre"
+        ],
+        "correctIndex": 2,
+        "explanation": "La ética también rige en la comunicación digital."
+      },
+      {
+        "prompt": "¿Qué ocurre cuando alguien ignora repetidamente su conciencia moral para aprovecharse de otros?",
+        "options": [
+          "Construye paz duradera",
+          "Se vuelve el mejor amigo de todos",
+          "Pierde confianza de su comunidad y debilita la convivencia justa",
+          "No afecta a nadie"
+        ],
+        "correctIndex": 2,
+        "explanation": "La falta de integridad erosiona la confianza social."
+      },
+      {
+        "prompt": "¿Cuál frase expresa conciencia moral activa?",
+        "options": [
+          "«Si no me descubren, todo vale»",
+          "«Pienso antes de actuar: elijo lo verdadero, justo y respetuoso incluso cuando nadie me ve»",
+          "«Copio lo que hace la mayoría sin pensar»",
+          "«Mis actos no tienen consecuencias»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Define integridad personal."
+      }
+    ]
+  },
+  {
+    "title": "Proyecto de vida y compromiso solidario",
+    "objective": "Proyectar actitudes de servicio y esperanza colaborando en la transformación positiva de la comunidad.",
+    "explanation": "Tener un proyecto de vida significa soñar con lo que quieres aprender y aportar al crecer, integrando tus talentos con el servicio a tu familia y comunidad. Desde sexto grado ya eres protagonista de cambios positivos en tu entorno.",
+    "example": "Organizar con tu aula el cuidado de un árbol, tutoría solidaria para niños menores o campañas de limpieza muestra un proyecto de vida comprometido con el bien común.",
+    "guidedPractice": "Escribe en tu mente una meta personal de estudio y una forma concreta en que tus talentos ayudarán a tu comunidad.",
+    "learned": "Ahora puedo proyectar metas personales solidarias que contribuyan a una sociedad más justa.",
+    "id": "g6.religion.es.faithExperience.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "¿Qué significa asumir un rol protagónico solidario desde sexto grado?",
+        "options": [
+          "Mandar a otros sin hacer nada",
+          "Esperar a cumplir treinta años para recién cuidar algo",
+          "Participar activamente en mejorar la escuela y comunidad con pequeñas acciones concretas",
+          "Criticar todo sin ayudar"
+        ],
+        "correctIndex": 2,
+        "explanation": "Niñas y niños son ciudadanos y constructores del bien común hoy."
+      },
+      {
+        "prompt": "¿Qué une un proyecto de vida con sentido humano y espiritual?",
+        "options": [
+          "Metas personales de estudio y trabajo orientadas a crecer y servir al bien común",
+          "Solo acumular cosas sin importar a quién dañas",
+          "Vivir sin metas ni cuidado",
+          "Competir destruyendo a compañeros"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une realización personal y servicio solidario."
+      },
+      {
+        "prompt": "¿Cómo pueden ayudar tus talentos (dibujar, calcular, hablar quechua, cuidar plantas, organizar) a tu comunidad?",
+        "options": [
+          "Usándolos para burlarse de quien sabe menos",
+          "Guardándolos para no compartir jamás",
+          "Poniéndolos al servicio de proyectos escolares, apoyo a compañeros y cuidado del entorno",
+          "Ocultándolos"
+        ],
+        "correctIndex": 2,
+        "explanation": "Los dones personales multiplican su valor al compartirse."
+      },
+      {
+        "prompt": "¿Qué problema de tu entorno puede transformarse con solidaridad juvenil organizada?",
+        "options": [
+          "Detener las estaciones del año",
+          "Cambiar la órbita de la Luna",
+          "Eliminar la gravedad",
+          "La soledad de adultos mayores, la suciedad de espacios comunes o la falta de lectura infantil"
+        ],
+        "correctIndex": 3,
+        "explanation": "Las acciones concretas transforman realidades cercanas."
+      },
+      {
+        "prompt": "¿Por qué el esfuerzo constante en los estudios forma parte de un proyecto de vida solidario?",
+        "options": [
+          "Porque estudiar sirve solo para presumir",
+          "Porque aprender bien te prepara para aportar soluciones reales en salud, educación, agro o tecnología a tu pueblo",
+          "No tiene relación con ayudar",
+          "Solo importa la suerte"
+        ],
+        "correctIndex": 1,
+        "explanation": "La preparación multiplica la capacidad de servir."
+      },
+      {
+        "prompt": "Si quieres estudiar medicina, ingeniería agrícola o docencia al crecer, ¿cómo empiezas hoy en sexto grado?",
+        "options": [
+          "Dejando de hacer tareas",
+          "Cultivando curiosidad, hábitos de lectura, trabajo en equipo y respeto hacia todas las personas",
+          "Faltando por pereza",
+          "Tratando mal a los menores"
+        ],
+        "correctIndex": 1,
+        "explanation": "El futuro se construye con hábitos diarios presentes."
+      },
+      {
+        "prompt": "¿Qué sostiene la perseverancia cuando encuentras obstáculos en tu meta?",
+        "options": [
+          "Envidiar a quien logra algo",
+          "Abandonar al primer tropiezo",
+          "Echar culpa a la mala suerte",
+          "La esperanza, el apoyo de familia y docentes y aprender de cada error sin rendirse"
+        ],
+        "correctIndex": 3,
+        "explanation": "La esperanza activa convierte tropiezos en aprendizaje."
+      },
+      {
+        "prompt": "¿Qué mensaje transmite la idea de «civilización del amor y justicia»?",
+        "options": [
+          "Una sociedad donde cada uno cuida solo su bolsillo",
+          "Construir relaciones y leyes basadas en dignidad, solidaridad, paz y cuidado de los vulnerables",
+          "Competencia sin compasión",
+          "Desprecio por los débiles"
+        ],
+        "correctIndex": 1,
+        "explanation": "Propone transformar la sociedad desde valores fraternos."
+      },
+      {
+        "prompt": "En un proyecto solidario de fin de año en 6.° grado, ¿qué acción deja huella duradera en la escuela?",
+        "options": [
+          "Dejar el patio sucio",
+          "Romper las carpetas al salir",
+          "Dejar sembrado y cuidado un jardín o rincón lector para los grados que vienen",
+          "Olvidarse de los menores"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pensar en quienes vienen después expresa generosidad."
+      },
+      {
+        "prompt": "¿Cuál frase resume tu compromiso hacia el futuro?",
+        "options": [
+          "«No puedo cambiar nada en mi entorno»",
+          "«Desarrollo mis talentos con alegría y esfuerzo para construir una comunidad más justa y fraterna»",
+          "«Solo importa ganar dinero fácil»",
+          "«Los demás no son mi asunto»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Integra vocación, esperanza y servicio."
+      }
+    ]
+  },
+  {
+    "title": "Runap dignidadnin, libertadnin, Kamaypas",
+    "objective": "Diospa kuyakuyninta runap dignidadninpi, chaninpi, libre kayninpi hamut’ay.",
+    "explanation": "Sapa runaqa sapaq chaninniyuq dignidadniyuqmi: llapanku sumaychayta, waqaychayta, allin ruranapaq libre kayta chaskinku. Mana pitapas t’aqaspa chaskina.",
+    "example": "Musuq masiyta allinta chaskispa pukllaypi yaykuchiptiykiqa, runap dignidadnintam chaninchanki.",
+    "guidedPractice": "Qutuykipi sapa runap huk sumaq kallpanta yuyay imaynatataq kuyakuywan chaninchanchik.",
+    "learned": "Kunanqa runap dignidadninta allin ruranapaq libertadnintapas hamut’ani.",
+    "id": "g6.religion.qu.identity.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Runap dignidadnin niyta munan…",
+        "options": [
+          "Sapa runa kawsasqanraykulla hunt’a sumaychayta chaskin maymantaña kaptinpas",
+          "Wakillan valen",
+          "Qullqiman hinam valen",
+          "Rantikunmi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dignidadqa llapanchikpam."
+      },
+      {
+        "prompt": "Suqta kaq gradopi chiqan libertadqa imaynataq kawsakun?",
+        "options": [
+          "Hukkunap rimayninta hark’aspa",
+          "Hukkunata k’irispa munasqata ruraspa",
+          "Allin yuyaywan kikinpaq hukkunapaqpas allin kaqta akllaspa",
+          "Mana yuyaspa"
+        ],
+        "correctIndex": 2,
+        "explanation": "Allin libertadqa sumaychaywan purin."
+      },
+      {
+        "prompt": "Mayqintaq masiykikunap dignidadninta libertadninta sarun?",
+        "options": [
+          "Sumaychaywan rimanakuy",
+          "Asipayay, t’aqay utaq maqaywan ñit’iy",
+          "Yanapanakuy",
+          "Allinta uyariy"
+        ],
+        "correctIndex": 1,
+        "explanation": "K’iriyqa dignidadtam sarun."
+      },
+      {
+        "prompt": "Llapanchik chaniyuq kaqlla kasqanchikta riqsiyqa imatataq yachachin?",
+        "options": [
+          "Kamachiy mana valen",
+          "Kuraqkunalla valen",
+          "Atipanakuspa k’iriy",
+          "Mana pipas hukmanta aswan hatunchu nitaq uraychu derechonkunapi"
+        ],
+        "correctIndex": 3,
+        "explanation": "Llapanchik kaqlla dignidadniyuq kanchik."
+      },
+      {
+        "prompt": "Huk kuraq yachakuq 1.° wawakunap mikhuna q’ipinta qichuptin imatataq ruranki?",
+        "options": [
+          "Karumanta asikuy",
+          "Huch’uyta waqaychay, sumaychaywan sayachiy, yachachiqman willay",
+          "Mayt’unta qichuy",
+          "T’aqllay"
+        ],
+        "correctIndex": 1,
+        "explanation": "Huch’uyta waqaychayqa dignidad waqaychaymi."
+      },
+      {
+        "prompt": "Imaraykutaq runaqa rantikuna kaqkunamanta (cosas) hukniraq?",
+        "options": [
+          "Objetokuna llakikun",
+          "Rumi hina",
+          "Runakunaqa ukhu kawsayniyuq, yuyayniyuq, musyayniyuq, mana rantinachu",
+          "Kaqlla"
+        ],
+        "correctIndex": 2,
+        "explanation": "Runaqa manam haykapipas cosa hinachu qhawana."
+      },
+      {
+        "prompt": "Imaynataq sunqunchikpi autoestimanchikta sumaychayta kallpachanchik?",
+        "options": [
+          "Sapaqchakuy",
+          "Pantaptinchik k’amikuy",
+          "Envidiawan tupachikuy",
+          "Atiyninchikkunata chaniyuq regalo hina riqsispa yanapanapaq wiñanapaq"
+        ],
+        "correctIndex": 3,
+        "explanation": "Añaychaywan wiñayqa allin kallpata qun."
+      },
+      {
+        "prompt": "Qutup ñit’isqanpi libre yuyayniyuq akllayqa imataq?",
+        "options": [
+          "Llapan mana allinta qatipay",
+          "Allin justochu chay ruray yuyaymanay manaraq achkata qatichkaspa",
+          "Manchakuspa arí niy",
+          "Mana yuyay"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chiqan yuyayqa allin kaqta akllan."
+      },
+      {
+        "prompt": "Kawsay regalomanta ayllu imaynataq añaychayta rikuchin?",
+        "options": [
+          "Qhali kayta, irqi-machuchakunata waqaychaspa thak kayta tarpuspa",
+          "Muyuriqta qhunqaspa",
+          "Ch’aqwata mirachispa",
+          "Unquqta qhunqaspa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kawsayta waqaychayqa añaychaymi."
+      },
+      {
+        "prompt": "Mayqintaq dignidadta aswan allinta pisichin?",
+        "options": [
+          "«Libertadqa k’iriymi»",
+          "«Ñuqallap allinniy valen»",
+          "«Qapariq aswan valen»",
+          "«Sapa runa chaniyuq, allin ruranapaq libre, kuyaypaq yanapaypaq waqyasqa»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Dignidad, libertad, kuyay tinkun."
+      }
+    ]
+  },
+  {
+    "title": "Kamay waqaychay, llapap wasin (casa común)",
+    "objective": "Diospa kuyakuyninta pachamama kamayta waqaychaspa ayllupi hamut’ay.",
+    "explanation": "Allpa, yaku, yurakuna, uywakuna, wayra llapanchikpa tiyasqanchik wasi (casa común) kanku. Kamayta waqaychayqa añaychaywan mana qhillichaspa kawsaypaq allin llamk’achiymi.",
+    "example": "Llaqta sach’akunata tarpuy, pukyu yakuta mana usuchiy, chakra uywakunata kuyakuywan qhawayqa Kamayta sumaychaymi.",
+    "guidedPractice": "Kay semana yachaywasiykipi yakuta icha yurakunata waqaychanapaq huk rurayta akllay.",
+    "learned": "Kunanqa pachamamata waqaychayqa llapap wasinta kawsayta waqaychay kasqanta riqsini.",
+    "id": "g6.religion.qu.identity.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Imaraykutaq allpata, yakuta, uywakunata waqaychay Kamayta sumaychan?",
+        "options": [
+          "Kawsayta kunan hamuq miraykunapaqpas waqaychaq llapanchikpa wasin kasqanrayku",
+          "Pachamama mana tinkunchu",
+          "Fotollapaq",
+          "Mayu mana tukukun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kawsay wasip waqaychaqninkunam kanchik."
+      },
+      {
+        "prompt": "Kamayta waqaychaq yachakuq imatataq ruran?",
+        "options": [
+          "Plásticota mayuman wikch’un",
+          "Kallmakunata p’akin",
+          "Yakuta waqaychan, sach’ata tarpun, mayu-ñankunata mana qhillichanchu",
+          "Uywakunata k’irin"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sapa p’unchaw allin ruraymi."
+      },
+      {
+        "prompt": "Qullqillapaq sach’ata mayuta mana waqaychaspa tukuptinku imataq pasan?",
+        "options": [
+          "Yaku ch’uyayan",
+          "Wayq’u alliyan",
+          "Pachamama waqllikun hinaspa aswan wakcha ayllukuna ñawpaqta ñak’arin",
+          "Mana pitapas dañanchu"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ambiente daño runakunap justiciantapas k’irin."
+      },
+      {
+        "prompt": "Ñawpa qillqakunapi Allpata «tarpuy hinaspa waqaychay» imatataq niyta munan?",
+        "options": [
+          "Venenoy",
+          "Usqhayta waqllichiy",
+          "Mana haykapipas tarpuy",
+          "Sumaychaywan llamk’ay llapapaq ruruq kawsayniyuq qhipananpaq"
+        ],
+        "correctIndex": 3,
+        "explanation": "Kuyakuq waqaychaq kaymi."
+      },
+      {
+        "prompt": "Andes ayllukunap kawsayninwan Kamay waqaychay imaynataq tinkun?",
+        "options": [
+          "Chakrapi q’upa saqiypi",
+          "Ichhuta kañaypi",
+          "Yakuta, Pachamamata sumaychaspa sapa cosechamanta añaychaypi",
+          "Mana tinkunchu"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pachamama sumaychaywan allinta tinkun."
+      },
+      {
+        "prompt": "Kamayta mana usuchispa llamk’achiymanta mayqintaq ejemplo?",
+        "options": [
+          "Mikhunallaykita sirvikuspa mana wikch’uy, cuadernokunata hunt’achiy",
+          "Sapa p’unchaw mikhunata wikch’uy",
+          "P’unchawpi luz kichasqa",
+          "Musuq lapizta p’akiy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mana usuchiyqa ruraqkunata pachamamatapas sumaychan."
+      },
+      {
+        "prompt": "Manaraq paqariq wawakunapaq planetata waqaychayqa ima chanintataq rikuchin?",
+        "options": [
+          "Mana qukuyta",
+          "Mich’a kayta",
+          "Miraykunapura solidaridadta hinaspa responsabilidadta",
+          "Usqhayllata"
+        ],
+        "correctIndex": 2,
+        "explanation": "Hamuq miraykunata kuyaymi."
+      },
+      {
+        "prompt": "Iskay wawakuna p’isqu q’isata rumiwan ch’aqichkaptinku, imatataq ruranki?",
+        "options": [
+          "Asikuy",
+          "Aswan rumita ch’aqiy",
+          "Thaklla mañakuy kawsayta sumaychanankupaq q’isata waqaychaspa",
+          "Sach’ata p’akiy"
+        ],
+        "correctIndex": 2,
+        "explanation": "Huch’uy kawsayta waqaychaymi."
+      },
+      {
+        "prompt": "Imaraykutaq manaraq mikhuchkaspa añaychay pachamamawan tinkuchiwanchik?",
+        "options": [
+          "Pisi mikhunapaq",
+          "Yanqa costumbrella",
+          "Mikhunata chirichin",
+          "Chay mikhunata ruraq yakuta, intita, allpata, chakra runakunata yuyarichin"
+        ],
+        "correctIndex": 3,
+        "explanation": "Añaychayqa humildadta yachachin."
+      },
+      {
+        "prompt": "Mayqintaq llapap wasinta aswan allinta rikuchin?",
+        "options": [
+          "«Yaku mana waqaychana»",
+          "«Sapa huk munasqanta tukuchun»",
+          "«Cementolla valen»",
+          "«Kamayqa rakinakusqa regalom; añaychaywan, sumaychaywan, justiciawan waqaychanchik»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Añaychay, waqaychay, justicia tinkun."
+      }
+    ]
+  },
+  {
+    "title": "Salvación Historia kikin kawsayninchikpas",
+    "objective": "Ñawpa Biblia willakuykunapi kikin ayllu kawsayninchikpipas Diospa yanapayninta riqsiy.",
+    "explanation": "Salvación Historiaqa willan imaynatachus Dios runakunata pachapi yanaparqan (Abraham, Moisés, profetakuna, Jesús). Ayllunchikpa kawsayninpipas suyakuy, atipay, iñiy pachakuna kan.",
+    "example": "Ñawpa ayllu sasa puriykunapi suyakuywan purisqan hina, ayllunchikkunapas iñiywan, llamk’aywan, huñunakuywan sasachakuyta atipanku.",
+    "guidedPractice": "Aylluykipa huk chaniyuq pachanta yuyay maypichus huñunakuywan suyakuywan ñawpaqman rirqankichik.",
+    "learned": "Kunanqa Salvación Historiata ayllu kawsayniypa chaninwan tinkuchini.",
+    "id": "g6.religion.qu.identity.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Cristianokunapi Salvación Historiaqa imatataq willan?",
+        "options": [
+          "Pachantinpi Diospa kuyakuywan runakunata ayllukunata pusariyninta yanapayninta",
+          "Yanqa maqanakuytalla",
+          "Matemática guíata",
+          "Ranti kamachiyta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kuyakuq Diospa purisqantam willan."
+      },
+      {
+        "prompt": "Ñawpa Testamento willakuypi pitaq esclavitudmanta llaqtata libreyachiyta pusarqan?",
+        "options": [
+          "Moisés",
+          "Julio César",
+          "Arquímedes",
+          "Marco Polo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moisés libertadman pusarqan."
+      },
+      {
+        "prompt": "Imaraykutaq profetakunata yuyarikun?",
+        "options": [
+          "Sapalla mana qukuspa tiyarqanku",
+          "Lotería yupayta watukurqanku",
+          "Injusticiakunata rimarqanku, wakchakunata waqaycharqanku, chiqan kawsayman waqyarqanku",
+          "Qullqita huñurqanku"
+        ],
+        "correctIndex": 2,
+        "explanation": "Iñiyta justiciawan tinkuchirqanku."
+      },
+      {
+        "prompt": "Cristianokunapaq pitaq Diospa kuyakuyninta hunt’ata kawsayninpi rikuchin?",
+        "options": [
+          "Ejercitoyuq hatun rey",
+          "Jesucristo",
+          "Qhatuq runa",
+          "Griego yachaq"
+        ],
+        "correctIndex": 1,
+        "explanation": "Jesúsqa kuyakuq khuyapayakuq kayta rikuchin."
+      },
+      {
+        "prompt": "Imaynataq sapan kawsayniyki suyakuywan chaninwan tinkun?",
+        "options": [
+          "Aylluykita qhunqaspa",
+          "Saphiykikunata, yachasqaykita, kuyaqnikikunata, allin metaykikunata chaninchaspa",
+          "Kawsayniy mana valenchu nispa",
+          "Hukpa kawsayninta copiaspa"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sapa kawsay sapaq chaniyuqmi."
+      },
+      {
+        "prompt": "Abrahammanta Rutmantapas willakuykunaqa ima chanintataq yachachin?",
+        "options": [
+          "Tikraypi puriykunapi confianza, chaskiy (hospitalidad), chiqan kay",
+          "Wiñay phiñakuy",
+          "Qilla kay",
+          "Manchakuy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Puriqta chaskiyta confiayatapas yachachin."
+      },
+      {
+        "prompt": "Ima sagrado liwrutaq Ñawpa Testamento Musuq Testamentowan huñun?",
+        "options": [
+          "Atlas",
+          "Constitución",
+          "Geografía diccionario",
+          "Biblia"
+        ],
+        "correctIndex": 3,
+        "explanation": "Bibliaqa iskaynin Testamentota apan."
+      },
+      {
+        "prompt": "Bibliapi mayqin patmataq Jesuspa kawsayninta, yachachiyninta, wañuyninta kawsariyninta willan?",
+        "options": [
+          "Astronomía",
+          "Números liwrulla",
+          "Evangelios (Mateo, Marcos, Lucas, Juan) Musuq Testamentopi",
+          "Tránsito código"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tawa Evangeliokunapi kachkan."
+      },
+      {
+        "prompt": "Imaraykutaq hatun tayta-mamakunap yuyayninta waqaychay kallpachawanchik?",
+        "options": [
+          "Pantay kutipaypaq",
+          "Ñawpallapi tiyaypaq",
+          "Iñiy, llamk’ay, yanapay, añaychay chaninkunata ayllupi chaskichisqankurayku",
+          "Mana valen"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ayllu yuyayqa chaninkuna saphinmi."
+      },
+      {
+        "prompt": "Sasa pachakunapi imataq allin ñawpaqman purinapaq yanapan?",
+        "options": [
+          "Mich’a kay",
+          "Mana yanapay mañakuspa hukmanyay",
+          "Mana huchayuqta tumpay",
+          "Suyakuy, ayllupi yanapanakuy, pacienciawan yachay"
+        ],
+        "correctIndex": 3,
+        "explanation": "Kawsakuq suyakuyqa kallpata qun."
+      }
+    ]
+  },
+  {
+    "title": "Runa masiyta kuyay, necesitasqata yanapay",
+    "objective": "Runa masi kuyayta unquqkunaman, sapallankunaman, necesitasqakunaman chiqan yanapaywan rikuchiy.",
+    "explanation": "Chiqan iñiyqa ruraykunapi rikukun: kuyakuypi, justiciapi, ñak’ariqta yanapaypi. Buen Samaritano willakuypiqa, prójimoqa mayqin runapas yanapayta necesitaptin asuykusqanchikmi.",
+    "example": "Unquq masiyman apunteskunata quy, aylluwan sapallan hatun taytata watukuy utaq campañapi yanapay.",
+    "guidedPractice": "Aulaykipi utaq vecindadpi pitaq kunan kuyakuq simita utaq huch’uy yanapayta necesitan yuyay.",
+    "learned": "Kunanqa runa masiyta kuyayta necesitasqakunaman yanapaywan rikuchini.",
+    "id": "g6.religion.qu.identity.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Buen Samaritano willakuypi pitaq chiqan runa masi kuyayta rikuchirqan?",
+        "options": [
+          "Mana pipas",
+          "Huk ladota qhawaspa pasaqkuna",
+          "Suwaqkuna",
+          "Sayaykuspa k’irisqata hampiq yanapaq runa mana prejuicioyuq"
+        ],
+        "correctIndex": 3,
+        "explanation": "Khuyapayakuyqa saywakunata p’akin."
+      },
+      {
+        "prompt": "Cay yachachiyman hina pitaq «prójimo» (runa masi)?",
+        "options": [
+          "Kaqlla yuyaqkunalla",
+          "Mayqin runapas, astawanraq qayllapi yanapayta necesitachkaq",
+          "Qhapaq ayllulla",
+          "Mana pipas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Llapanchik runa masim kanchik."
+      },
+      {
+        "prompt": "Sumaq rimayllawan chiqan yanapakuywan imapitaq hukniraq?",
+        "options": [
+          "Chiqan yanapakuyqa sumaychaywan ruraykunapi rikukun",
+          "Kaqlla",
+          "Qapariyllam",
+          "Prometiylla"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruraykunam kuyayta chiqaqchan."
+      },
+      {
+        "prompt": "Chikchi huk ayllup qatanta p’akiptin, mayqintaq runa masi kuyay?",
+        "options": [
+          "P’achata, mikhunata, minka yanapayta sumaychaywan huñuspa apay",
+          "Asipayay",
+          "T’antap chaninta wichachiy",
+          "Punkuta wichqay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sasachakuypi yanapanakuyqa kuyakuymi."
+      },
+      {
+        "prompt": "Necesitaq runaman imaynataq yanapayta haywana?",
+        "options": [
+          "Dignidadninta sumaychaspa, kuyakuywan, mana p’inqachispa",
+          "Llapap ñawpaqninpi qaparispa p’inqachispa",
+          "Sapa kutipi yuyarichispa",
+          "Qunqurichispa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allin yanapayqa sumaychanmi."
+      },
+      {
+        "prompt": "Imaraykutaq runa masiyta yanapay kikin wiñayninchiktapas kallpachan?",
+        "options": [
+          "Masikunata chinkachin",
+          "Mich’aman tikran",
+          "Khuyapayakuyta, qukuyta, añaychayta, ayllu kawsayta wiñachisqanrayku",
+          "Mana imananchu"
+        ],
+        "correctIndex": 2,
+        "explanation": "Yanapayqa sunqunchikta wiñachin."
+      },
+      {
+        "prompt": "Yachaywasipi mayqintaq sapa p’unchaw runa masiyta qhaway?",
+        "options": [
+          "Allimanta phawaqta saqiy",
+          "Manchakuq masiyta pukllayman waqyay hinaspa sasachakuqta yanapay mana asispa",
+          "Q’ipinanta pakay",
+          "Waqachkaqta saqiy"
+        ],
+        "correctIndex": 1,
+        "explanation": "Aulapi sapa p’unchaw kuyakuy qallarin."
+      },
+      {
+        "prompt": "Mateo 25pi «yarqasqa karqani mikhuchiwankim…» imatataq yachachin?",
+        "options": [
+          "Ñak’ariqta necesitasqata yanapayqa Diosta chiqan kuyaymi",
+          "Suni rimaylla valen",
+          "Hawa runata qarquna",
+          "Ama rakinachu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Necesitaqpi Yanapayqa Dioswan tinkuymi."
+      },
+      {
+        "prompt": "Mana suyaspa yanapayqa (desinteresado) imayna kaytaq?",
+        "options": [
+          "Masipa allinninta maskhaspa yanapay, manam kikin suti utaq pago maskhaspa",
+          "Qullqiyuqllapi",
+          "Cámara ñawpaqllapi",
+          "Kamachinapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gratuidadqa chiqan kuyaymi."
+      },
+      {
+        "prompt": "Mayqintaq aswan allinta kay yachayta pisichin?",
+        "options": [
+          "«Allin rikch’aqniyllata yanapani»",
+          "«Sapalla qispikun»",
+          "«Yanapayqa pacha chinkachiymi»",
+          "«Iñiyqa wiñan khuyapayakuyman, uyariyman, chiqan yanapakuyman tikrakuptinmi»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Iñiyta solidaridadwan tinkuchin."
+      }
+    ]
+  },
+  {
+    "title": "Wawqi-pana kawsay, religión libertadpas",
+    "objective": "Rimanakuywan, pampachaywan, iñiy libertadta sumaychaspa wawqi-pana kawsayta kallpachay.",
+    "explanation": "Yachaywasipi católico, evangélico, huk iñiyniyuq mana iñiyniyuq ayllukuna tiyanchik. Ley N.° 29635 religión libertadta waqaychan: kikin iñiyta kawsay, hukniraq iñiqkunata sumaychaywan rimanakuywan chaskispa.",
+    "example": "Huk qutupi hukniraq iglesiayuq yachakuqkuna bien comúnpaq khuska llamk’anku mana ñit’inakuspa mana asipanakuspa.",
+    "guidedPractice": "Hukniraq iñiy raymiyuq masiykipa ayllunta imaynataq sumaychayta rikuchinki yuyay.",
+    "learned": "Kunanqa wawqi-pana kawsayta, pampachayta, iñiy libertadta sumaychani.",
+    "id": "g6.religion.qu.identity.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Perúpi Religión Libertad Leyqa imatataq waqaychan?",
+        "options": [
+          "Huk iglesiatalla kallpawan churay",
+          "Sapa runa iñiyninta libreta kawsananpaq utaq huk iñiyniyuq kaspa exoneración mañakunanpaq",
+          "Raymikuna hark’ay",
+          "Huk iñiykunata asipayay"
+        ],
+        "correctIndex": 1,
+        "explanation": "Conciencia libertadta waqaychan."
+      },
+      {
+        "prompt": "Hukniraq iñiyniyuq runakunapura imaynataq sumaychay rimanakuy rurakun?",
+        "options": [
+          "K’aminakuspa ñit’inapaq",
+          "Sumaychaywan uyarispa, kaqlla chaninkunata (thak kay, justicia, yanapay) maskhaspa",
+          "Hukniraq yuyaqta qarquspa",
+          "Llullakuyta kamaspa"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rimanakuyqa thak kawsayta ruran."
+      },
+      {
+        "prompt": "Yachaywasipi «wawqi-pana kuyaywan hamut’aywan» imatataq niyta munan?",
+        "options": [
+          "Wawqi-pana hina pampachanakuy, uyarinakuy, yanapanakuy",
+          "Wata hunt’a phiñakuy waqaychay",
+          "Chiqniq qutukuna ruray",
+          "Maqaywan kutichiy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fraternidadqa sumaq kawsaypa saphinmi."
+      },
+      {
+        "prompt": "Chiqan pampachay (perdón) ayllupi ima rurayniyuqtaq?",
+        "options": [
+          "K’irisqata hampin, phiñakuy watayta p’akin, kawsayta musuqmanta sayachin",
+          "Upallalla maqachikuy",
+          "Aswan p’inqachiy",
+          "Sasachakuy mirachiy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pampachayqa chiqniymanta kacharichin justiciawan."
+      },
+      {
+        "prompt": "Huk masiyki ayllunpa iñiyninrayku huk ceremoniapi mana yaykuptin, imataq wawqi-pana ruray?",
+        "options": [
+          "Manañam masiychu niy",
+          "Ñit’iy utaq asikuy",
+          "Akllayninta naturalta sumaychaspa wakin llapan ruraykunapi chaskiy",
+          "Killa hunt’a qhunqay"
+        ],
+        "correctIndex": 2,
+        "explanation": "Conciencia sumaychay amistadta waqaychan."
+      },
+      {
+        "prompt": "Perúpa pachantinpa achka iñiyninkuna ima chaninkunapitaq tinkunku?",
+        "options": [
+          "Wakcha pisichay",
+          "Chiqnikuy llullakuypas",
+          "Runa masi kuyay, chiqaq, thak kay, añaychay, kawsay-pachamama waqaychay",
+          "Ambiente waqllichiy"
+        ],
+        "correctIndex": 2,
+        "explanation": "Chani tinkuykuna bien comúnpaq yanapan."
+      },
+      {
+        "prompt": "Imaraykutaq iñiy temapi rimanakuy ñit’iymantaqa aswan allin?",
+        "options": [
+          "Chiqan iñiyqa ukhu libertadmantam sumaychaymantam paqarin, manam manchaymantachu",
+          "Rimanakuy iñiyta hark’an",
+          "Ñit’iy thak kayta qun",
+          "Mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Libertadwan sunqu iñiywan purin."
+      },
+      {
+        "prompt": "Llaqta raymikunapi imataq thak kayta kallpachan?",
+        "options": [
+          "Kusikuywan, ordenwan, llapata sumaychaspa, pampakunata waqaychaspa yanapakuy",
+          "Ch’aqwa usuchiy",
+          "Watukuq qarquy",
+          "Plazata waqllichiy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sumaychasqa raymi aylluta huñun."
+      },
+      {
+        "prompt": "Mana pacienciayuq kaspa masiykita k’iriptiyki, imataq amistadta allichan?",
+        "options": [
+          "Masiykita tumpay",
+          "Pantayta riqsiy, chiqan sunquwan pampachayta mañakuy, mana kutipanapaq kallpachakuy",
+          "Wata hunt’a mana rimay",
+          "Asikuy"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pampachay mañakuy allichan."
+      },
+      {
+        "prompt": "Mayqintaq kichasqa wawqi-pana kawsayta rikuchin?",
+        "options": [
+          "«Mana haykapipas pampachana»",
+          "«Kaqlla iñiqllawan masi»",
+          "«Rimanakuy mana valenchu»",
+          "«Iñiyniyta kusisqa kawsani hukniraq iñiqkunata sumaychaspa uyarispa yanapakuspa»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Kikin iñiyta kichasqa sumaychaywan tinkuchin."
+      }
+    ]
+  },
+  {
+    "title": "Iñisqaywan, rimasqaywan, rurasqaywan kaqlla kay",
+    "objective": "Biblia qillqakunap k’anchayninpi iñisqanchikta rimasqanchikta rurasqanchikwan tinkuchiy.",
+    "explanation": "Coherenciaqa sapa p’unchaw rurasqanchik rimasqanchikwan iñisqanchikwan kaqlla kasqanmi. Manam allin kaymanta rimayllachu: wasipi, pampapi, ayllupi kawsananchikmi.",
+    "example": "Chiqan kaypi yanapaypi iñiqqa mañakusqanta kutichin hinaspa mana pagosuyaspa yanapakun.",
+    "guidedPractice": "Kunan huk hatun chaninta akllaspa imayna ruraywan rikuchinaykita yuyay.",
+    "learned": "Kunanqa iñisqaywan, rimasqaywan, rurasqaywan kaqlla kawsayta hamut’ani.",
+    "id": "g6.religion.qu.faithExperience.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Sapa p’unchawpi «coherencia»wan kawsayqa imatataq?",
+        "options": [
+          "Pantay pakaypaq tikray",
+          "Hukta nispa contranta ruray",
+          "Runap ñawpaqllanpi sumaq rimay",
+          "Sapa p’unchaw rurasqayki rimasqayki chaninkunawan chiqan tinkusqan"
+        ],
+        "correctIndex": 3,
+        "explanation": "Rimasqawan rurasqawan hukllachan."
+      },
+      {
+        "prompt": "«Manam llapan Señor, Señor niqchu… aswanpas Taytap munayninta ruraqmi» ima yachachiytataq qun?",
+        "options": [
+          "Ruray mana valenchu",
+          "Mana haykapipas rimanachu",
+          "Chiqan kuyay justicia ruraykunaqa ch’usaq rimaykunamanta aswan chaniyuqmi",
+          "Rikch’aylla"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ruraykunawan rikuchiyta waqyan."
+      },
+      {
+        "prompt": "Huk yachakuq thak kayta riman, ichaqa samariypi apodota churan qarqunpas. Imataq pisin?",
+        "options": [
+          "Mana imapas",
+          "Suni rimay",
+          "Medalla",
+          "Rimasqanwan rurasqanwan kaqlla kay (coherencia)"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ruraynin rimasqanta negakun."
+      },
+      {
+        "prompt": "6.° aulapi imaynataq coherencia rikukun?",
+        "options": [
+          "Hukpa kaqninta waqaychaspa, chiqanta rimaspa, llamk’ayta hunt’aspa, justowan kawsaspa",
+          "Pakallapi copiaspa",
+          "Llullakuspa",
+          "Kamachiyta qhunqaspa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sapa p’unchaw yachaywasipi rikukun."
+      },
+      {
+        "prompt": "Justo wawqi-pana tantiyaykunapaq mayqin Biblia qillqataq k’anchan?",
+        "options": [
+          "Ajedrez manual",
+          "Ranti guía",
+          "Horóscopo",
+          "Bienaventuranzakuna Evangelio yachachiykunapas humildadmanta, justiciamanta, khuyapayakuymanta"
+        ],
+        "correctIndex": 3,
+        "explanation": "Bienaventuranzakuna chaninkunata qun."
+      },
+      {
+        "prompt": "Masikikuna chawpinpi pukllaypi juez kaspa justopuni kasaq nirqanki. Imataq coherencia?",
+        "options": [
+          "Tukukuypi tikray",
+          "Masiyllaykita yanapay",
+          "Iskaynin qutupaq kaqlla kamachiyta churay masiyki pantaptinpas",
+          "Phaway"
+        ],
+        "correctIndex": 2,
+        "explanation": "Justo juezqa mana pimanpas sayanchu."
+      },
+      {
+        "prompt": "Imaraykutaq mayninpi coherente kay kallpata mañakun?",
+        "options": [
+          "Chiqan rimay castigasqa",
+          "Mana pipas chiqan",
+          "Qilla",
+          "Allin rurayqa qutup mana allin ñit’iyninta «manam» niyta utaq pantayta riqsiyta mañakun"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sayayta sinchi sunquta mañakun."
+      },
+      {
+        "prompt": "Sapa tuta imataq yanapan p’unchawpi coherente karqanchikchu qhawanapaq?",
+        "options": [
+          "Hukkunata tumpay",
+          "Pisi ukhu yuyaymanay: imata allinta rurarqani, pita yanaparqani, imata paqarin allichasaq",
+          "Qhunqay",
+          "Pantaykunawan hatunchakuy"
+        ],
+        "correctIndex": 1,
+        "explanation": "Conciencia qhawayqa allinyachin."
+      },
+      {
+        "prompt": "Ayllu yanapay campañapi imataq coherenciata rikuchin?",
+        "options": [
+          "Allin kaqta hap’ikuy",
+          "Firmaspa mana riy",
+          "Allichaypi rakiypipas chiqanta llamk’ay, manam listapi firmayllachu",
+          "Yanqa rimay"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ruraypi yanapayqa chiqaqmi."
+      },
+      {
+        "prompt": "Mayqintaq coherente kawsay proyectota rikuchin?",
+        "options": [
+          "«Prometiylla allin»",
+          "«Pakallapi rurasqay mana imananchu»",
+          "«Aylluypi yachaywasiypipas rurasqaykuna rimasqaykuna hina ch’uya kananta munani»",
+          "«Chaninkuna liwrullapaq»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Chiqan integridadta rikuchin."
+      }
+    ]
+  },
+  {
+    "title": "Jesuspa yachachiynin: yanapanakuy, humildad, thak kay",
+    "objective": "Jesucristop yachachiyninman hina humildadta, yanapayta, pampachayta, thak kayta kawsay.",
+    "explanation": "Evangeliopi Jesúsqa tikraq chaninkunata yachachin: humildadwan yanapay, thak kay ruraq kay («Kusisqa thak kay ruraqkuna»), pampachay, runata chaninchay.",
+    "example": "Yachakuqninkunap chakinta mayllaspa Jesús yachachirqan umalliyqa manam hatunchakuspa kamachiychu, aswanpas humildadwan yanapaymi.",
+    "guidedPractice": "Qutupi umalliq kaspa imaynataq yanapaspa uyarispa pusanki mana ñit’ispa?",
+    "learned": "Kunanqa Jesuspa humildad, thak kay, yanapay yachachiyninkunata kawsayniypi riqsini.",
+    "id": "g6.religion.qu.faithExperience.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Yachakuqninkunata yanapaspa umalliymanta imatataq Jesús yachachin?",
+        "options": [
+          "Kamachiq mana yanapanchu",
+          "Chiqan umalliqqa humildadwan yanapaspa waqaychan, manam hatunchakuywan ñit’inchu",
+          "Huch’uykuna mana valenchu",
+          "Soberbia aswan allin"
+        ],
+        "correctIndex": 1,
+        "explanation": "Yanapaq umalliyta yachachin."
+      },
+      {
+        "prompt": "Yachaywasipi ayllupipas «thak kay ruraq» kayqa imatataq?",
+        "options": [
+          "Chisme mirachiy",
+          "Injusticiapi upallay",
+          "Maqaywan kutichiy",
+          "Rimanakuyta maskhay, ch’aqwata thakyachiy, sumaychaywan chiqanta rimay, maqanakuy hark’ay"
+        ],
+        "correctIndex": 3,
+        "explanation": "Chiqan thak kayta ruraymi."
+      },
+      {
+        "prompt": "Evangelioman hina imataq humildad?",
+        "options": [
+          "Kallpanchikta pisi kayninchiktapas riqsiy mana hukmanta hatunchakuspa yachanapaq kichasqa",
+          "K’irichikuylla",
+          "Mana valenichu niy",
+          "Yanapay munayta pakay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Soberbia contranpi chiqan riqsikuymi."
+      },
+      {
+        "prompt": "T’antakunata challwakunata rakiypi ima ayllu ruraytaq k’anchan?",
+        "options": [
+          "T’antata wikch’uy",
+          "Mikhuyta pakay",
+          "Sapalla mikhuy",
+          "Sapa hukpa pisillanta rakinakuspa llapanpaq aypakun yanapanakuypi"
+        ],
+        "correctIndex": 3,
+        "explanation": "Rakinakuyqa llapap mikhunanta hunt’achin."
+      },
+      {
+        "prompt": "Imaraykutaq «Kusisqa khuyapayakuqkuna» yachachiy kunankama kawsan?",
+        "options": [
+          "Mana pipas pantanchu",
+          "Llaqtaqa ñak’ariy ñawpaqninpi khuyapayakuyta, pampachayta, yanapanakuyta munan",
+          "Iskay waranqa watapaqlla",
+          "Yanapayta hark’an"
+        ],
+        "correctIndex": 1,
+        "explanation": "Khuyapayakuyqa runa kawsayta allichan."
+      },
+      {
+        "prompt": "Pukllaypi atipaspa, humildadta kawsachiq yachakuq imaynataq?",
+        "options": [
+          "Mana makita qunchu",
+          "Atipachikuqta asipayan",
+          "Sapallaymi atiparqani nin",
+          "Kusikun, llapap kallpanta añaychan, atipachikuqtapas sumaychaywan napaykun"
+        ],
+        "correctIndex": 3,
+        "explanation": "Atipaytapas sumaychaywan kawsan."
+      },
+      {
+        "prompt": "Chinkasqa uwiha willakuyqa ima chanintataq rikuchin?",
+        "options": [
+          "Michiqkuna saqin",
+          "Achka uwihalla valen",
+          "Sapa runa ancha chaniyuqmi, maskhana waqaychana yaykuchina mana pitapas saqispa",
+          "Yupay mana valen"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sapa runap mana tikrana chaninmi."
+      },
+      {
+        "prompt": "Barriopi pantanakuy paqariptin imataq thak kay yachachiyta rikuchin?",
+        "options": [
+          "Chismesta ch’iqichiy",
+          "Sumaychaywan ch’uyanchanapaq asuykuy reconciliaciónta maskhaspa mana chiqniywan",
+          "Mana napaykuy",
+          "Bando ruray"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rimanakuyqa t’aqanakuyta hark’an."
+      },
+      {
+        "prompt": "Qaqapi wasichay vs aqupi wasichayqa imatataq rikuchin?",
+        "options": [
+          "Mana hamuqta yuyana",
+          "Cementolla valen",
+          "Yaku qaqata ñawpaqta p’akin",
+          "Kuyaypi chiqaqpi sinchi chaninkunapi sayasqa kawsayqa sasachakuykunata atipan"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sinchi chaninkunapi sayaymi."
+      },
+      {
+        "prompt": "Kunan wasipi imaynataq yanapayta kawsachiwaq?",
+        "options": [
+          "Wichqakuy",
+          "Hukkunalla rurachun mañay",
+          "Kusikuywan wasi ruraykunapi yanapaspa wawqi-kuraqkunata mana rugachikuspa qhawaspa",
+          "Quejakuylla"
+        ],
+        "correctIndex": 2,
+        "explanation": "Wasimanta yanapay qallarin."
+      }
+    ]
+  },
+  {
+    "title": "Sapan tinkuy, mañakuy (oración), ayllu iñiy",
+    "objective": "Sapan mañakuypa, ayllu raymi-celebracionkunap, ukhu ch’in kaypa chaninta hamut’ay.",
+    "explanation": "Dioswan tinkuyqa sapanpi (ch’in kay, añaychay, llampu mañakuy) ayllu ukhupipas (celebracionkuna, takikuna, sacramentokuna, yanapanakuy) wiñan suyakuyta kallpachaspa.",
+    "example": "P’unchaw qallariypi pisi ch’in kaypi ayllumanta añaychaspa allin ruranapaq kallpata mañakuyqa llampu sapan mañakuymi.",
+    "guidedPractice": "Huk minuto thak kaypi semanaykimanta kimsa allin kaqkunamanta añaychay hinaspa pita paqarin yanapanki yuyay.",
+    "learned": "Kunanqa sapan mañakuypa ayllu iñiy kawsaypa chaninta hamut’ani.",
+    "id": "g6.religion.qu.faithExperience.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Espiritual kawsaypi imataq mañakuy (oración)?",
+        "options": [
+          "Mana musyaspa usqhay kutipay",
+          "Añaychaymanta, mañakuymanta, ukhu uyariymanta ch’uya llampu rimanakuy",
+          "Rikukunapaq qapariy",
+          "Sasa examen"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sunqumanta lluqsiq rimanakuy."
+      },
+      {
+        "prompt": "Imaraykutaq ayllu tinkuy (huñunakuy, celebray, takiy, rakinakuy) sapan mañakuywan khuska chaniyuq?",
+        "options": [
+          "Ayllu kayta, yanapanakuyta, llaqtapaq allin ruraytapas kallpachasqanrayku",
+          "Wasipi mana añaychakunchu",
+          "Musuq p’achamanta atipanakuypaq",
+          "Vecinota qarqunapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayllupi iñiyqa yanapanakuypi sayachin."
+      },
+      {
+        "prompt": "Católico kawsaypi sacramentokuna (Bautismo, Eucaristía, Reconciliación) imatataq rikuchin?",
+        "options": [
+          "Diospa qayllayninta ayllup allin kawsayman musuq compromiso rurasqantapas rikuchiq unanchakuna",
+          "Mana yuyayniyuq raymikunalla",
+          "Qhatu kamachiy",
+          "Yachaywasi atipanakuy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ukhu iñiyta ayllu kawsaywan tinkuchin."
+      },
+      {
+        "prompt": "Pisi minutos ch’in thak kayta kawsaypi waqaychayqa imapaqtaq yanapan?",
+        "options": [
+          "Aylluta qhunqanapaq",
+          "Concienciata uyarinapaq, añaychanapaq, thaklla tantiyanapaq",
+          "Mana estudianapaq",
+          "Manchakunapaq"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ukhu ch’in kayqa allin yuyaymanayta qun."
+      },
+      {
+        "prompt": "Ayllu celebracionpi mayqintaq mana kaqlla kayta (incoherencia) rikuchin?",
+        "options": [
+          "Khuska añaychaspa qhipanta yanapanakuy ruray",
+          "Ukhupi sumaqta mañakuspa, hawaman lluqsispa runa masiyta k’iriy utaq engañay",
+          "Kusikuywan takispa vecinokunata sumaychay",
+          "Allinta uyariy"
+        ],
+        "correctIndex": 1,
+        "explanation": "Iñiyqa hawapi ruraykunawan tinkunan."
+      },
+      {
+        "prompt": "Yayayku mañakuypi «Yayayku»wan «sapa p’unchaw t’antayku»wan imatataq rikuchin?",
+        "options": [
+          "T’anta mana kallpayuq urman",
+          "Sapa huk sapallanpaq mañakun",
+          "Mana llamk’anachu",
+          "Wawqi-pana ayllu kasqanchikta mana pipas mikhuy pisiyuq qhipananpaq"
+        ],
+        "correctIndex": 3,
+        "explanation": "«-yku»qa llapanchikpaq yanapanakuymi."
+      },
+      {
+        "prompt": "Imaynataq rural parroquiakuna iñiy ayllukuna llaqta allin kawsaypi yanapakunku?",
+        "options": [
+          "Napaymanta cobraywan",
+          "Emergenciapi punku wichqaywan",
+          "Yanapay hark’aywan",
+          "Yanapaq mikhuna wasikunawan, chaninkunawan catequesiswan, unquq watukuywan, emergencia yanapaywan"
+        ],
+        "correctIndex": 3,
+        "explanation": "Yanapaq iñiyqa llaqtata kallpachan."
+      },
+      {
+        "prompt": "Mayqin iñiypa templonpi, capillanpi mañakuna wasipi imayna kaytaq suyakun?",
+        "options": [
+          "Qaparispa phaway",
+          "Sumaychay, thak ch’in kay, mañakuqkunata mana hark’ay",
+          "Yuyaywan hark’ay",
+          "Kaqkunata p’akiy"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sagrado espaciokunata sumaychayqa thak kawsaymi."
+      },
+      {
+        "prompt": "Imaraykutaq añaychay iñiy kawsaypi saphi?",
+        "options": [
+          "Ñawinchikta kichan kawsayta, aylluta, pachamamata, hukkunap yanapayninta chaninchanapaq",
+          "Metakunata qhunqachin",
+          "Soberbiata ruran",
+          "Mana valenchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Añaychayqa kusikuyta humildadtapas paqarichin."
+      },
+      {
+        "prompt": "Mayqintaq sapan mañakuyta ayllu tinkuywan hukllachan?",
+        "options": [
+          "«Riylla allin mana tikraspa»",
+          "«Mañakuyqa yanapayta rantin»",
+          "«Mana sumaychanachu wak wasikunata»",
+          "«Ch’inllapi añaychakuni hinaspa kusikuywan iñiyta yanapanakuyta aylluywan rakini»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ukhu iñiy, ayllu, yanapay tinkun."
+      }
+    ]
+  },
+  {
+    "title": "Moral conciencia hinaspa allin tantiyaykuna",
+    "objective": "Allin-mana allinta riqsiq moral concienciayman hina chiqan kawsaypi tantiyay.",
+    "explanation": "Moral concienciaqa chaninkunawan yuyaymanaywan yachachisqa ukhu kunkanchikmi, manaraq rurachkaspa allinchu dañanchu niwaqninchik. Chayta uyariyqa pantaykunamanta waqaychawanchik.",
+    "example": "Pisi chaninpi suwasqa kanman kaq celularta icha bicicletata rantikuy munasuptiyki, moral concienciayki negakuyta kamachin.",
+    "guidedPractice": "Sasa tantiyay ñawpaqninpi kimsa tapukuyta ruray: chiqaqchu?, justochu?, dignidadta waqaychanchu?",
+    "learned": "Kunanqa moral concienciaywan allin justo tantiyaykunata rurani.",
+    "id": "g6.religion.qu.faithExperience.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Imataq moral conciencia?",
+        "options": [
+          "Chaninkunata qhipa ruruyninkunata chaninchaspa allin-mana allinta t’aqaq ukhu yuyay",
+          "Maki reloj",
+          "Mana yuyaspa modata qatiy",
+          "Pukllaypi atipachikuy manchay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allin ruranapaq pusariqninchikmi."
+      },
+      {
+        "prompt": "Masiyki yachachiqman llullakuyta mañakun mapata p’akisqanta pakanapaq. Ima ninmi chiqan conciencia?",
+        "options": [
+          "Huk yachakuqta tumpay",
+          "Thaklla llullakuy",
+          "Masiykita pusay chiqanta willananpaq hinaspa llapanwan allichanapaq",
+          "P’akisqa mapata pakay"
+        ],
+        "correctIndex": 2,
+        "explanation": "Chiqan kaywan allichaywan leal amistadwan purin."
+      },
+      {
+        "prompt": "Imaraykutaq «llapanku chayta ruranku» niy mana allin rurayta (mayuman q’upa wikch’uy) mana allinyachinchu?",
+        "options": [
+          "Dañaq rurayqa manam achka runa rurasqanraykuchu allinman tukupun",
+          "Achka runa haykapipas allinta kamachin",
+          "Mayu pichan",
+          "Mana pipas qhawan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chiqan concienciaqa allin-mana allinta chaninchan."
+      },
+      {
+        "prompt": "Suqta kaq gradopi moral concienciata imataq wiñachin?",
+        "options": [
+          "Mana kunayta uyariy",
+          "Mana yuyaspa facilta ruray",
+          "Ayllupi rimanakuy, dilema moralkunata t’aqwiy, yachay qillqakunata ñawinchay, ruraykunamanta kutichiy",
+          "Chaylla phiñakuywan ruray"
+        ],
+        "correctIndex": 2,
+        "explanation": "Yuyaymanaywan chaninkunawan wiñan."
+      },
+      {
+        "prompt": "Tiendapi rantikuy qhipata rantiq qullqita aswanta kutichisuptiyki, imatataq ruranki?",
+        "options": [
+          "Aswanta mañay",
+          "Usqhayta waqaychay asikuspa",
+          "Chiqan sunquwan sobraq qullqita kutichiy mana qampachu kasqanrayku",
+          "Pakakuy"
+        ],
+        "correctIndex": 2,
+        "explanation": "Chiqan kayqa hukpa llamk’ayninta sumaychan."
+      },
+      {
+        "prompt": "Castigo manchakuymanta ruraywan moral concienciawan ruraywan imapitaq hukniraq?",
+        "options": [
+          "Manchakuymanta aswan chiqan",
+          "Concienciaykiwanqa mana pipas qhawachkaptinpas allin justo kaqta ruranki",
+          "Kaqlla",
+          "Conciencia castigota maskhan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ukhu conviccionmanta paqarin."
+      },
+      {
+        "prompt": "Pantasqa tantiyaywan masiykita k’irisqaykita yachaspa imatataq ruranki?",
+        "options": [
+          "Pantayniykita riqsiy, chiqanta pampachakuyta mañakuy, dañota atisqaykiman hina allichay",
+          "Negay llapan rikuptinpas",
+          "Masiykita tumpay",
+          "Kutipallay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Responsabilidad allichan."
+      },
+      {
+        "prompt": "Chatpi utaq mensajekunapi moral concienciaqa ima kamachiytaq qatin?",
+        "options": [
+          "Suti pakaspa k’amiy",
+          "Llapan chismeta chaylla apachiy",
+          "Llulla cuentata ruray asikunapaq",
+          "Manaraq apachichkaspa yuyay: k’irinchu, p’inqachinchu, mana chiqaqchachu chayqa ama apachiychu"
+        ],
+        "correctIndex": 3,
+        "explanation": "Digital rimaypipas ética kachkan."
+      },
+      {
+        "prompt": "Sapa kuti moral conciencianta mana kasukuspa hukkunamanta hap’ikuq runawan imataq pasan?",
+        "options": [
+          "Allin masi tukupun",
+          "Ayllup confianzanta chinkachin justo kawsaytataq waqllichin",
+          "Thak kayta ruran",
+          "Mana pitapas dañan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mana chiqan kayqa aylluta t’aqan."
+      },
+      {
+        "prompt": "Mayqintaq kawsaq moral concienciata rikuchin?",
+        "options": [
+          "«Achka runap rurasqanta mana yuyaspa qatipani»",
+          "«Mana tarispaqa tukuy valen»",
+          "«Manaraq ruraspa yuyani: chiqaq, justo, sumaychaq kaqta akllani mana pipas qhawaptinpas»",
+          "«Rurasqaykuna mana qhipayuqchu»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Integridadta sut’inchan."
+      }
+    ]
+  },
+  {
+    "title": "Kawsay proyecto hinaspa yanapaq compromiso",
+    "objective": "Suyakuywan yanapaywan kawsay proyectota wakichiy aylluta aswan allinman tikranapaq.",
+    "explanation": "Kawsay proyectoyuq kayqa wiñaspa ima yachayta munanki ima rurayta munanki yuyaymi, kallpaykikunata ayllu yanapaywan tinkuchispa. Suqta kaq gradomantapacha allin tikrayta qallarichkankiñam.",
+    "example": "Aulawan sach’a tarpuyta waqaychay, huch’uy irqikunata ñawinchaypi yanapay utaq pichay campañakuna bien comúnpaq kawsay proyectom.",
+    "guidedPractice": "Huk estudio metaykita hinaspa imaynatachus kallpaykikuna aylluykita yanapanqa yuyay.",
+    "learned": "Kunanqa yanapaq allin kawsay proyectota wakichini aswan justo ayllupaq.",
+    "id": "g6.religion.qu.faithExperience.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=181 — Educación Religiosa, sexto grado (en concordancia con competencias CNEB y precisiones ONDEC): Construye su identidad como persona humana, amada por Dios, digna, libre y trascendente; Asume la experiencia del encuentro personal y comunitario con Dios en su proyecto de vida. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Suqta kaq gradomantapacha yanapaq protagonismota hap’iy imataq?",
+        "options": [
+          "Mana yanapaspa k’amiylla",
+          "Kimsa chunka watakama suyay",
+          "Mana ruraspa kamachiylla",
+          "Yachaywasita aylluta allichanapaq huch’uy chiqan ruraykunapi yanapakuy"
+        ],
+        "correctIndex": 3,
+        "explanation": "Irqikunapas kunan pacha allin tikraqkuna kanku."
+      },
+      {
+        "prompt": "Runa kawsay proyectota espiritual yanapaywan imataq hukllachan?",
+        "options": [
+          "Estudio llamk’ay metakunata wiñanapaq bien comúnpas yanapanapaq churasqa",
+          "Qullqillata huñuy",
+          "Mana metayuq kawsay",
+          "Masikunata waqllichispa atipanay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kikin wiñayta yanapaywan tinkuchin."
+      },
+      {
+        "prompt": "Atiyniykikuna (siq’iy, yupay, quechua rimay, yura waqaychay, ñiqichay) imaynataq aylluykita yanapanman?",
+        "options": [
+          "Yachaywasi proyectokunapi, masiykikuna yanapaypi, pachamama waqaychaypi churaspa",
+          "Pakaspa mana rakinakuspa",
+          "Pisi yachaqta asikunapaq",
+          "Chinkachispa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rakinakusqa atiykunaqa miranku."
+      },
+      {
+        "prompt": "Wayna-sipaskunap huñusqa solidaridadninwan ima sasachakuymi tikrakunman?",
+        "options": [
+          "Hatun tayta-mamakunap sapalla kaynin, pampakunap qhilli kaynin, huch’uy wawa ñawinchay pisiynin",
+          "Killap muyuyninta tikray",
+          "Gravedad chinkachiy",
+          "Wata pachakunata sayachiy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qayllapi ruraykunam kawsayta tikran."
+      },
+      {
+        "prompt": "Imaraykutaq estudiopi kallpachakuy kawsay proyectop patman?",
+        "options": [
+          "Allin yachayqa hamuq pachapi qhali kaypi, yachachiypi, chakrapi, tecnologíapi llaqtaykita yanapanaykipaq wakichisunki",
+          "Hatunchakunallapaq",
+          "Mana yanapaywanchu tinkun",
+          "Suertellam valen"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yachayqa yanapay atiyta mirachin."
+      },
+      {
+        "prompt": "Hampiq, chakra ingeniero utaq yachachiq kayta wiñaspa munaptiyki, imaynataq kunan 6.°pi qallarinki?",
+        "options": [
+          "Tapukuy munayta, ñawinchayta, qutupi llamk’ayta, llapan runa sumaychayta wiñachispa",
+          "Llamk’ayta saqispa",
+          "Qillamanta faltaspa",
+          "Huch’uykunata k’irispa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kunan p’unchaw allin ruraykuna hamuqta ruran."
+      },
+      {
+        "prompt": "Metaykipi sasachakuykuna rikhurimuptin imataq sayachisunki?",
+        "options": [
+          "Ñawpaq urmaypi saqirpariy",
+          "Suyakuy, ayllup yachachiqkunap yanapaynin, sapa pantaymanta yachaspa mana saqispa",
+          "Mala suerte tumpay",
+          "Hukpa atipasqanta envidiay"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kawsakuq suyakuyqa purichin."
+      },
+      {
+        "prompt": "«Kuyay justicia kawsay» yuyay imatataq nin?",
+        "options": [
+          "Pisi kallpayuq pisichay",
+          "Bolsillollanta qhawaq llaqta",
+          "Mana khuyapayakuq atipanakuy",
+          "Dignidadpi, yanapanakuypi, thak kaypi, wakchakuna waqaychaypi sayasqa kawsayta leykunata hatarichiy"
+        ],
+        "correctIndex": 3,
+        "explanation": "Wawqi-pana chaninkunapi llaqta ruraymi."
+      },
+      {
+        "prompt": "6.° grado wata tukukuypi mayqin yanapaq proyectoqa yachaywasipi wiñaypaq qhipan?",
+        "options": [
+          "Mesakunata p’akiy",
+          "Qhipa hamuq gradokunapaq allin waqaychasqa t’ika-sach’a pachata utaq ñawinchay k’uchuta saqiy",
+          "Pampata qhillita saqiy",
+          "Huch’uykunata qhunqay"
+        ],
+        "correctIndex": 1,
+        "explanation": "Qhipa hamuqkunata yuyayqa qukuykuymi."
+      },
+      {
+        "prompt": "Mayqintaq hamuq pachapaq compromisoykita aswan allinta pisichin?",
+        "options": [
+          "«Manam imatapas tikrayta atinichu»",
+          "«Kusikuywan kallpachakuywan atiyniykunata wiñachini aswan justo wawqi-pana aylluta ruranapaq»",
+          "«Facil qullqilla valen»",
+          "«Hukkuna manam asuntonchu»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vocación, suyakuy, yanapay tinkun."
+      }
+    ]
+  }
+]
