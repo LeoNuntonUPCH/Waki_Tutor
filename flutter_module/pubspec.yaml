@@ -46,6 +46,9 @@ flutter:
   # the material Icons class.
   uses-material-design: true
   assets:
+    - assets/curriculum/grade_1/
+    - assets/curriculum/grade_4/
+    - assets/curriculum/grade_6/
     - assets/kawsay_logo.png
     - assets/schools_demo.json
     - assets/ruta_primaria.json

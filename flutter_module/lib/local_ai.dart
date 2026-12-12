@@ -7,6 +7,12 @@ class LocalAi {
 
   static const _channel = MethodChannel('wasitutor/edge');
 
+  Future<void> setAppLanguage(String language) async =>
+      _channel.invokeMethod('setAppLanguage', language);
+
+  Future<void> notifyFirstScreenReady() async =>
+      _channel.invokeMethod('firstScreenReady');
+
   Future<Map<String, dynamic>> modelStatus() async =>
       Map<String, dynamic>.from(await _channel.invokeMethod('modelStatus'));
 
@@ -14,12 +20,14 @@ class LocalAi {
     required School school,
     required String subject,
     required String question,
+    required String conversationId,
   }) async => Map<String, dynamic>.from(
     await _channel.invokeMethod('askTutor', {
       'schoolCode': school.code,
       'department': school.department,
       'subject': subject,
       'question': question,
+      'conversationId': conversationId,
     }),
   );
 

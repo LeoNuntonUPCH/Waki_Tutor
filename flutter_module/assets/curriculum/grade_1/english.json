@@ -1,0 +1,1832 @@
+[
+  {
+    "title": "Saludos en inglés",
+    "objective": "Saludar y despedirse en inglés en situaciones simples.",
+    "explanation": "En inglés se saluda «Hello» o «Hi». Por la mañana: «Good morning». Para despedirse: «Goodbye» o «Bye». Para preguntar cómo está alguien: «How are you?» y se responde «I'm fine, thank you».",
+    "example": "—Hello! How are you? —I'm fine, thank you.",
+    "guidedPractice": "Saluda a alguien de tu casa diciendo «Good morning».",
+    "learned": "Ahora saludo y me despido en inglés.",
+    "id": "g1.english.en.oral.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, se comunica oralmente en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "«Hello» significa…",
+        "options": [
+          "hola",
+          "adiós",
+          "gracias",
+          "por favor"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Hello» es hola."
+      },
+      {
+        "prompt": "«Goodbye» significa…",
+        "options": [
+          "adiós",
+          "hola",
+          "buenos días",
+          "gracias"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Goodbye» es adiós."
+      },
+      {
+        "prompt": "Por la mañana se dice…",
+        "options": [
+          "Good morning",
+          "Good night",
+          "Goodbye",
+          "Thank you"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Good morning» es buenos días."
+      },
+      {
+        "prompt": "«How are you?» pregunta…",
+        "options": [
+          "cómo estás",
+          "cómo te llamas",
+          "cuántos años tienes",
+          "dónde vives"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pregunta cómo estás."
+      },
+      {
+        "prompt": "¿Cómo respondes a «How are you?»",
+        "options": [
+          "I'm fine, thank you",
+          "My name is Ana",
+          "Goodbye",
+          "Yes"
+        ],
+        "correctIndex": 0,
+        "explanation": "«I'm fine, thank you»."
+      },
+      {
+        "prompt": "«Good night» se dice…",
+        "options": [
+          "en la noche",
+          "en la mañana",
+          "al mediodía",
+          "al llegar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Por la noche."
+      },
+      {
+        "prompt": "«Thank you» significa…",
+        "options": [
+          "gracias",
+          "hola",
+          "adiós",
+          "sí"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Thank you» es gracias."
+      },
+      {
+        "prompt": "«Hi» es una forma…",
+        "options": [
+          "informal de saludar",
+          "de despedirse",
+          "de agradecer",
+          "de preguntar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Saludo informal."
+      },
+      {
+        "prompt": "Si alguien te dice «Thank you», puedes responder…",
+        "options": [
+          "You're welcome",
+          "Good night",
+          "How are you?",
+          "My name is"
+        ],
+        "correctIndex": 0,
+        "explanation": "«You're welcome» es de nada."
+      },
+      {
+        "prompt": "Para despedirte de un amigo puedes decir…",
+        "options": [
+          "Bye",
+          "Good morning",
+          "Please",
+          "Sorry"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Bye» es chau."
+      }
+    ]
+  },
+  {
+    "title": "My name is…",
+    "objective": "Presentarse y preguntar el nombre en inglés.",
+    "explanation": "Para decir tu nombre: «My name is Ana» o «I'm Ana». Para preguntar: «What's your name?». Es una pregunta muy usada al conocer a alguien.",
+    "example": "—What's your name? —My name is Teo.",
+    "guidedPractice": "Practica decir «My name is» con tu nombre tres veces.",
+    "learned": "Ahora me presento y pregunto el nombre en inglés.",
+    "id": "g1.english.en.oral.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, se comunica oralmente en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "«My name is Ana» significa…",
+        "options": [
+          "me llamo Ana",
+          "tengo seis años",
+          "vivo en Ana",
+          "adiós Ana"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es «me llamo Ana»."
+      },
+      {
+        "prompt": "Para preguntar el nombre se dice…",
+        "options": [
+          "What's your name?",
+          "How are you?",
+          "How old are you?",
+          "Where are you?"
+        ],
+        "correctIndex": 0,
+        "explanation": "«What's your name?»."
+      },
+      {
+        "prompt": "«I'm Teo» quiere decir…",
+        "options": [
+          "soy Teo",
+          "tengo a Teo",
+          "veo a Teo",
+          "adiós Teo"
+        ],
+        "correctIndex": 0,
+        "explanation": "«I'm Teo» es soy Teo."
+      },
+      {
+        "prompt": "Si te preguntan «What's your name?», respondes…",
+        "options": [
+          "My name is…",
+          "I'm fine",
+          "Good night",
+          "Thank you"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con tu nombre."
+      },
+      {
+        "prompt": "«How old are you?» pregunta…",
+        "options": [
+          "tu edad",
+          "tu nombre",
+          "tu casa",
+          "tu color"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pregunta la edad."
+      },
+      {
+        "prompt": "Para decir que tienes seis años: «I'm…»",
+        "options": [
+          "six",
+          "sixteen",
+          "sick",
+          "seven"
+        ],
+        "correctIndex": 0,
+        "explanation": "«I'm six» es tengo seis."
+      },
+      {
+        "prompt": "«What's your name?» se usa cuando…",
+        "options": [
+          "conoces a alguien nuevo",
+          "te despides",
+          "agradeces",
+          "pides permiso"
+        ],
+        "correctIndex": 0,
+        "explanation": "Al conocer a alguien."
+      },
+      {
+        "prompt": "¿Cuál es una presentación correcta?",
+        "options": [
+          "Hello, my name is Rosa.",
+          "Hello, my name Rosa.",
+          "Hello, name is my Rosa.",
+          "Rosa name my is."
+        ],
+        "correctIndex": 0,
+        "explanation": "«My name is Rosa»."
+      },
+      {
+        "prompt": "«Nice to meet you» significa…",
+        "options": [
+          "mucho gusto",
+          "buenas noches",
+          "hasta luego",
+          "gracias"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es «mucho gusto»."
+      },
+      {
+        "prompt": "Después de presentarte, es amable…",
+        "options": [
+          "preguntar el nombre del otro",
+          "irte",
+          "gritar",
+          "callarte siempre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Preguntar su nombre."
+      }
+    ]
+  },
+  {
+    "title": "Colores en inglés",
+    "objective": "Nombrar colores básicos en inglés.",
+    "explanation": "Colores en inglés: red (rojo), blue (azul), yellow (amarillo), green (verde), black (negro), white (blanco). Para preguntar: «What color is it?».",
+    "example": "El cielo de día es blue; la papa es brown.",
+    "guidedPractice": "Busca tres cosas de tu casa y di su color en inglés.",
+    "learned": "Ahora nombro los colores básicos en inglés.",
+    "id": "g1.english.en.oral.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, se comunica oralmente en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "«Red» es…",
+        "options": [
+          "rojo",
+          "azul",
+          "verde",
+          "negro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Red es rojo."
+      },
+      {
+        "prompt": "«Blue» es…",
+        "options": [
+          "azul",
+          "amarillo",
+          "blanco",
+          "rojo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Blue es azul."
+      },
+      {
+        "prompt": "«Yellow» es…",
+        "options": [
+          "amarillo",
+          "verde",
+          "negro",
+          "azul"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yellow es amarillo."
+      },
+      {
+        "prompt": "«Green» es…",
+        "options": [
+          "verde",
+          "rojo",
+          "blanco",
+          "azul"
+        ],
+        "correctIndex": 0,
+        "explanation": "Green es verde."
+      },
+      {
+        "prompt": "«Black» es…",
+        "options": [
+          "negro",
+          "blanco",
+          "rojo",
+          "verde"
+        ],
+        "correctIndex": 0,
+        "explanation": "Black es negro."
+      },
+      {
+        "prompt": "«White» es…",
+        "options": [
+          "blanco",
+          "negro",
+          "amarillo",
+          "azul"
+        ],
+        "correctIndex": 0,
+        "explanation": "White es blanco."
+      },
+      {
+        "prompt": "El pasto verde es…",
+        "options": [
+          "green",
+          "red",
+          "blue",
+          "white"
+        ],
+        "correctIndex": 0,
+        "explanation": "El pasto es green."
+      },
+      {
+        "prompt": "El sol se ve…",
+        "options": [
+          "yellow",
+          "black",
+          "blue",
+          "green"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se ve yellow."
+      },
+      {
+        "prompt": "«What color is it?» pregunta…",
+        "options": [
+          "de qué color es",
+          "cuántos hay",
+          "dónde está",
+          "quién es"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pregunta el color."
+      },
+      {
+        "prompt": "La nieve es…",
+        "options": [
+          "white",
+          "black",
+          "red",
+          "green"
+        ],
+        "correctIndex": 0,
+        "explanation": "La nieve es white."
+      }
+    ]
+  },
+  {
+    "title": "Números del 1 al 10",
+    "objective": "Contar del uno al diez en inglés.",
+    "explanation": "One, two, three, four, five, six, seven, eight, nine, ten. Para preguntar cantidad: «How many?».",
+    "example": "Tres ovejas son «three sheep».",
+    "guidedPractice": "Cuenta tus dedos en inglés del one al ten.",
+    "learned": "Ahora cuento del uno al diez en inglés.",
+    "id": "g1.english.en.oral.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, se comunica oralmente en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "«Three» es…",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        "correctIndex": 0,
+        "explanation": "Three es tres."
+      },
+      {
+        "prompt": "«Five» es…",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "9"
+        ],
+        "correctIndex": 0,
+        "explanation": "Five es cinco."
+      },
+      {
+        "prompt": "«Seven» es…",
+        "options": [
+          "7",
+          "6",
+          "8",
+          "9"
+        ],
+        "correctIndex": 0,
+        "explanation": "Seven es siete."
+      },
+      {
+        "prompt": "«Ten» es…",
+        "options": [
+          "10",
+          "9",
+          "8",
+          "11"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ten es diez."
+      },
+      {
+        "prompt": "¿Qué número va después de «four»?",
+        "options": [
+          "five",
+          "three",
+          "six",
+          "nine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Después de four va five."
+      },
+      {
+        "prompt": "¿Qué número va antes de «eight»?",
+        "options": [
+          "seven",
+          "nine",
+          "six",
+          "ten"
+        ],
+        "correctIndex": 0,
+        "explanation": "Antes de eight va seven."
+      },
+      {
+        "prompt": "«How many?» pregunta…",
+        "options": [
+          "cuántos hay",
+          "de qué color es",
+          "quién es",
+          "dónde está"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pregunta cantidad."
+      },
+      {
+        "prompt": "Dos panes son…",
+        "options": [
+          "two breads",
+          "ten breads",
+          "three breads",
+          "one bread"
+        ],
+        "correctIndex": 0,
+        "explanation": "Two es dos."
+      },
+      {
+        "prompt": "«One» es…",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "0"
+        ],
+        "correctIndex": 0,
+        "explanation": "One es uno."
+      },
+      {
+        "prompt": "Si tengo «six» lápices, tengo…",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "16"
+        ],
+        "correctIndex": 0,
+        "explanation": "Six es seis."
+      }
+    ]
+  },
+  {
+    "title": "Mi familia en inglés",
+    "objective": "Nombrar miembros de la familia en inglés.",
+    "explanation": "Mother o mom (mamá), father o dad (papá), brother (hermano), sister (hermana), grandmother (abuela), grandfather (abuelo). Para decir «mi»: my. «This is my mother».",
+    "example": "«This is my sister» significa «esta es mi hermana».",
+    "guidedPractice": "Di en inglés dos personas de tu familia usando «my».",
+    "learned": "Ahora nombro a mi familia en inglés.",
+    "id": "g1.english.en.oral.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, se comunica oralmente en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "«Mother» es…",
+        "options": [
+          "mamá",
+          "papá",
+          "hermana",
+          "abuela"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mother es mamá."
+      },
+      {
+        "prompt": "«Father» es…",
+        "options": [
+          "papá",
+          "mamá",
+          "hermano",
+          "abuelo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Father es papá."
+      },
+      {
+        "prompt": "«Sister» es…",
+        "options": [
+          "hermana",
+          "hermano",
+          "mamá",
+          "abuela"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sister es hermana."
+      },
+      {
+        "prompt": "«Brother» es…",
+        "options": [
+          "hermano",
+          "hermana",
+          "papá",
+          "abuelo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Brother es hermano."
+      },
+      {
+        "prompt": "«Grandmother» es…",
+        "options": [
+          "abuela",
+          "abuelo",
+          "mamá",
+          "tía"
+        ],
+        "correctIndex": 0,
+        "explanation": "Grandmother es abuela."
+      },
+      {
+        "prompt": "«Grandfather» es…",
+        "options": [
+          "abuelo",
+          "abuela",
+          "papá",
+          "tío"
+        ],
+        "correctIndex": 0,
+        "explanation": "Grandfather es abuelo."
+      },
+      {
+        "prompt": "«My» significa…",
+        "options": [
+          "mi",
+          "tu",
+          "su",
+          "nuestro"
+        ],
+        "correctIndex": 0,
+        "explanation": "My es mi."
+      },
+      {
+        "prompt": "«This is my mother» significa…",
+        "options": [
+          "esta es mi mamá",
+          "este es mi papá",
+          "ella se llama",
+          "mi mamá está bien"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Esta es mi mamá»."
+      },
+      {
+        "prompt": "Para presentar a tu hermano dices…",
+        "options": [
+          "This is my brother.",
+          "This is my sister.",
+          "My name is brother.",
+          "I'm brother."
+        ],
+        "correctIndex": 0,
+        "explanation": "«This is my brother»."
+      },
+      {
+        "prompt": "«Family» significa…",
+        "options": [
+          "familia",
+          "casa",
+          "escuela",
+          "amigo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Family es familia."
+      }
+    ]
+  },
+  {
+    "title": "Leo el alfabeto en inglés",
+    "objective": "Reconocer letras del alfabeto en inglés y su nombre.",
+    "explanation": "El alfabeto en inglés tiene las mismas letras que el español, pero se nombran distinto: A se dice «ei», B «bi», C «si», D «di», E «i». Reconocer las letras ayuda a leer palabras.",
+    "example": "En «Ana», la primera letra es A y se nombra «ei».",
+    "guidedPractice": "Di en inglés las letras de tu nombre.",
+    "learned": "Ahora reconozco letras del alfabeto en inglés.",
+    "id": "g1.english.en.reading.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, lee diversos tipos de textos en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "La letra A en inglés se dice…",
+        "options": [
+          "ei",
+          "a",
+          "o",
+          "u"
+        ],
+        "correctIndex": 0,
+        "explanation": "A se nombra «ei»."
+      },
+      {
+        "prompt": "La letra B en inglés se dice…",
+        "options": [
+          "bi",
+          "be",
+          "ba",
+          "bu"
+        ],
+        "correctIndex": 0,
+        "explanation": "B se nombra «bi»."
+      },
+      {
+        "prompt": "La letra C en inglés se dice…",
+        "options": [
+          "si",
+          "ce",
+          "ka",
+          "che"
+        ],
+        "correctIndex": 0,
+        "explanation": "C se nombra «si»."
+      },
+      {
+        "prompt": "La letra E en inglés se dice…",
+        "options": [
+          "i",
+          "e",
+          "ei",
+          "a"
+        ],
+        "correctIndex": 0,
+        "explanation": "E se nombra «i»."
+      },
+      {
+        "prompt": "¿Con qué letra empieza «book»?",
+        "options": [
+          "B",
+          "D",
+          "P",
+          "K"
+        ],
+        "correctIndex": 0,
+        "explanation": "Empieza con B."
+      },
+      {
+        "prompt": "¿Con qué letra empieza «dog»?",
+        "options": [
+          "D",
+          "B",
+          "G",
+          "O"
+        ],
+        "correctIndex": 0,
+        "explanation": "Empieza con D."
+      },
+      {
+        "prompt": "¿Con qué letra empieza «cat»?",
+        "options": [
+          "C",
+          "K",
+          "T",
+          "A"
+        ],
+        "correctIndex": 0,
+        "explanation": "Empieza con C."
+      },
+      {
+        "prompt": "El alfabeto en inglés tiene…",
+        "options": [
+          "las mismas letras que el español",
+          "letras totalmente distintas",
+          "solo cinco letras",
+          "ninguna letra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Las mismas letras, con otros nombres."
+      },
+      {
+        "prompt": "Reconocer letras sirve para…",
+        "options": [
+          "leer palabras en inglés",
+          "contar",
+          "cantar solamente",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para leer palabras."
+      },
+      {
+        "prompt": "¿Con qué letra empieza «apple»?",
+        "options": [
+          "A",
+          "E",
+          "P",
+          "L"
+        ],
+        "correctIndex": 0,
+        "explanation": "Empieza con A."
+      }
+    ]
+  },
+  {
+    "title": "Leo palabras del aula",
+    "objective": "Leer palabras en inglés de objetos del aula.",
+    "explanation": "Palabras del aula en inglés: book (libro), pencil (lápiz), notebook (cuaderno), desk (mesa), chair (silla), bag (mochila). Leerlas ayuda a reconocer los objetos en carteles.",
+    "example": "En la etiqueta dice «pencil»: es el lápiz.",
+    "guidedPractice": "Señala tres objetos de tu aula y di su nombre en inglés.",
+    "learned": "Ahora leo palabras en inglés de los objetos del aula.",
+    "id": "g1.english.en.reading.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, lee diversos tipos de textos en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "«Book» es…",
+        "options": [
+          "libro",
+          "lápiz",
+          "silla",
+          "mochila"
+        ],
+        "correctIndex": 0,
+        "explanation": "Book es libro."
+      },
+      {
+        "prompt": "«Pencil» es…",
+        "options": [
+          "lápiz",
+          "libro",
+          "mesa",
+          "silla"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pencil es lápiz."
+      },
+      {
+        "prompt": "«Chair» es…",
+        "options": [
+          "silla",
+          "mesa",
+          "libro",
+          "lápiz"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chair es silla."
+      },
+      {
+        "prompt": "«Desk» es…",
+        "options": [
+          "mesa o pupitre",
+          "silla",
+          "mochila",
+          "cuaderno"
+        ],
+        "correctIndex": 0,
+        "explanation": "Desk es mesa o pupitre."
+      },
+      {
+        "prompt": "«Notebook» es…",
+        "options": [
+          "cuaderno",
+          "libro",
+          "lápiz",
+          "borrador"
+        ],
+        "correctIndex": 0,
+        "explanation": "Notebook es cuaderno."
+      },
+      {
+        "prompt": "«Bag» es…",
+        "options": [
+          "mochila o bolsa",
+          "silla",
+          "libro",
+          "mesa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bag es mochila o bolsa."
+      },
+      {
+        "prompt": "Si un cartel dice «book», señala…",
+        "options": [
+          "un libro",
+          "una silla",
+          "un lápiz",
+          "una mesa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Señala un libro."
+      },
+      {
+        "prompt": "Para escribir necesito un…",
+        "options": [
+          "pencil",
+          "chair",
+          "desk",
+          "bag"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un pencil."
+      },
+      {
+        "prompt": "Me siento en una…",
+        "options": [
+          "chair",
+          "book",
+          "pencil",
+          "bag"
+        ],
+        "correctIndex": 0,
+        "explanation": "En una chair."
+      },
+      {
+        "prompt": "Guardo mis cosas en mi…",
+        "options": [
+          "bag",
+          "chair",
+          "desk",
+          "book"
+        ],
+        "correctIndex": 0,
+        "explanation": "En mi bag."
+      }
+    ]
+  },
+  {
+    "title": "Leo nombres de animales",
+    "objective": "Leer nombres de animales en inglés.",
+    "explanation": "Animales en inglés: dog (perro), cat (gato), cow (vaca), sheep (oveja), hen (gallina), horse (caballo). Muchos aparecen en láminas y cuentos escolares.",
+    "example": "Si la lámina dice «sheep», es la oveja.",
+    "guidedPractice": "Di en inglés el nombre de dos animales de tu casa.",
+    "learned": "Ahora leo nombres de animales en inglés.",
+    "id": "g1.english.en.reading.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, lee diversos tipos de textos en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "«Dog» es…",
+        "options": [
+          "perro",
+          "gato",
+          "vaca",
+          "oveja"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dog es perro."
+      },
+      {
+        "prompt": "«Cat» es…",
+        "options": [
+          "gato",
+          "perro",
+          "gallina",
+          "caballo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cat es gato."
+      },
+      {
+        "prompt": "«Cow» es…",
+        "options": [
+          "vaca",
+          "oveja",
+          "gallina",
+          "perro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cow es vaca."
+      },
+      {
+        "prompt": "«Sheep» es…",
+        "options": [
+          "oveja",
+          "vaca",
+          "caballo",
+          "gato"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sheep es oveja."
+      },
+      {
+        "prompt": "«Hen» es…",
+        "options": [
+          "gallina",
+          "gallo",
+          "pato",
+          "perro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hen es gallina."
+      },
+      {
+        "prompt": "«Horse» es…",
+        "options": [
+          "caballo",
+          "burro",
+          "vaca",
+          "oveja"
+        ],
+        "correctIndex": 0,
+        "explanation": "Horse es caballo."
+      },
+      {
+        "prompt": "El animal que da lana es la…",
+        "options": [
+          "sheep",
+          "cow",
+          "hen",
+          "cat"
+        ],
+        "correctIndex": 0,
+        "explanation": "La sheep da lana."
+      },
+      {
+        "prompt": "El animal que da leche es la…",
+        "options": [
+          "cow",
+          "hen",
+          "dog",
+          "cat"
+        ],
+        "correctIndex": 0,
+        "explanation": "La cow da leche."
+      },
+      {
+        "prompt": "El animal que pone huevos es la…",
+        "options": [
+          "hen",
+          "cow",
+          "sheep",
+          "horse"
+        ],
+        "correctIndex": 0,
+        "explanation": "La hen pone huevos."
+      },
+      {
+        "prompt": "El animal que cuida la casa es el…",
+        "options": [
+          "dog",
+          "hen",
+          "cow",
+          "sheep"
+        ],
+        "correctIndex": 0,
+        "explanation": "El dog cuida la casa."
+      }
+    ]
+  },
+  {
+    "title": "Leo frases cortas",
+    "objective": "Leer y comprender frases cortas en inglés.",
+    "explanation": "Con pocas palabras se pueden leer frases: «This is a book» (este es un libro), «I have a dog» (tengo un perro), «The cat is black» (el gato es negro).",
+    "example": "«The cat is black» dice que el gato es negro.",
+    "guidedPractice": "Lee en voz alta: «This is a pencil» y di qué significa.",
+    "learned": "Ahora leo y comprendo frases cortas en inglés.",
+    "id": "g1.english.en.reading.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, lee diversos tipos de textos en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "«This is a book» significa…",
+        "options": [
+          "este es un libro",
+          "tengo un libro",
+          "el libro es negro",
+          "dame el libro"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Este es un libro»."
+      },
+      {
+        "prompt": "«I have a dog» significa…",
+        "options": [
+          "tengo un perro",
+          "este es un perro",
+          "el perro es grande",
+          "quiero un perro"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Tengo un perro»."
+      },
+      {
+        "prompt": "«The cat is black» significa…",
+        "options": [
+          "el gato es negro",
+          "el gato es blanco",
+          "tengo un gato",
+          "este es un gato"
+        ],
+        "correctIndex": 0,
+        "explanation": "«El gato es negro»."
+      },
+      {
+        "prompt": "«This is a pencil» significa…",
+        "options": [
+          "este es un lápiz",
+          "tengo un lápiz",
+          "el lápiz es azul",
+          "dame un lápiz"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Este es un lápiz»."
+      },
+      {
+        "prompt": "En «I have a cat», ¿quién tiene el gato?",
+        "options": [
+          "yo",
+          "tú",
+          "él",
+          "nadie"
+        ],
+        "correctIndex": 0,
+        "explanation": "«I» significa yo."
+      },
+      {
+        "prompt": "«The dog is white» dice que el perro es…",
+        "options": [
+          "blanco",
+          "negro",
+          "rojo",
+          "verde"
+        ],
+        "correctIndex": 0,
+        "explanation": "White es blanco."
+      },
+      {
+        "prompt": "«My mother is here» significa…",
+        "options": [
+          "mi mamá está aquí",
+          "mi mamá se fue",
+          "soy mamá",
+          "mi mamá es alta"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Mi mamá está aquí»."
+      },
+      {
+        "prompt": "«This is my sister» significa…",
+        "options": [
+          "esta es mi hermana",
+          "ella es mi mamá",
+          "tengo una hermana",
+          "mi hermana está bien"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Esta es mi hermana»."
+      },
+      {
+        "prompt": "Para leer una frase conviene…",
+        "options": [
+          "leer todas las palabras",
+          "leer solo la primera",
+          "adivinar",
+          "no leer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Leer toda la frase."
+      },
+      {
+        "prompt": "«I have two books» significa que tengo…",
+        "options": [
+          "dos libros",
+          "un libro",
+          "diez libros",
+          "ningún libro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Two es dos."
+      }
+    ]
+  },
+  {
+    "title": "Leo un cartel en inglés",
+    "objective": "Comprender carteles y etiquetas simples en inglés.",
+    "explanation": "En escuelas y lugares públicos hay carteles en inglés: «Welcome» (bienvenidos), «Exit» (salida), «Open» (abierto), «Closed» (cerrado), «Toilet» (baño). Reconocerlos es útil.",
+    "example": "Si el cartel dice «Closed», el lugar está cerrado.",
+    "guidedPractice": "Dibuja un cartel que diga «Welcome» para tu aula.",
+    "learned": "Ahora comprendo carteles simples en inglés.",
+    "id": "g1.english.en.reading.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, lee diversos tipos de textos en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "«Welcome» significa…",
+        "options": [
+          "bienvenidos",
+          "salida",
+          "cerrado",
+          "baño"
+        ],
+        "correctIndex": 0,
+        "explanation": "Welcome es bienvenidos."
+      },
+      {
+        "prompt": "«Exit» significa…",
+        "options": [
+          "salida",
+          "entrada",
+          "abierto",
+          "gracias"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exit es salida."
+      },
+      {
+        "prompt": "«Open» significa…",
+        "options": [
+          "abierto",
+          "cerrado",
+          "salida",
+          "baño"
+        ],
+        "correctIndex": 0,
+        "explanation": "Open es abierto."
+      },
+      {
+        "prompt": "«Closed» significa…",
+        "options": [
+          "cerrado",
+          "abierto",
+          "bienvenido",
+          "salida"
+        ],
+        "correctIndex": 0,
+        "explanation": "Closed es cerrado."
+      },
+      {
+        "prompt": "«Toilet» indica…",
+        "options": [
+          "el baño",
+          "la salida",
+          "la cocina",
+          "el aula"
+        ],
+        "correctIndex": 0,
+        "explanation": "Toilet es baño."
+      },
+      {
+        "prompt": "Si la tienda tiene un cartel «Open»…",
+        "options": [
+          "puedo entrar",
+          "está cerrada",
+          "no hay nadie",
+          "es un baño"
+        ],
+        "correctIndex": 0,
+        "explanation": "Está abierta."
+      },
+      {
+        "prompt": "Si hay un cartel «Exit» en una puerta…",
+        "options": [
+          "es la salida",
+          "es la entrada principal",
+          "es un baño",
+          "está cerrada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Indica la salida."
+      },
+      {
+        "prompt": "«Stop» significa…",
+        "options": [
+          "detenerse",
+          "seguir",
+          "salir",
+          "entrar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Stop es detenerse."
+      },
+      {
+        "prompt": "Los carteles en inglés se encuentran en…",
+        "options": [
+          "aeropuertos, escuelas y tiendas",
+          "solo en libros",
+          "en ningún lugar",
+          "solo en cuadernos"
+        ],
+        "correctIndex": 0,
+        "explanation": "En lugares públicos."
+      },
+      {
+        "prompt": "Reconocer estos carteles sirve para…",
+        "options": [
+          "orientarse en lugares nuevos",
+          "nada",
+          "contar",
+          "dibujar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para orientarse."
+      }
+    ]
+  },
+  {
+    "title": "Escribo mi nombre y mi edad",
+    "objective": "Escribir frases simples con el nombre y la edad en inglés.",
+    "explanation": "En inglés se escribe «My name is Ana.» y «I am six years old.» o «I'm six.» El pronombre I siempre va con mayúscula, incluso en medio de la frase.",
+    "example": "«My name is Teo. I am seven years old.»",
+    "guidedPractice": "Escribe tu nombre y tu edad en inglés.",
+    "learned": "Ahora escribo mi nombre y mi edad en inglés.",
+    "id": "g1.english.en.writing.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, escribe diversos tipos de textos en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "¿Cuál está bien escrito?",
+        "options": [
+          "My name is Ana.",
+          "my name is ana (sin mayúsculas ni punto)",
+          "MY NAME IS ANA (todo en mayúsculas)",
+          "My Name Is Ana (mayúscula en cada palabra)"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mayúscula inicial y punto."
+      },
+      {
+        "prompt": "El pronombre «I» se escribe…",
+        "options": [
+          "siempre con mayúscula",
+          "siempre en minúscula",
+          "con número",
+          "sin letra"
+        ],
+        "correctIndex": 0,
+        "explanation": "«I» siempre en mayúscula."
+      },
+      {
+        "prompt": "«I am six years old» significa…",
+        "options": [
+          "tengo seis años",
+          "me llamo seis",
+          "soy el sexto",
+          "tengo seis libros"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Tengo seis años»."
+      },
+      {
+        "prompt": "Forma corta de «I am»…",
+        "options": [
+          "I'm",
+          "Im",
+          "I are",
+          "Iam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe «I'm» con apóstrofo."
+      },
+      {
+        "prompt": "¿Cuál frase dice la edad?",
+        "options": [
+          "I am seven years old.",
+          "My name is Teo.",
+          "This is my dog.",
+          "I have a book."
+        ],
+        "correctIndex": 0,
+        "explanation": "Indica la edad."
+      },
+      {
+        "prompt": "Las frases en inglés terminan con…",
+        "options": [
+          "punto",
+          "coma",
+          "nada",
+          "número"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con punto."
+      },
+      {
+        "prompt": "«My name is» sirve para…",
+        "options": [
+          "decir el nombre",
+          "decir la edad",
+          "saludar",
+          "despedirse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para decir el nombre."
+      },
+      {
+        "prompt": "¿Cuál está mal escrito?",
+        "options": [
+          "i am six years old. (la i va en mayúscula)",
+          "I am six years old.",
+          "My name is Ana.",
+          "I'm Ana."
+        ],
+        "correctIndex": 0,
+        "explanation": "La «i» debe ser mayúscula."
+      },
+      {
+        "prompt": "Para escribir que tienes ocho años: «I am … years old.»",
+        "options": [
+          "eight",
+          "eighty",
+          "nine",
+          "six"
+        ],
+        "correctIndex": 0,
+        "explanation": "Eight es ocho."
+      },
+      {
+        "prompt": "Después de escribir, conviene…",
+        "options": [
+          "revisar mayúsculas y punto",
+          "borrar",
+          "esconder",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Revisar la escritura."
+      }
+    ]
+  },
+  {
+    "title": "Copio palabras en inglés",
+    "objective": "Copiar correctamente palabras en inglés respetando su escritura.",
+    "explanation": "En inglés las palabras se escriben distinto de como suenan. Por eso, al copiar hay que mirar letra por letra: book, pencil, chair. Copiar bien es el primer paso para escribir solo.",
+    "example": "«Book» lleva dos o: b-o-o-k.",
+    "guidedPractice": "Copia tres palabras en inglés del cartel de tu aula.",
+    "learned": "Ahora copio palabras en inglés mirando letra por letra.",
+    "id": "g1.english.en.writing.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, escribe diversos tipos de textos en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "¿Cómo se escribe «libro» en inglés?",
+        "options": [
+          "book",
+          "buk",
+          "bok",
+          "booc"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe book."
+      },
+      {
+        "prompt": "¿Cómo se escribe «lápiz» en inglés?",
+        "options": [
+          "pencil",
+          "pensil",
+          "penzil",
+          "pencyl"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe pencil."
+      },
+      {
+        "prompt": "¿Cómo se escribe «silla» en inglés?",
+        "options": [
+          "chair",
+          "cher",
+          "chaer",
+          "chayr"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe chair."
+      },
+      {
+        "prompt": "«Book» tiene…",
+        "options": [
+          "dos letras o",
+          "una letra o",
+          "tres letras o",
+          "ninguna o"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tiene dos o."
+      },
+      {
+        "prompt": "En inglés las palabras…",
+        "options": [
+          "no siempre se escriben como suenan",
+          "siempre se escriben como suenan",
+          "no tienen letras",
+          "se escriben al revés"
+        ],
+        "correctIndex": 0,
+        "explanation": "La escritura difiere del sonido."
+      },
+      {
+        "prompt": "¿Cómo se escribe «gato» en inglés?",
+        "options": [
+          "cat",
+          "kat",
+          "catt",
+          "cate"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe cat."
+      },
+      {
+        "prompt": "¿Cómo se escribe «perro» en inglés?",
+        "options": [
+          "dog",
+          "dock",
+          "dogg",
+          "doc"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe dog."
+      },
+      {
+        "prompt": "Al copiar conviene…",
+        "options": [
+          "mirar letra por letra",
+          "escribir de memoria rápido",
+          "adivinar",
+          "no mirar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mirar letra por letra."
+      },
+      {
+        "prompt": "Si copio «penci» me falta…",
+        "options": [
+          "la letra l",
+          "un punto",
+          "una coma",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Falta la l final."
+      },
+      {
+        "prompt": "Copiar bien ayuda a…",
+        "options": [
+          "recordar la escritura correcta",
+          "olvidar",
+          "nada",
+          "leer menos"
+        ],
+        "correctIndex": 0,
+        "explanation": "A recordar la escritura."
+      }
+    ]
+  },
+  {
+    "title": "Escribo los colores",
+    "objective": "Escribir los nombres de colores en inglés.",
+    "explanation": "Se escriben: red, blue, yellow, green, black, white. Se usan en frases como «The pencil is red.»",
+    "example": "«The chair is blue.» dice que la silla es azul.",
+    "guidedPractice": "Escribe tres frases con colores en inglés sobre objetos de tu aula.",
+    "learned": "Ahora escribo los nombres de los colores en inglés.",
+    "id": "g1.english.en.writing.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, escribe diversos tipos de textos en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "¿Cómo se escribe «rojo»?",
+        "options": [
+          "red",
+          "rad",
+          "rede",
+          "ret"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe red."
+      },
+      {
+        "prompt": "¿Cómo se escribe «azul»?",
+        "options": [
+          "blue",
+          "blu",
+          "bluu",
+          "bleu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe blue."
+      },
+      {
+        "prompt": "¿Cómo se escribe «amarillo»?",
+        "options": [
+          "yellow",
+          "yelow",
+          "yello",
+          "yelo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe yellow."
+      },
+      {
+        "prompt": "¿Cómo se escribe «verde»?",
+        "options": [
+          "green",
+          "gren",
+          "grin",
+          "greem"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe green."
+      },
+      {
+        "prompt": "¿Cómo se escribe «negro»?",
+        "options": [
+          "black",
+          "blak",
+          "blac",
+          "bleck"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe black."
+      },
+      {
+        "prompt": "¿Cómo se escribe «blanco»?",
+        "options": [
+          "white",
+          "wite",
+          "whyte",
+          "whit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se escribe white."
+      },
+      {
+        "prompt": "«The pencil is red.» significa…",
+        "options": [
+          "el lápiz es rojo",
+          "el lápiz es azul",
+          "tengo un lápiz",
+          "este es un lápiz"
+        ],
+        "correctIndex": 0,
+        "explanation": "«El lápiz es rojo»."
+      },
+      {
+        "prompt": "«Yellow» tiene…",
+        "options": [
+          "dos letras l",
+          "una letra l",
+          "tres letras l",
+          "ninguna l"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tiene dos l."
+      },
+      {
+        "prompt": "Para decir que la silla es azul escribo…",
+        "options": [
+          "The chair is blue.",
+          "The chair is blu.",
+          "Chair blue is the.",
+          "The blue chair is."
+        ],
+        "correctIndex": 0,
+        "explanation": "«The chair is blue.»"
+      },
+      {
+        "prompt": "Las frases con colores terminan con…",
+        "options": [
+          "punto",
+          "coma",
+          "nada",
+          "signo de admiración siempre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con punto."
+      }
+    ]
+  },
+  {
+    "title": "Escribo una frase sobre mí",
+    "objective": "Escribir frases simples sobre uno mismo en inglés.",
+    "explanation": "Con pocas palabras puedo escribir sobre mí: «My name is Rosa. I am six. I have a dog. I like milk.» Cada frase empieza con mayúscula y termina con punto.",
+    "example": "«I like milk.» significa «me gusta la leche».",
+    "guidedPractice": "Escribe tres frases sobre ti en inglés.",
+    "learned": "Ahora escribo frases simples sobre mí en inglés.",
+    "id": "g1.english.en.writing.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, escribe diversos tipos de textos en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "«I like milk» significa…",
+        "options": [
+          "me gusta la leche",
+          "tengo leche",
+          "quiero leche",
+          "la leche es blanca"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Me gusta la leche»."
+      },
+      {
+        "prompt": "«I have a dog» significa…",
+        "options": [
+          "tengo un perro",
+          "me gusta el perro",
+          "este es mi perro",
+          "soy un perro"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Tengo un perro»."
+      },
+      {
+        "prompt": "Cada frase empieza con…",
+        "options": [
+          "mayúscula",
+          "minúscula",
+          "punto",
+          "número"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con mayúscula."
+      },
+      {
+        "prompt": "¿Cuál frase habla de lo que te gusta?",
+        "options": [
+          "I like bread.",
+          "I have a cat.",
+          "My name is Ana.",
+          "I am six."
+        ],
+        "correctIndex": 0,
+        "explanation": "«I like» indica gusto."
+      },
+      {
+        "prompt": "Para decir tu edad escribes…",
+        "options": [
+          "I am six.",
+          "I like six.",
+          "My name is six.",
+          "I have six."
+        ],
+        "correctIndex": 0,
+        "explanation": "«I am six.»"
+      },
+      {
+        "prompt": "¿Cuál está bien escrita?",
+        "options": [
+          "I have a cat.",
+          "i have a cat (sin mayúscula ni punto)",
+          "I HAVE A CAT (todo en mayúsculas)",
+          "I Have A Cat (mayúscula en cada palabra)"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mayúscula en I y punto final."
+      },
+      {
+        "prompt": "«My family is big» significa…",
+        "options": [
+          "mi familia es grande",
+          "tengo familia",
+          "mi familia está aquí",
+          "amo a mi familia"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Mi familia es grande»."
+      },
+      {
+        "prompt": "Tres frases sobre mí forman…",
+        "options": [
+          "un texto corto",
+          "una lista de compras",
+          "un cuento largo",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un texto corto."
+      },
+      {
+        "prompt": "Si escribo «I am Ana.» también puedo escribir…",
+        "options": [
+          "My name is Ana.",
+          "I like Ana.",
+          "I have Ana.",
+          "Ana is six."
+        ],
+        "correctIndex": 0,
+        "explanation": "Ambas se presentan."
+      },
+      {
+        "prompt": "Antes de entregar mi texto conviene…",
+        "options": [
+          "revisarlo",
+          "esconderlo",
+          "borrarlo",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Revisarlo."
+      }
+    ]
+  },
+  {
+    "title": "Escribo una tarjeta simple",
+    "objective": "Escribir una tarjeta breve en inglés con saludo y despedida.",
+    "explanation": "Una tarjeta en inglés tiene saludo («Dear mom»), mensaje («Happy birthday!») y despedida con tu nombre («Love, Ana»).",
+    "example": "«Dear mom, Happy birthday! Love, Ana.»",
+    "guidedPractice": "Escribe una tarjeta en inglés para alguien de tu familia.",
+    "learned": "Ahora escribo una tarjeta simple en inglés.",
+    "id": "g1.english.en.writing.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=115 — Inglés como lengua extranjera, escribe diversos tipos de textos en inglés, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "«Dear mom» es…",
+        "options": [
+          "el saludo",
+          "la despedida",
+          "el mensaje",
+          "la fecha"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es el saludo."
+      },
+      {
+        "prompt": "«Happy birthday!» significa…",
+        "options": [
+          "feliz cumpleaños",
+          "feliz navidad",
+          "buenos días",
+          "gracias"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Feliz cumpleaños»."
+      },
+      {
+        "prompt": "«Love, Ana» es…",
+        "options": [
+          "la despedida con el nombre",
+          "el saludo",
+          "la dirección",
+          "el mensaje"
+        ],
+        "correctIndex": 0,
+        "explanation": "Despedida con firma."
+      },
+      {
+        "prompt": "Una tarjeta tiene…",
+        "options": [
+          "saludo, mensaje y despedida",
+          "solo números",
+          "solo dibujos",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Saludo, mensaje y despedida."
+      },
+      {
+        "prompt": "«Thank you» en una tarjeta sirve para…",
+        "options": [
+          "agradecer",
+          "pedir",
+          "despedirse",
+          "saludar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para agradecer."
+      },
+      {
+        "prompt": "«Merry Christmas» significa…",
+        "options": [
+          "feliz navidad",
+          "feliz cumpleaños",
+          "feliz año",
+          "buenas noches"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Feliz navidad»."
+      },
+      {
+        "prompt": "Si escribo una tarjeta para mi papá, el saludo es…",
+        "options": [
+          "Dear dad",
+          "Dear mom",
+          "Dear teacher",
+          "Dear dog"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Dear dad»."
+      },
+      {
+        "prompt": "Al final de la tarjeta pongo…",
+        "options": [
+          "mi nombre",
+          "la hora",
+          "un número",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mi nombre."
+      },
+      {
+        "prompt": "¿Cuál tarjeta está mejor escrita?",
+        "options": [
+          "Dear mom, Happy birthday! Love, Ana.",
+          "mom happy birthday ana",
+          "Happy, dear birthday mom",
+          "Ana love mom birthday"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tiene saludo, mensaje y firma."
+      },
+      {
+        "prompt": "Escribir tarjetas sirve para…",
+        "options": [
+          "expresar afecto a alguien",
+          "nada",
+          "contar dinero",
+          "medir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para expresar afecto."
+      }
+    ]
+  }
+]

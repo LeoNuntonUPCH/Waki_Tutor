@@ -1,0 +1,1832 @@
+[
+  {
+    "title": "Escuchar avisos, diálogos y datos clave",
+    "objective": "Identificar información explícita en textos orales formales e informales en castellano con vocabulario variado.",
+    "explanation": "Cuando escuchas un aviso o diálogo en castellano, presta atención a las preguntas guía: ¿quién habla?, ¿qué anuncia o solicita?, ¿cuándo?, ¿dónde? y ¿qué objetos o requisitos menciona?",
+    "example": "Ejemplo en castellano: «Buenos días, vecinos. La jornada de limpieza del canal de riego empezará este sábado a las 7:00 a. m. en la plaza comunal. Traigan lampa y sombrero».",
+    "guidedPractice": "Lee el aviso en voz alta y señala el lugar, el día y las dos herramientas solicitadas.",
+    "learned": "Ahora reconozco con seguridad datos explícitos en mensajes orales en castellano.",
+    "id": "g6.spanishSecond.es.oral.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=104 — Castellano como segunda lengua, Se comunica oralmente en castellano como segunda lengua, sexto grado: información explícita, inferencias de semejanza-diferencia y causa-efecto, secuencias temporales, sentido sociocultural, recursos no verbales y paraverbales, y expresión adecuada en registro formal e informal.",
+    "questions": [
+      {
+        "prompt": "Escucha este anuncio radial: «Atención, familias de Maras: mañana viernes a las 3:00 p. m. habrá campaña gratuita de vacunación en el puesto de salud». ¿Dónde se realizará la campaña?",
+        "options": [
+          "En la escuela primaria",
+          "En el mercado central",
+          "En el puesto de salud",
+          "En la cancha deportiva"
+        ],
+        "correctIndex": 2,
+        "explanation": "El aviso indica de forma directa el lugar: «en el puesto de salud»."
+      },
+      {
+        "prompt": "En «Hola, Nayra, soy Mateo. ¿Puedes prestarme tu diccionario de castellano para la clase de las diez?», ¿qué pide Mateo?",
+        "options": [
+          "Un cuaderno de matemática",
+          "El diccionario de castellano",
+          "Un lápiz de colores",
+          "Una botella de agua"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mateo pregunta directamente por el «diccionario de castellano»."
+      },
+      {
+        "prompt": "Una directora dice en la formación: «Estudiantes de sexto grado, entreguen sus fichas firmadas antes del mediodía en secretaría». ¿Cuál es el plazo límite?",
+        "options": [
+          "La próxima semana",
+          "Al día siguiente por la tarde",
+          "Antes de las 12:00 p. m.",
+          "Después de las cinco"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Antes del mediodía» equivale a antes de las 12:00 p. m."
+      },
+      {
+        "prompt": "Si un locutor saluda con «Buenas tardes, estimados oyentes» y usa términos como «autoridades locales» y «cronograma», ¿qué registro emplea?",
+        "options": [
+          "Lenguaje de adivinanza",
+          "Registro humorístico",
+          "Registro formal",
+          "Solo señas silenciosas"
+        ],
+        "correctIndex": 2,
+        "explanation": "El trato respetuoso y vocabulario preciso corresponden al registro formal."
+      },
+      {
+        "prompt": "En el diálogo «—¿A qué hora sale el carro hacia Urubamba? —Sale a las seis y cuarto de la mañana», ¿a qué hora parte el vehículo?",
+        "options": [
+          "A las 6:45 a. m.",
+          "A las 6:15 a. m.",
+          "A las 6:30 p. m.",
+          "A las 5:45 a. m."
+        ],
+        "correctIndex": 1,
+        "explanation": "«Seis y cuarto de la mañana» significa las 6:15 a. m."
+      },
+      {
+        "prompt": "«Para el taller de cerámica necesitarán arcilla limpia, un trapo húmedo y una tabla pequeña». ¿Qué elemento NO se mencionó?",
+        "options": [
+          "Arcilla limpia",
+          "Tijeras de metal",
+          "Trapo húmedo",
+          "Tabla pequeña"
+        ],
+        "correctIndex": 1,
+        "explanation": "La lista pide arcilla, trapo y tabla; no menciona tijeras."
+      },
+      {
+        "prompt": "Cuando un profesor dice «Por favor, formen tres grupos según el color de su tarjeta», ¿qué busca lograr?",
+        "options": [
+          "Terminar la clase temprano",
+          "Organizar a los estudiantes en equipos",
+          "Pedir silencio absoluto para dormir",
+          "Borrar la pizarra"
+        ],
+        "correctIndex": 1,
+        "explanation": "La indicación da un criterio claro para agruparse."
+      },
+      {
+        "prompt": "En un testimonio oral: «En mi comunidad sembramos quinua blanca y roja porque resiste bien las heladas», ¿qué cultivos menciona quien habla?",
+        "options": [
+          "Arroz y plátano",
+          "Quinua blanca y roja",
+          "Cacao y café",
+          "Naranja y mango"
+        ],
+        "correctIndex": 1,
+        "explanation": "El hablante nombra explícitamente las dos variedades de quinua."
+      },
+      {
+        "prompt": "Si escuchas una palabra nueva en castellano durante una conversación, ¿qué estrategia ayuda primero a comprender el mensaje?",
+        "options": [
+          "Captar la idea completa y preguntar o deducir por el contexto",
+          "Dejar de escuchar todo el diálogo",
+          "Cambiar de tema sin responder",
+          "Repetir una sílaba al azar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Apoyarse en el contexto o pedir aclaración mantiene la comunicación."
+      },
+      {
+        "prompt": "¿Qué pregunta sirve mejor para verificar el día de una reunión comunal que oíste en castellano?",
+        "options": [
+          "¿Cuántos árboles hay afuera?",
+          "¿De qué color es la puerta?",
+          "¿Qué día exactamente se realizará la reunión?",
+          "¿Qué comiste el domingo pasado?"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pregunta de manera directa y cortés por la fecha exacta."
+      }
+    ]
+  },
+  {
+    "title": "Inferir causas, efectos y comparaciones",
+    "objective": "Deducir características y relaciones de causa-efecto y semejanza-diferencia en mensajes orales en castellano.",
+    "explanation": "Al escuchar en castellano, no todo está dicho con palabras directas. Conectores como «porque», «debido a», «por eso» muestran causa y efecto; expresiones como «en cambio», «mientras que», «al igual que» señalan diferencias y semejanzas.",
+    "example": "Ejemplo en castellano: «Como llovió intensamente toda la madrugada, el sendero amaneció resbaloso; por eso caminamos despacio con botas».",
+    "guidedPractice": "Escucha la oración anterior e indica cuál fue la causa y cuál fue la consecuencia.",
+    "learned": "Ahora identifico causas, consecuencias, semejanzas y diferencias cuando escucho hablar en castellano.",
+    "id": "g6.spanishSecond.es.oral.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=104 — Castellano como segunda lengua, Se comunica oralmente en castellano como segunda lengua, sexto grado: información explícita, inferencias de semejanza-diferencia y causa-efecto, secuencias temporales, sentido sociocultural, recursos no verbales y paraverbales, y expresión adecuada en registro formal e informal.",
+    "questions": [
+      {
+        "prompt": "Escucha: «Debido a la helada nocturna, las hojas del maíz se marchitaron». ¿Cuál fue la causa del daño?",
+        "options": [
+          "El exceso de sol al mediodía",
+          "La helada nocturna",
+          "El viento tibio de verano",
+          "La falta de macetas"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Debido a» introduce la causa: la helada nocturna."
+      },
+      {
+        "prompt": "En «Tanto el chuño como la moraya se preparan con papa, pero la moraya pasa por agua corriente para quedar blanca», ¿qué semejanza se menciona?",
+        "options": [
+          "Ambos tienen sabor muy dulce",
+          "Ambos se preparan a partir de papa",
+          "Ninguno requiere secado",
+          "Los dos crecen en ríos"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Tanto... como...» señala lo que comparten ambos alimentos."
+      },
+      {
+        "prompt": "Si oyes: «Lucía llegó con el paraguas chorreando y las botas llenas de barro», ¿qué puedes inferir sobre el clima afuera?",
+        "options": [
+          "Que estuvo lloviendo afuera",
+          "Que hace sequía desde hace meses",
+          "Que no ha caído ni una gota",
+          "Que está nevando dentro del aula"
+        ],
+        "correctIndex": 0,
+        "explanation": "El paraguas mojado y el barro son pistas claras de lluvia."
+      },
+      {
+        "prompt": "En «A diferencia de la semana pasada, hoy el cielo amaneció despejado», ¿qué indica la expresión «a diferencia de»?",
+        "options": [
+          "Una receta de sopa",
+          "Una suma de dinero",
+          "Una orden para callar",
+          "Un contraste entre dos momentos"
+        ],
+        "correctIndex": 3,
+        "explanation": "«A diferencia de» marca oposición o contraste entre antes y ahora."
+      },
+      {
+        "prompt": "«Pedro practicó su exposición tres veces antes de clase; por consiguiente, habló con mucha seguridad». ¿Qué efecto tuvo su práctica?",
+        "options": [
+          "Llegó tarde al aula",
+          "Olvidó su tema principal",
+          "Habló con mucha seguridad",
+          "Perdió sus apuntes"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Por consiguiente» anuncia el resultado de practicar."
+      },
+      {
+        "prompt": "Un entrevistado comenta: «Cuando construimos andenes, el agua se filtra mejor y no arrastra la tierra fértil». ¿Para qué sirven los andenes según el audio?",
+        "options": [
+          "Para cuidar el suelo y aprovechar el agua",
+          "Para secar ropa rápidamente",
+          "Para estacionar camiones",
+          "Para impedir que crezcan plantas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Infieres la utilidad agrícola al unir filtración de agua y protección de la tierra."
+      },
+      {
+        "prompt": "«Mientras el río Vilcanota trae aguas abundantes en febrero, en julio su caudal baja bastante». ¿Qué relación expresa la oración?",
+        "options": [
+          "Descripción de una receta dulce",
+          "Instrucción para nadar de noche",
+          "Comparación de dos épocas del año",
+          "Anuncio de una feria artesanal"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Mientras» contrapone el caudal de febrero con el de julio."
+      },
+      {
+        "prompt": "Si una abuela cuenta con voz triste que «hace años ese manantial daba agua todo el año y ahora apenas gotea», ¿qué deduce el oyente?",
+        "options": [
+          "La abuela nunca conoció el lugar",
+          "El manantial se volvió un mar profundo",
+          "El agua sobra en toda la ladera",
+          "El manantial ha disminuido su agua con el tiempo"
+        ],
+        "correctIndex": 3,
+        "explanation": "Comparar antes y ahora revela la reducción de agua del manantial."
+      },
+      {
+        "prompt": "En «No pudimos cruzar el puente porque una piedra grande bloqueaba el paso», ¿qué palabra introduce la razón?",
+        "options": [
+          "«porque»",
+          "«puente»",
+          "«grande»",
+          "«paso»"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Porque» conecta el hecho con su causa directa."
+      },
+      {
+        "prompt": "Si un compañero dice en castellano: «Este tejido es tan fino como el que hace mi tía», ¿qué expresa «tan... como»?",
+        "options": [
+          "Que el tejido está roto",
+          "Rechazo total al tejido",
+          "Que el tejido cuesta menos",
+          "Igualdad o semejanza de calidad"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Tan... como» compara estableciendo un nivel semejante."
+      }
+    ]
+  },
+  {
+    "title": "Ordenar secuencias y distinguir lo relevante",
+    "objective": "Reconstruir secuencias temporales y diferenciar ideas principales de detalles secundarios en relatos y exposiciones en castellano.",
+    "explanation": "En una narración o explicación oral, palabras como «primero», «luego», «después», «mientras tanto» y «finalmente» marcan el orden de los hechos. Además, conviene separar lo central del mensaje de los comentarios accesorios.",
+    "example": "Ejemplo en castellano: «Primero seleccionamos las semillas sanas; luego preparamos los surcos en la tierra húmeda; por último, sembramos antes de que caiga la tarde».",
+    "guidedPractice": "Ordena mentalmente tres pasos de una receta tradicional usando «primero», «después» y «finalmente».",
+    "learned": "Ahora sigo el orden temporal de un discurso en castellano y reconozco sus ideas centrales.",
+    "id": "g6.spanishSecond.es.oral.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=104 — Castellano como segunda lengua, Se comunica oralmente en castellano como segunda lengua, sexto grado: información explícita, inferencias de semejanza-diferencia y causa-efecto, secuencias temporales, sentido sociocultural, recursos no verbales y paraverbales, y expresión adecuada en registro formal e informal.",
+    "questions": [
+      {
+        "prompt": "Escucha la explicación: «Antes de prender el fogón, revisamos que no haya ramas secas cerca; enseguida juntamos leña firme; finalmente encendemos el fuego con cuidado». ¿Qué se hace primero?",
+        "options": [
+          "Servir los platos",
+          "Apagar las brasas con tierra",
+          "Juntar leña al final",
+          "Revisar que no haya ramas secas cerca"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Antes de prender...» indica la acción inicial de prevención."
+      },
+      {
+        "prompt": "En una noticia escolar: «El equipo de sexto grado obtuvo el primer puesto en la feria ambiental gracias a su filtro casero de agua; por cierto, ese día hacía bastante frío». ¿Cuál es la idea principal?",
+        "options": [
+          "Los zapatos estaban empolvados",
+          "Ese día hizo mucho frío",
+          "Sexto grado ganó el primer puesto con su filtro de agua",
+          "Había nubes blancas en el cielo"
+        ],
+        "correctIndex": 2,
+        "explanation": "El premio y el proyecto son el hecho central; el clima es un detalle secundario."
+      },
+      {
+        "prompt": "¿Qué marcador temporal en castellano anuncia el cierre de una secuencia?",
+        "options": [
+          "«Antes de comenzar»",
+          "«Al inicio»",
+          "«Primeramente»",
+          "«Por último»"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Por último» señala el paso final de una serie."
+      },
+      {
+        "prompt": "Escucha el relato: «Primero lavamos el trigo, luego lo tostamos en tiesto de barro y después lo molimos en batán para preparar machica». ¿Qué ocurrió inmediatamente después de lavar el trigo?",
+        "options": [
+          "Se guardó en costales sin secar",
+          "Se sirvió en la mesa",
+          "Se tostó en tiesto de barro",
+          "Se volvió a cosechar"
+        ],
+        "correctIndex": 2,
+        "explanation": "El conector «luego» ubica el tostado justo tras el lavado."
+      },
+      {
+        "prompt": "Si una expositora explica cómo reciclar botellas plásticas y agrega «A mi hermano le gusta jugar fútbol los domingos», ¿cómo clasificas ese último comentario?",
+        "options": [
+          "Es un detalle fuera del tema central",
+          "Es el paso más importante del reciclaje",
+          "Es la definición científica del plástico",
+          "Es la conclusión principal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ese comentario personal no aporta al procedimiento explicado."
+      },
+      {
+        "prompt": "En «Mientras unos estudiantes limpiaban el biohuerto, otros preparaban los carteles de madera», ¿cómo sucedieron ambas acciones?",
+        "options": [
+          "Ninguna llegó a ocurrir",
+          "Con un año de diferencia",
+          "Primero terminaron los carteles y días después limpiaron",
+          "Al mismo tiempo"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Mientras» indica simultaneidad entre dos actividades."
+      },
+      {
+        "prompt": "Si escuchas los pasos desordenados de lavar manos: A) Enjuagar con agua limpia, B) Frotar con jabón veinte segundos, C) Mojarse las manos. ¿Cuál es la secuencia lógica correcta?",
+        "options": [
+          "A → C → B",
+          "A → B → C",
+          "B → C → A",
+          "C → B → A"
+        ],
+        "correctIndex": 3,
+        "explanation": "Primero mojar (C), luego enjabonar (B) y al final enjuagar (A)."
+      },
+      {
+        "prompt": "Al resumir un audio largo de cinco minutos sobre el cuidado del agua, ¿qué debes conservar?",
+        "options": [
+          "Todas las toses del público",
+          "Cada saludo repetido por los asistentes",
+          "El color exacto de la silla del locutor",
+          "Las recomendaciones esenciales para ahorrar y cuidar el agua"
+        ],
+        "correctIndex": 3,
+        "explanation": "Un resumen oral selecciona únicamente ideas principales y acciones clave."
+      },
+      {
+        "prompt": "¿Qué conector indica que una acción pasó inmediatamente tras otra?",
+        "options": [
+          "«Hace siglos»",
+          "«Enseguida»",
+          "«Nunca»",
+          "«Quizás»"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Enseguida» indica sucesión inmediata en el tiempo."
+      },
+      {
+        "prompt": "En un diálogo sobre una excursión, ¿qué dato es indispensable para organizarse?",
+        "options": [
+          "Qué soñó un vecino la noche anterior",
+          "La hora de encuentro y qué llevar en la mochila",
+          "Cuántos ladrillos tiene la pared del frente",
+          "El apellido de un cantante lejano"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hora y equipo son datos relevantes para participar."
+      }
+    ]
+  },
+  {
+    "title": "Interpretar gestos, tono e intención comunicativa",
+    "objective": "Interpretar el sentido y propósito sociocultural de textos orales considerando recursos verbales, no verbales y paraverbales.",
+    "explanation": "Cuando alguien habla en castellano, no solo comunican sus palabras. También comunican el volumen, la entonación, las pausas (recursos paraverbales) y los gestos, la postura y la mirada (recursos no verbales).",
+    "example": "Ejemplo en castellano: Si un amigo sonríe, abre los brazos y dice con tono alegre «¡Por fin llegaste, qué gusto verte!», su intención es darte una cálida bienvenida.",
+    "guidedPractice": "Di la frase «¡Cuidado con el escalón!» primero en voz suave y luego con tono de alerta. Observa cómo cambia el sentido.",
+    "learned": "Ahora interpreto mejor la intención del hablante observando su tono, pausas, gestos y contexto cultural.",
+    "id": "g6.spanishSecond.es.oral.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=104 — Castellano como segunda lengua, Se comunica oralmente en castellano como segunda lengua, sexto grado: información explícita, inferencias de semejanza-diferencia y causa-efecto, secuencias temporales, sentido sociocultural, recursos no verbales y paraverbales, y expresión adecuada en registro formal e informal.",
+    "questions": [
+      {
+        "prompt": "Un compañero frunce el ceño, habla muy bajo y mira al suelo mientras dice «Bueno, supongo que ya no importa». ¿Qué refleja su comunicación no verbal y paraverbal?",
+        "options": [
+          "Entusiasmo desbordante",
+          "Desánimo o tristeza",
+          "Alegría por una fiesta",
+          "Urgencia por correr una carrera"
+        ],
+        "correctIndex": 1,
+        "explanation": "El tono bajo, la mirada abajo y el ceño fruncido muestran desánimo."
+      },
+      {
+        "prompt": "¿Qué es un recurso paraverbal al hablar castellano?",
+        "options": [
+          "El dibujo de la pizarra",
+          "El tamaño del cuaderno",
+          "La entonación, el ritmo, el volumen y las pausas de la voz",
+          "El precio del libro"
+        ],
+        "correctIndex": 2,
+        "explanation": "Lo paraverbal acompaña a la palabra a través de las cualidades de la voz."
+      },
+      {
+        "prompt": "Cuando una anciana recibe un plato caliente, inclina levemente la cabeza, sonríe y dice «Dios se lo pague, hijito», ¿qué intención sociocultural expresa?",
+        "options": [
+          "Burla hacia la familia",
+          "Reclamo por la comida",
+          "Gratitud profunda y afecto",
+          "Negativa a recibir el plato"
+        ],
+        "correctIndex": 2,
+        "explanation": "El gesto respetuoso y la fórmula andina muestran sincero agradecimiento."
+      },
+      {
+        "prompt": "Si una estudiante levanta la voz con claridad al exponer en una asamblea sin gritar, ¿qué logra?",
+        "options": [
+          "Evitar que entiendan sus ideas",
+          "Asustar a los oyentes",
+          "Ocultar su tema",
+          "Que todo el grupo escuche con comodidad"
+        ],
+        "correctIndex": 3,
+        "explanation": "Un volumen firme y claro favorece la escucha colectiva."
+      },
+      {
+        "prompt": "¿Para qué sirven las pausas breves cuando cuentas una leyenda en castellano?",
+        "options": [
+          "Para hablar más rápido sin respirar",
+          "Para olvidar toda la historia",
+          "Para demostrar que no quieres hablar",
+          "Para dar suspenso y dejar que el oyente imagine la escena"
+        ],
+        "correctIndex": 3,
+        "explanation": "Las pausas organizan el ritmo y despiertan interés."
+      },
+      {
+        "prompt": "Una frase como «¡Qué temprano llegaste hoy!» dicha con sonrisa relajada frente a alguien que llegó puntualmente busca:",
+        "options": [
+          "Castigar al visitante",
+          "Reconocer con simpatía la puntualidad",
+          "Pedir un documento legal",
+          "Explicar una suma matemática"
+        ],
+        "correctIndex": 1,
+        "explanation": "El tono amable y la sonrisa confirman el elogio sincero."
+      },
+      {
+        "prompt": "¿Cuál de estos ejemplos corresponde a un recurso NO verbal en una exposición?",
+        "options": [
+          "Subrayar verbos con lapicero rojo",
+          "Usar sinónimos en el texto escrito",
+          "Señalar un mapa con la mano y mirar al público",
+          "Contar sílabas en silencio"
+        ],
+        "correctIndex": 2,
+        "explanation": "Los gestos de manos y el contacto visual son comunicación no verbal."
+      },
+      {
+        "prompt": "Si alguien dice «¡Apúrate que ya empieza!» con tono apremiado y mirando el reloj, ¿qué propósito tiene?",
+        "options": [
+          "Cuenta un chiste largo",
+          "Invita a dormir una siesta",
+          "Urge a la otra persona para no llegar tarde",
+          "Describe un paisaje tranquilo"
+        ],
+        "correctIndex": 2,
+        "explanation": "El tono rápido y mirar el reloj transmiten urgencia."
+      },
+      {
+        "prompt": "En una asamblea comunal donde hablan personas mayores y jóvenes, mirar con atención a quien tiene la palabra demuestra:",
+        "options": [
+          "Respeto por el turno y la voz del otro",
+          "Falta de interés",
+          "Deseo de interrumpir",
+          "Desacuerdo automático"
+        ],
+        "correctIndex": 0,
+        "explanation": "La escucha atenta valida culturalmente al interlocutor."
+      },
+      {
+        "prompt": "Cuando una pregunta termina con entonación ascendente «¿Nos acompañas a la feria?», el tono ayuda a notar que:",
+        "options": [
+          "Se da una orden militar",
+          "Se está formulando una invitación o pregunta",
+          "Se lee una fecha antigua",
+          "Se terminó la reunión"
+        ],
+        "correctIndex": 1,
+        "explanation": "La curva entonativa distingue una pregunta amable de una afirmación."
+      }
+    ]
+  },
+  {
+    "title": "Expresarse con cortesía y registro adecuado",
+    "objective": "Expresar ideas y justificar opiniones en castellano usando registro formal o informal, conectores lógicos y cortesía en los turnos.",
+    "explanation": "En castellano adaptamos nuestra forma de hablar según a quién nos dirigimos: con amigos usamos trato informal («tú», «hola, ¿cómo estás?»), mientras que con autoridades, directores o personas mayores usamos trato formal y cortés («usted», «buenos días, señor alcalde», «disculpe, quisiera proponer...»).",
+    "example": "Ejemplo formal: «Buenos días, directora. Opinamos que plantar árboles en el patio dará sombra necesaria porque en noviembre el sol es muy fuerte».",
+    "guidedPractice": "Formula oralmente una petición cortés al presidente de tu comunidad explicando por qué conviene reparar la biblioteca.",
+    "learned": "Ahora adapto mi manera de hablar en castellano según la persona y fundamento mi opinión con respeto.",
+    "id": "g6.spanishSecond.es.oral.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=104 — Castellano como segunda lengua, Se comunica oralmente en castellano como segunda lengua, sexto grado: información explícita, inferencias de semejanza-diferencia y causa-efecto, secuencias temporales, sentido sociocultural, recursos no verbales y paraverbales, y expresión adecuada en registro formal e informal.",
+    "questions": [
+      {
+        "prompt": "Necesitas pedir permiso a tu directora para usar el patio en una feria cultural. ¿Qué saludo y trato es el más adecuado?",
+        "options": [
+          "Buenos días, directora. ¿Nos podría autorizar el uso del patio?",
+          "Oye, dame la llave del patio rápido.",
+          "Hola chica, abre el patio ahorita.",
+          "Yo agarro el patio porque quiero."
+        ],
+        "correctIndex": 0,
+        "explanation": "El trato con «usted» y fórmula cortés corresponde a una autoridad escolar."
+      },
+      {
+        "prompt": "Si conversas en el recreo con tu mejor amigo para organizar un juego, ¿qué expresión suena natural y cordial?",
+        "options": [
+          "¿Jugamos vóley después de comer el refrigerio?",
+          "Solicito respetuosamente su presencia en la cancha.",
+          "Por medio de la presente le convoco al balón.",
+          "Su excelencia jugará hoy en el patio."
+        ],
+        "correctIndex": 0,
+        "explanation": "Con pares y amigos el registro informal cercano es apropiado."
+      },
+      {
+        "prompt": "Para justificar una propuesta en un debate escolar en castellano, ¿qué estructura es más clara?",
+        "options": [
+          "«Considero que debemos ahorrar papel porque así cuidamos los árboles y gastamos menos».",
+          "«Papel no porque ya».",
+          "«No me gusta eso».",
+          "«Árboles, cuadernos y lápices»."
+        ],
+        "correctIndex": 0,
+        "explanation": "Presenta postura clara seguida del conector «porque» y dos razones."
+      },
+      {
+        "prompt": "Durante una conversación en grupo, un compañero está explicando su idea y tú quieres aportar. ¿Qué debes hacer?",
+        "options": [
+          "Hablar más fuerte encima de su voz",
+          "Esperar a que termine o pedir la palabra con cortesía",
+          "Reírte para que se calle",
+          "Darle la espalda"
+        ],
+        "correctIndex": 1,
+        "explanation": "Respetar los turnos garantiza el diálogo democrático."
+      },
+      {
+        "prompt": "¿Qué conector sirve mejor para presentar un punto de vista distinto sin ofender al otro?",
+        "options": [
+          "«Cállate que yo sé más».",
+          "«Tu idea no sirve para nada».",
+          "«Entiendo tu punto; sin embargo, pienso que también debemos considerar...»",
+          "«Además me da igual»."
+        ],
+        "correctIndex": 2,
+        "explanation": "«Sin embargo» introduce contraste con respeto hacia la opinión previa."
+      },
+      {
+        "prompt": "Para ordenar tres razones cuando expones oralmente ante tus padres de familia, resulta útil decir:",
+        "options": [
+          "«En primer lugar..., en segundo lugar... y finalmente...»",
+          "«Y bueno pues, eso nomás».",
+          "«Quizás tal vez pero no sé».",
+          "«Cosa uno, cosa dos»."
+        ],
+        "correctIndex": 0,
+        "explanation": "Los ordenadores del discurso ayudan al público a seguir cada argumento."
+      },
+      {
+        "prompt": "Si no comprendiste una instrucción en castellano dada por el enfermero de la posta, ¿cómo pides aclaración con respeto?",
+        "options": [
+          "Dices sí aunque no sepas qué hacer",
+          "«No entendí nada, hable bien».",
+          "Te vas sin responder",
+          "«Disculpe, señor, ¿podría repetir más despacio qué debo hacer primero?»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Pedir repetición cortésmente evita errores y muestra interés."
+      },
+      {
+        "prompt": "En una asamblea sobre el cuidado del río, ¿qué intervención aporta mejor al consenso?",
+        "options": [
+          "Hablar de videojuegos que no vienen al caso",
+          "Insultar a quien opina distinto",
+          "Proponer acciones concretas y explicar sus beneficios para todos",
+          "Repetir un grito sin argumentos"
+        ],
+        "correctIndex": 2,
+        "explanation": "Aportar propuestas fundamentadas construye acuerdos comunes."
+      },
+      {
+        "prompt": "¿Cuál de estas frases emplea una expresión cortés para agradecer una opinión ajena?",
+        "options": [
+          "«Eso ya lo sabíamos todos».",
+          "«Ya era hora de que terminaras».",
+          "«Muchas gracias por tu aporte; nos ayuda a pensar mejor el proyecto».",
+          "«Mejor no opines nada»."
+        ],
+        "correctIndex": 2,
+        "explanation": "Valorar el aporte del interlocutor fortalece el diálogo."
+      },
+      {
+        "prompt": "¿Por qué conviene variar el registro entre una charla entre amigos y una exposición ante autoridades?",
+        "options": [
+          "Porque cada situación social requiere un grado distinto de cercanía y formalidad",
+          "Porque las autoridades solo entienden palabras en latín",
+          "Porque con amigos está prohibido sonreír",
+          "Porque hablar siempre igual aburre las vocales"
+        ],
+        "correctIndex": 0,
+        "explanation": "Adecuar el registro demuestra competencia comunicativa en la segunda lengua."
+      }
+    ]
+  },
+  {
+    "title": "Leer textos continuos y no continuos con datos",
+    "objective": "Localizar información explícita en textos lineales y no lineales en castellano con vocabulario variado.",
+    "explanation": "Leemos tanto textos continuos (cuentos, noticias, artículos en párrafos) como textos no lineales o discontinuos (cuadros, horarios, afiches, mapas e infografías). En los no lineales, debemos fijarnos en títulos, filas, columnas, íconos y notas al pie.",
+    "example": "Ejemplo en un cuadro de cosecha: «Mes: Mayo | Cultivo: Papa nativa | Zona: Sector Alto | Uso: Consumo familiar y semilla».",
+    "guidedPractice": "Observa una tabla de horario escolar y ubica qué curso toca el miércoles después del recreo.",
+    "learned": "Ahora encuentro datos explícitos tanto en párrafos como en cuadros, afiches e infografías en castellano.",
+    "id": "g6.spanishSecond.es.reading.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=109 — Castellano como segunda lengua, Lee diversos tipos de textos escritos en castellano como segunda lengua, sexto grado: información en textos lineales y no lineales con vocabulario variado, inferencia e integración de ideas principales, tema central, propósito comunicativo y reflexión sobre elementos normativos básicos.",
+    "questions": [
+      {
+        "prompt": "Un afiche municipal dice: «Feria del Libro Bilingüe — Sábado 18 de octubre — De 9:00 a. m. a 1:00 p. m. — Plaza de Armas». ¿Cuánto dura la feria?",
+        "options": [
+          "Ocho horas",
+          "Cuatro horas",
+          "Dos horas",
+          "Todo el domingo"
+        ],
+        "correctIndex": 1,
+        "explanation": "De 9:00 a. m. a 1:00 p. m. transcurren exactamente 4 horas."
+      },
+      {
+        "prompt": "En un cuadro de riego: «Lunes: Maíz | Martes: Haba | Jueves: Alfalfa», ¿qué cultivo se riega el martes?",
+        "options": [
+          "Haba",
+          "Maíz",
+          "Alfalfa",
+          "Trigo"
+        ],
+        "correctIndex": 0,
+        "explanation": "La columna del martes corresponde al cultivo de haba."
+      },
+      {
+        "prompt": "¿Cuál de los siguientes textos es un texto NO lineal o discontinuo?",
+        "options": [
+          "Un horario de clases con días en columnas y horas en filas",
+          "Una carta familiar de tres párrafos",
+          "Una fábula escrita de corrido",
+          "Un ensayo corto sin gráficos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un horario organiza la información visualmente en matriz, no en párrafos continuos."
+      },
+      {
+        "prompt": "Lee la ficha técnica: «Nombre común: Tarwi o chocho. Altura ideal: 2 800 a 3 800 m s. n. m. Propiedad: Alto contenido de proteínas vegetales». ¿Qué nutriente destaca en la ficha?",
+        "options": [
+          "Azúcar refinada",
+          "Proteínas vegetales",
+          "Grasas artificiales",
+          "Sal marina"
+        ],
+        "correctIndex": 1,
+        "explanation": "La línea de «Propiedad» indica alto contenido de proteínas vegetales."
+      },
+      {
+        "prompt": "En un aviso de biblioteca: «Préstamo de libros: máximo 2 textos por estudiante durante 7 días. No rayar las páginas». ¿Cuántos libros puede llevar cada estudiante?",
+        "options": [
+          "Diez textos diarios",
+          "Hasta 7 textos",
+          "Un libro por mes",
+          "Hasta 2 textos"
+        ],
+        "correctIndex": 3,
+        "explanation": "La regla fija explícitamente un máximo de 2 textos."
+      },
+      {
+        "prompt": "¿Dónde conviene mirar primero al leer una infografía sobre el ciclo del agua?",
+        "options": [
+          "En la última palabra de la esquina inferior",
+          "En el título principal y los subtítulos o flechas de secuencia",
+          "En la cantidad total de vocales",
+          "En el reverso blanco de la hoja"
+        ],
+        "correctIndex": 1,
+        "explanation": "Título y flechas guían el recorrido de lectura de una infografía."
+      },
+      {
+        "prompt": "Lee la noticia breve: «Estudiantes de Puno presentaron recetarios con quinua y cañihua para promover loncheras nutritivas». ¿Con qué finalidad presentaron los recetarios?",
+        "options": [
+          "Cambiar el nombre de la región",
+          "Vender bicicletas nuevas",
+          "Construir puentes colgantes",
+          "Promover loncheras nutritivas"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Para promover loncheras nutritivas» señala el objetivo explícito."
+      },
+      {
+        "prompt": "En una etiqueta nutricional dice: «Porción: 1 taza (30 g). Ingredientes: avena integral 100 %». ¿Qué contiene el producto?",
+        "options": [
+          "Avena y colorante azul",
+          "Harina de trigo y azúcar",
+          "Solo avena integral",
+          "Maíz dulce con miel"
+        ],
+        "correctIndex": 2,
+        "explanation": "El 100 % de los ingredientes es avena integral."
+      },
+      {
+        "prompt": "Un letrero junto al botiquín enumera: «1. Lavar la herida con agua limpia. 2. Secar suavemente con gasa. 3. Avisar al docente responsable». ¿Qué indica el paso 2?",
+        "options": [
+          "Aplicar tierra seca",
+          "Secar suavemente con gasa",
+          "Correr al patio",
+          "Coser la piel"
+        ],
+        "correctIndex": 1,
+        "explanation": "El numeral 2 describe exactamente secar con gasa."
+      },
+      {
+        "prompt": "¿Qué ventaja ofrecen los gráficos o tablas dentro de un artículo informativo?",
+        "options": [
+          "Reemplazan por completo la lectura",
+          "Permiten comparar datos y cantidades de un vistazo",
+          "Ocultan las cifras verdaderas",
+          "Sirven solo para decorar bordes sin relación al texto"
+        ],
+        "correctIndex": 1,
+        "explanation": "Las tablas y gráficos sintetizan información cuantitativa para facilitar su consulta."
+      }
+    ]
+  },
+  {
+    "title": "Deducir significados y conectar ideas",
+    "objective": "Relacionar información explícita e implícita y deducir el significado de vocabulario variado por el contexto en textos en castellano.",
+    "explanation": "Cuando encuentras una palabra nueva al leer en castellano, no te detengas de inmediato. Lee la oración completa y las oraciones vecinas: suelen ofrecer pistas, sinónimos o definiciones implícitas.",
+    "example": "Ejemplo: «La sequía prolongada agrietó las parcelas y obligó a buscar nuevas acequias para rescatar los sembríos». Por el contexto, «sequía» significa falta prolongada de lluvia y agua.",
+    "guidedPractice": "Lee el ejemplo y subraya las dos palabras que te ayudan a deducir qué significa «sequía».",
+    "learned": "Ahora conecto pistas del texto para inferir significados nuevos en castellano sin depender siempre del diccionario.",
+    "id": "g6.spanishSecond.es.reading.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=109 — Castellano como segunda lengua, Lee diversos tipos de textos escritos en castellano como segunda lengua, sexto grado: información en textos lineales y no lineales con vocabulario variado, inferencia e integración de ideas principales, tema central, propósito comunicativo y reflexión sobre elementos normativos básicos.",
+    "questions": [
+      {
+        "prompt": "Lee: «El camino era tan escarpado que los caminantes debían afirmar cada paso entre las rocas empinadas». Según el contexto, ¿qué significa «escarpado»?",
+        "options": [
+          "Muy inclinado y difícil de subir",
+          "Completamente plano y asfaltado",
+          "Cubierto de alfombras suaves",
+          "Ancho como una plaza"
+        ],
+        "correctIndex": 0,
+        "explanation": "Las pistas «afirmar cada paso» y «rocas empinadas» revelan que es muy empinado."
+      },
+      {
+        "prompt": "En «Antes de la asamblea, Juana redactó el acta con esmero para que no faltara ningún acuerdo», el término «esmero» indica que trabajó:",
+        "options": [
+          "Sin ganas ni orden",
+          "Con prisa y descuido",
+          "Con mucho cuidado y atención",
+          "A oscuras sin ver"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cuidar que no falte ningún acuerdo muestra dedicación y cuidado."
+      },
+      {
+        "prompt": "Lee: «Aunque el cóndor pesa más de diez kilos, planea durante horas aprovechando las corrientes de aire cálido sin batir mucho sus alas». ¿Qué se puede inferir?",
+        "options": [
+          "El cóndor no sabe volar",
+          "Las corrientes de aire lo ayudan a ahorrar energía al volar",
+          "El cóndor pesa menos que una pluma",
+          "Nunca hay aire cálido en las alturas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Aprovechar el aire cálido explica cómo vuela horas sin aletear mucho."
+      },
+      {
+        "prompt": "En «Aquel invierno fue riguroso; por ello, las familias almacenaron suficiente leña y abrigo», ¿con qué adjetivo se relaciona «riguroso»?",
+        "options": [
+          "Tibio y soleado",
+          "Severo o muy frío",
+          "Breve de dos horas",
+          "Húmedo y tropical"
+        ],
+        "correctIndex": 1,
+        "explanation": "La necesidad de mucha leña y abrigo implica un frío intenso."
+      },
+      {
+        "prompt": "Lee: «El museo comunitario conserva vasijas intactas de hace seiscientos años». ¿Qué significa «intactas» aquí?",
+        "options": [
+          "Que no están rotas ni dañadas",
+          "Que acaban de fabricarse hoy",
+          "Que están hechas de plástico",
+          "Que se perdieron hace poco"
+        ],
+        "correctIndex": 0,
+        "explanation": "Conservarse intactas equivale a mantenerse enteras y sin daño."
+      },
+      {
+        "prompt": "Si un cuento dice «El zorro miró el queso con ojos brillantes y comenzó a elogiar la voz del cuervo», ¿qué intención oculta del zorro puedes inferir?",
+        "options": [
+          "Quiere engañar al cuervo para quedarse con el queso",
+          "Desea formar un coro escolar",
+          "No tiene hambre en absoluto",
+          "Quiere regalarle otro queso"
+        ],
+        "correctIndex": 0,
+        "explanation": "Los elogios interesados mientras mira el queso delatan su astucia."
+      },
+      {
+        "prompt": "En «La planta de muña despide un aroma agradable y ayuda a aliviar dolores estomacales», ¿qué palabra podría reemplazar a «aliviar» sin cambiar el sentido?",
+        "options": [
+          "Aumentar",
+          "Calmar",
+          "Esconder",
+          "Producir"
+        ],
+        "correctIndex": 1,
+        "explanation": "En medicina natural, aliviar un dolor significa calmarlo o disminuirlo."
+      },
+      {
+        "prompt": "Lee: «Todos los sábados, los vecinos participan en la faena comunal; ninguno falta cuando toca limpiar el reservorio». ¿Qué valor comunitario se infiere?",
+        "options": [
+          "La prohibición de trabajar juntos",
+          "El egoísmo individual",
+          "La responsabilidad compartida y cooperación",
+          "El abandono del agua"
+        ],
+        "correctIndex": 2,
+        "explanation": "La asistencia unánime muestra compromiso colectivo."
+      },
+      {
+        "prompt": "En «Tras escuchar todas las versiones, la asamblea adoptó una decisión unánime», si fue «unánime», significa que:",
+        "options": [
+          "Nadie votó por ninguna opción",
+          "Todas las personas estuvieron de acuerdo",
+          "Hubo pelea sin solución",
+          "Solo votó una persona en secreto"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Unánime» expresa acuerdo total del grupo."
+      },
+      {
+        "prompt": "¿Cuál es la mejor estrategia si una lectura científica en castellano usa un término poco conocido?",
+        "options": [
+          "Inventar un significado sin leer",
+          "Saltar todo el capítulo",
+          "Relacionar las pistas de la oración y verificar con ejemplos del párrafo",
+          "Cerrar el libro inmediatamente"
+        ],
+        "correctIndex": 2,
+        "explanation": "Usar el contexto inmediato permite comprender palabras nuevas con lógica."
+      }
+    ]
+  },
+  {
+    "title": "Idea principal, tema central y propósito",
+    "objective": "Identificar la idea principal de párrafos, el tema central y el propósito comunicativo de un texto en castellano.",
+    "explanation": "Todo texto bien escrito responde a un tema central (de qué trata en conjunto, expresado en pocas palabras) y desarrolla ideas principales (qué se dice más importante sobre ese tema). Además, tiene un propósito: informar, narrar, persuadir o dar instrucciones.",
+    "example": "Texto breve: «Las lenguas originarias del Perú transmiten conocimientos sobre medicina, agricultura y convivencia. Protegerlas en la escuela fortalece la identidad de niños y niñas». Tema: Importancia de las lenguas originarias. Propósito: Informar y sensibilizar sobre su cuidado.",
+    "guidedPractice": "Lee un párrafo de tu libro y responde en diez palabras: ¿de qué trata y qué idea central defiende?",
+    "learned": "Ahora distingo el tema central, las ideas principales y el propósito del autor en lecturas en castellano.",
+    "id": "g6.spanishSecond.es.reading.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=109 — Castellano como segunda lengua, Lee diversos tipos de textos escritos en castellano como segunda lengua, sexto grado: información en textos lineales y no lineales con vocabulario variado, inferencia e integración de ideas principales, tema central, propósito comunicativo y reflexión sobre elementos normativos básicos.",
+    "questions": [
+      {
+        "prompt": "Lee: «Las terrazas agrícolas o andenes evitan que la lluvia arrastre el suelo fértil de las laderas. Además, crean microclimas que protegen los cultivos del frío». ¿Cuál es el tema central?",
+        "options": [
+          "Los deportes de montaña",
+          "Cómo pintar paredes de barro",
+          "Los beneficios agrícolas de los andenes",
+          "La historia de los trenes"
+        ],
+        "correctIndex": 2,
+        "explanation": "Todo el texto gira en torno a las ventajas de los andenes."
+      },
+      {
+        "prompt": "Del mismo texto sobre los andenes, ¿qué oración expresa mejor la idea principal?",
+        "options": [
+          "Los andenes conservan el suelo fértil y protegen los cultivos del frío",
+          "Las laderas tienen muchas piedras",
+          "A veces llueve en febrero",
+          "Los cultivos son verdes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sintetiza los dos beneficios centrales explicados en el párrafo."
+      },
+      {
+        "prompt": "Si un texto dice: «¡Cuida las fuentes de agua! Cierra bien los caños y evita arrojar envases a las acequias para proteger la salud de nuestra comunidad», ¿cuál es su propósito principal?",
+        "options": [
+          "Persuadir y motivar acciones de cuidado del agua",
+          "Narrar una leyenda fantástica del mar",
+          "Enseñar a fabricar plásticos",
+          "Calcular la profundidad de un pozo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Las órdenes amables («Cuida», «Cierra») buscan convencer al lector de actuar."
+      },
+      {
+        "prompt": "¿Cuál es el propósito de un texto que enumera paso a paso cómo preparar abono orgánico o compost?",
+        "options": [
+          "Contar chistes sobre lombrices",
+          "Instruir al lector para elaborar compost",
+          "Vender herramientas eléctricas",
+          "Debatir sobre política nacional"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dar pasos ordenados caracteriza al texto instructivo."
+      },
+      {
+        "prompt": "Lee: «Durante décadas, las abuelas han tejido fajas con símbolos que representan ríos, estrellas y chacras. Hoy los jóvenes aprenden estos diseños para que no se pierdan». ¿Por qué siguen vigentes estos tejidos?",
+        "options": [
+          "Porque simbolizan la cultura y se transmiten a nuevas generaciones",
+          "Porque sirven solo como papel de regalo",
+          "Porque nadie recuerda los colores",
+          "Porque están hechos de hierro"
+        ],
+        "correctIndex": 0,
+        "explanation": "El texto explica su valor simbólico y continuidad generacional."
+      },
+      {
+        "prompt": "Un artículo de periódico titulado «Escolares diseñan cocinas mejoradas que reducen el humo en los hogares» tiene como intención principal:",
+        "options": [
+          "Explicar reglas de fútbol",
+          "Vender carbón mineral",
+          "Prohibir la cocina tradicional",
+          "Informar sobre un logro estudiantil con beneficio para la salud"
+        ],
+        "correctIndex": 3,
+        "explanation": "Una noticia informa hechos reales de interés comunitario."
+      },
+      {
+        "prompt": "¿En qué se diferencia el TEMA de la IDEA PRINCIPAL?",
+        "options": [
+          "La idea principal es una sola sílaba",
+          "El tema va siempre al final con signo de interrogación",
+          "El tema es el asunto general en pocas palabras; la idea principal afirma algo concreto sobre él",
+          "Son exactamente idénticos en longitud"
+        ],
+        "correctIndex": 2,
+        "explanation": "El tema nombra de qué se habla; la idea principal resume qué se sostiene."
+      },
+      {
+        "prompt": "Lee un párrafo sobre las abejas que destaca: polinización de cultivos, producción de miel y riesgo por pesticidas. ¿Qué título resume mejor todo el texto?",
+        "options": [
+          "Insectos peligrosos del desierto",
+          "Receta de pan con miel",
+          "Importancia y cuidado de las abejas",
+          "Venta de colmenas en la ciudad"
+        ],
+        "correctIndex": 2,
+        "explanation": "Abarca tanto su rol ecológico y alimentario como la necesidad de cuidarlas."
+      },
+      {
+        "prompt": "Si lees un cuento antiguo de tu región sobre el origen de una laguna, ¿qué propósito literario predomina?",
+        "options": [
+          "Redactar un contrato comercial",
+          "Dar instrucciones de reparación eléctrica",
+          "Presentar estadísticas de exportación",
+          "Narrar y transmitir una historia con sentido cultural"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cuentos y leyendas narran relatos ligados a la memoria cultural."
+      },
+      {
+        "prompt": "¿Por qué identificar la idea principal mejora tu estudio en 6.º grado?",
+        "options": [
+          "Reduce el tamaño de la letra",
+          "Evita leer el título",
+          "Sirve únicamente para copiar el texto entero",
+          "Te permite resumir lo esencial sin memorizar datos secundarios aislados"
+        ],
+        "correctIndex": 3,
+        "explanation": "Reconocer la idea central organiza la comprensión y facilita el resumen."
+      }
+    ]
+  },
+  {
+    "title": "Comparar afiches, reglamentos y noticias",
+    "objective": "Integrar y comparar información de diversos tipos de textos en castellano con propósitos y formatos distintos.",
+    "explanation": "En la vida diaria leemos varios textos sobre un mismo asunto: por ejemplo, un afiche que invita a reciclar, un reglamento que fija normas en la escuela y una noticia que informa una jornada de limpieza. Comparar sus datos permite tomar decisiones mejor informadas.",
+    "example": "Texto A (Afiche): «Trae tus botellas limpias el viernes a la escuela». Texto B (Noticia): «En octubre se reunieron 120 kilos de plástico reciclable en el distrito». Juntos muestran la invitación y el resultado alcanzado.",
+    "guidedPractice": "Compara una regla del aula con un aviso escolar y señala en qué coinciden.",
+    "learned": "Ahora comparo e integro datos provenientes de diferentes textos escritos en castellano.",
+    "id": "g6.spanishSecond.es.reading.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=109 — Castellano como segunda lengua, Lee diversos tipos de textos escritos en castellano como segunda lengua, sexto grado: información en textos lineales y no lineales con vocabulario variado, inferencia e integración de ideas principales, tema central, propósito comunicativo y reflexión sobre elementos normativos básicos.",
+    "questions": [
+      {
+        "prompt": "Texto 1 (Aviso): «El centro médico atiende emergencias las 24 horas». Texto 2 (Horario): «Consultorio dental: lunes a viernes de 8:00 a. m. a 1:00 p. m.». Si alguien necesita atención dental el miércoles a las 10:00 a. m., ¿puede atenderse?",
+        "options": [
+          "No, porque solo atienden domingos",
+          "Sí, porque está dentro del horario del consultorio dental",
+          "No, porque atiende únicamente de noche",
+          "Sí, pero a medianoche"
+        ],
+        "correctIndex": 1,
+        "explanation": "El miércoles a las 10:00 a. m. coincide con lunes a viernes de 8:00 a 1:00 p. m."
+      },
+      {
+        "prompt": "Reglamento del aula: «Cuidamos los libros devolviéndolos limpios en su estante». Afiche de campaña: «¡Un libro cuidado enseña a cien estudiantes!». ¿Qué idea comparten ambos textos?",
+        "options": [
+          "Que está prohibido prestar libros",
+          "Que los libros deben guardarse bajo llave para siempre",
+          "Que solo se lee en voz alta",
+          "La importancia de mantener los libros en buen estado"
+        ],
+        "correctIndex": 3,
+        "explanation": "Tanto la norma como el afiche promueven cuidar los textos compartidos."
+      },
+      {
+        "prompt": "Si una noticia sobre la helada da cifras de cultivos afectados y una cartilla agrícola explica cómo proteger los brotes con humo y riego nocturno, ¿cómo se complementan?",
+        "options": [
+          "La noticia describe el problema y la cartilla ofrece soluciones prácticas",
+          "Ambas repiten las mismas cifras sin consejos",
+          "Se contradicen totalmente",
+          "Ninguna trata sobre agricultura"
+        ],
+        "correctIndex": 0,
+        "explanation": "Combinan diagnóstico del hecho y medidas de prevención."
+      },
+      {
+        "prompt": "En un recetario, los ingredientes dicen «500 g de maíz blanco» y en la tabla de porciones dice «Rinde para 5 platos». ¿Cuánto maíz corresponde aproximadamente a cada plato?",
+        "options": [
+          "100 gramos por plato",
+          "500 gramos por plato",
+          "50 gramos por plato",
+          "250 gramos por plato"
+        ],
+        "correctIndex": 0,
+        "explanation": "Al integrar ambos datos: 500 g ÷ 5 platos = 100 g por plato."
+      },
+      {
+        "prompt": "¿Qué distingue a un REGLAMENTO escolar de una NOTICIA?",
+        "options": [
+          "El reglamento establece normas de convivencia; la noticia informa un hecho reciente",
+          "La noticia trae prohibiciones obligatorias y el reglamento cuenta chistes",
+          "Ambos llevan firma de un médico",
+          "El reglamento solo tiene fotografías"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cada género cumple una función textual específica."
+      },
+      {
+        "prompt": "Texto A: «El agua hervida elimina microorganismos dañinos». Texto B (Afiche): «Hierve el agua durante al menos 3 minutos antes de beberla». ¿Qué dato nuevo agrega el Texto B?",
+        "options": [
+          "Que el agua debe congelarse primero",
+          "Que el agua hervida daña el cuerpo",
+          "El tiempo mínimo necesario de hervor (3 minutos)",
+          "Que solo se hierve el agua de mar"
+        ],
+        "correctIndex": 2,
+        "explanation": "Especifica la duración concreta recomendada para hervir el agua."
+      },
+      {
+        "prompt": "Comparando dos folletos turísticos de una reserva natural: uno detalla las aves del lugar y otro muestra un mapa con senderos autorizados. ¿Para qué necesitas leer ambos antes de visitar?",
+        "options": [
+          "Para cambiar el nombre de la reserva",
+          "Para olvidarte del mapa",
+          "Para saber qué aves observar y por qué caminos caminar sin dañar el área",
+          "Para contar cuántos árboles existen"
+        ],
+        "correctIndex": 2,
+        "explanation": "Integrar ambos folletos une información ambiental y orientación segura."
+      },
+      {
+        "prompt": "Un cuadro compara bicicletas y buses: «Bicicleta: cero combustible, ideal distancias cortas. Bus: lleva muchos pasajeros, útil distancias largas». Según el texto, ¿cuándo conviene más la bicicleta?",
+        "options": [
+          "Cuando no existen caminos",
+          "Para cruzar todo el país en un día",
+          "Para transportar cuarenta personas juntas",
+          "En trayectos cortos y sin gasto de combustible"
+        ],
+        "correctIndex": 3,
+        "explanation": "El cuadro destaca sus ventajas en distancias cortas y sin combustible."
+      },
+      {
+        "prompt": "Si dos textos dan fechas diferentes para la misma feria escolar (uno de hace dos meses y otro publicado hoy con el sello «Actualizado»), ¿cuál conviene seguir y confirmar?",
+        "options": [
+          "El folleto más antiguo y roto",
+          "El comunicado actualizado de hoy, verificando con la escuela",
+          "Ninguno de los dos días",
+          "Una fecha inventada"
+        ],
+        "correctIndex": 1,
+        "explanation": "Una comunicación marcada como actualizada corrige datos previos."
+      },
+      {
+        "prompt": "¿Qué habilidad lectora aplicas cuando relacionas un gráfico estadístico con los párrafos del mismo informe?",
+        "options": [
+          "Memorizar solo el número de página",
+          "Integrar información verbal y visual para comprender mejor el tema",
+          "Ignorar el gráfico",
+          "Copiar los títulos al revés"
+        ],
+        "correctIndex": 1,
+        "explanation": "Leer textos multimodales exige cruzar texto y datos gráficos."
+      }
+    ]
+  },
+  {
+    "title": "Opinar sobre el texto y valorar su forma",
+    "objective": "Opinar con argumentos sobre el contenido de textos en castellano y reconocer la función de elementos normativos básicos.",
+    "explanation": "Un buen lector en castellano también reflexiona: evalúa si las ideas de un texto son claras y justas, fundamenta su opinión con razones del propio texto y observa cómo las tildes, los puntos y los signos de interrogación o exclamación ayudan a comprender exactamente lo que el autor quiso decir.",
+    "example": "Ejemplo de diferencia por tilde y signos: «¿Cómo está tu hermano?» (pregunta) frente a «Como está lloviendo, llevo poncho» (afirmación causal). Las tildes y signos cambian el sentido.",
+    "guidedPractice": "Elige una norma del reglamento de tu escuela y escribe una razón clara por la que consideras que es útil para todos.",
+    "learned": "Ahora opino con fundamento sobre lo que leo y reconozco para qué sirven la puntuación y las tildes en castellano.",
+    "id": "g6.spanishSecond.es.reading.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=109 — Castellano como segunda lengua, Lee diversos tipos de textos escritos en castellano como segunda lengua, sexto grado: información en textos lineales y no lineales con vocabulario variado, inferencia e integración de ideas principales, tema central, propósito comunicativo y reflexión sobre elementos normativos básicos.",
+    "questions": [
+      {
+        "prompt": "Lee la opinión: «Me pareció valioso el artículo sobre huertos escolares porque muestra ejemplos reales que podemos aplicar en nuestro patio». ¿Por qué es una buena opinión?",
+        "options": [
+          "Copia el título sin comentarios",
+          "Dice solamente «sí» sin explicar",
+          "Ataca al autor sin leer",
+          "Presenta una valoración clara apoyada en una razón concreta"
+        ],
+        "correctIndex": 3,
+        "explanation": "Justificar con «porque» y un dato del texto fundamenta la postura."
+      },
+      {
+        "prompt": "Observa el par de oraciones: A) «El público escuchó atento». B) «Yo publico un cuento escolar». ¿Para qué sirvió la tilde en «público»?",
+        "options": [
+          "No cambia nada el significado",
+          "Adorna únicamente la letra u",
+          "Distingue el sustantivo (quienes escuchan) del verbo en presente (yo publico)",
+          "Convierte la frase en pregunta"
+        ],
+        "correctIndex": 2,
+        "explanation": "En castellano, la tilde distingue palabras con distinto significado y función."
+      },
+      {
+        "prompt": "¿Cómo cambian los signos de exclamación (¡ !) la expresión «¡Ganamos el concurso!»?",
+        "options": [
+          "Muestran que alguien está dormido",
+          "Indican duda o pregunta",
+          "Anuncian el final de un índice",
+          "Transmiten emoción, alegría o sorpresa del hablante"
+        ],
+        "correctIndex": 3,
+        "explanation": "Los signos de exclamación reflejan intensidad emotiva."
+      },
+      {
+        "prompt": "En «Vamos a comer niños» frente a «Vamos a comer, niños», ¿por qué es tan importante esa coma?",
+        "options": [
+          "La coma sirve para contar palabras",
+          "La coma indica que se habla CON los niños, evitando un sentido absurdo",
+          "Sin coma suena más elegante",
+          "No cambia absolutamente nada"
+        ],
+        "correctIndex": 1,
+        "explanation": "La coma vocativa separa a las personas a quienes llamamos del verbo."
+      },
+      {
+        "prompt": "Un afiche escribe todo el texto en minúsculas, sin puntos ni tildes, y mezcla cinco colores difíciles de leer. ¿Qué crítica constructiva harías?",
+        "options": [
+          "Conviene usar puntos, tildes y letra legible con contraste para que todos comprendan el mensaje",
+          "Hay que quitarle todas las palabras",
+          "Debería escribirse aún más pequeño",
+          "Es mejor borrar el título"
+        ],
+        "correctIndex": 0,
+        "explanation": "La observación evalúa forma y legibilidad pensando en el lector."
+      },
+      {
+        "prompt": "¿Para qué usa el autor guiones largos (—) al inicio de cada línea en un cuento?",
+        "options": [
+          "Para indicar los turnos en que habla cada personaje en un diálogo",
+          "Para subrayar errores de ortografía",
+          "Para reemplazar las vocales",
+          "Para separar números romanos"
+        ],
+        "correctIndex": 0,
+        "explanation": "La raya o guion largo marca las intervenciones del diálogo narrativo."
+      },
+      {
+        "prompt": "Lee la propuesta de un texto: «Debemos cuidar los bofedales altoandinos porque almacenan agua limpia durante todo el año». ¿Qué argumento del texto respalda mejor esta postura?",
+        "options": [
+          "Las piedras no necesitan cuidado",
+          "Los bofedales quedan muy lejos",
+          "El agua nunca es necesaria",
+          "Los bofedales actúan como reservas naturales de agua todo el año"
+        ],
+        "correctIndex": 3,
+        "explanation": "Retoma la razón ecológica central expuesta en el texto."
+      },
+      {
+        "prompt": "¿Qué utilidad tienen las viñetas o números (1, 2, 3) en un manual de primeros auxilios?",
+        "options": [
+          "Sirven solo para aprender a contar",
+          "Hacen que el papel pese más",
+          "Ocultan el paso más peligroso",
+          "Ordenan las acciones visualmente para encontrarlas rápido en una emergencia"
+        ],
+        "correctIndex": 3,
+        "explanation": "Los recursos gráficos ordenan pasos críticos para lectura ágil."
+      },
+      {
+        "prompt": "En «Él trajo el cuaderno para el taller», ¿por qué lleva tilde el primer «Él» y no los siguientes «el»?",
+        "options": [
+          "Porque el taller es en otro idioma",
+          "Por gusto del impresor",
+          "Porque va al inicio solamente",
+          "«Él» con tilde es pronombre personal (la persona); «el» sin tilde es artículo"
+        ],
+        "correctIndex": 3,
+        "explanation": "Es la tilde diacrítica clásica que diferencia pronombre de artículo."
+      },
+      {
+        "prompt": "Cuando lees un texto sobre tu comunidad escrito por alguien de fuera y notas un dato equivocado, ¿qué actitud reflexiva debes tener?",
+        "options": [
+          "Romper la hoja sin hablar",
+          "Aceptar el error sin pensar",
+          "Contrastar con el conocimiento local y explicar con respeto qué dato debe corregirse",
+          "Copiar el error en tu cuaderno"
+        ],
+        "correctIndex": 2,
+        "explanation": "El lector crítico dialoga con el texto desde su saber y con argumentos."
+      }
+    ]
+  },
+  {
+    "title": "Adecuar el texto al lector y usar fuentes",
+    "objective": "Adecuar el texto escrito en castellano al destinatario, propósito y registro, integrando información de más de una fuente.",
+    "explanation": "Antes de redactar en castellano, planifica tres elementos: ¿a quién escribes? (destinatario), ¿para qué? (propósito) y ¿qué trato corresponde? (registro formal o informal). En 6.º grado también reunimos datos de dos o más fuentes —por ejemplo, una entrevista a un sabio comunal y un folleto— sin copiar mecánicamente.",
+    "example": "Ejemplo: Para pedir plantones a la municipalidad (destinatario formal), consultamos al profesor de ciencias y a los padres del aula, y luego escribimos una solicitud formal con nuestros argumentos.",
+    "guidedPractice": "Define destinatario, propósito y registro para redactar una invitación a la feria de ciencias dirigida a los padres de familia.",
+    "learned": "Ahora planifico mis escritos en castellano pensando en el lector, el propósito y más de una fuente confiable.",
+    "id": "g6.spanishSecond.es.writing.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=114 — Castellano como segunda lengua, Escribe diversos tipos de textos en castellano como segunda lengua, sexto grado: adecuación a destinatario y registro usando más de una fuente, organización en párrafos con conectores y referentes, recursos ortográficos, expresiones formulaicas y revisión de coherencia.",
+    "questions": [
+      {
+        "prompt": "Vas a redactar una carta dirigida al alcalde distrital solicitando libros para la biblioteca escolar. ¿Qué encabezado y registro corresponde?",
+        "options": [
+          "«Oye amigo, necesitamos cuentos ahorita».",
+          "«¡Hola pata! Mándanos unos libros cuando puedas».",
+          "«Señor alcalde de nuestro distrito: Por medio de la presente le saludamos cordialmente...»",
+          "«Querido diario secreto de hoy...»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Con una autoridad local se emplea registro formal y saludo respetuoso."
+      },
+      {
+        "prompt": "Si escribes una nota breve a tu primo para invitarlo a jugar ajedrez el sábado, ¿qué tono es el más natural?",
+        "options": [
+          "Muy rígido con términos legales",
+          "Cercano e informal, claro y amable",
+          "Escrito como si fuera una ley municipal",
+          "Sin mencionar día ni lugar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Con un familiar cercano funciona bien un registro informal amigable."
+      },
+      {
+        "prompt": "Para preparar un tríptico sobre el cultivo de papa nativa, consultas el libro de Ciencia y entrevistas a tu abuela agricultora. ¿Qué estás haciendo al unir ambos aportes?",
+        "options": [
+          "Ignorando lo que aprendiste en clase",
+          "Inventando datos sin base",
+          "Integrando más de una fuente de información para enriquecer tu texto",
+          "Copiando un aviso publicitario"
+        ],
+        "correctIndex": 2,
+        "explanation": "Combinar fuente escrita y saber oral local da solidez al texto."
+      },
+      {
+        "prompt": "¿Cuál es la diferencia clave al redactar sobre «el agua» si tu propósito es INFORMAR versus CONVENCER?",
+        "options": [
+          "Para informar usas únicamente signos de exclamación",
+          "Para convencer quitas todos los verbos",
+          "Para informar presentas datos y explicaciones; para convencer sumas argumentos y llamados a actuar",
+          "No existe ninguna diferencia"
+        ],
+        "correctIndex": 2,
+        "explanation": "El propósito comunicativo orienta la selección de argumentos y estilo."
+      },
+      {
+        "prompt": "En una ficha informativa para niños de tercer grado sobre cómo lavarse las manos, ¿cómo debe ser el vocabulario?",
+        "options": [
+          "Lleno de palabras técnicas médicas sin explicación",
+          "Sencillo, directo y con pasos fáciles de comprender",
+          "Escrito en párrafos de veinte líneas sin puntos",
+          "En clave secreta"
+        ],
+        "correctIndex": 1,
+        "explanation": "Adecuar el texto al lector implica ajustar la complejidad del vocabulario."
+      },
+      {
+        "prompt": "Si recoges datos de una cartilla de salud y de la charla de la enfermera para hacer un cartel escolar, ¿qué conviene hacer antes de escribir la versión final?",
+        "options": [
+          "Poner solo el nombre de la enfermera sin mensaje",
+          "Pegar párrafos largos sin leerlos",
+          "Seleccionar los datos esenciales de ambas fuentes y redactarlos con tus propias palabras",
+          "Ocultar los consejos de higiene"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sintetizar con palabras propias garantiza claridad y apropiación."
+      },
+      {
+        "prompt": "¿Qué elemento NO puede faltar en una invitación formal a las familias para una exposición escolar?",
+        "options": [
+          "Un resumen de otra escuela lejana",
+          "La lista de compras de ayer",
+          "Qué actividad se realizará, fecha, hora y lugar exactos",
+          "Diez adivinanzas sin relación"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sin fecha, hora, lugar y motivo, la invitación no cumple su propósito."
+      },
+      {
+        "prompt": "Un compañero escribe «Señor director, pásame tu sello ya» en una solicitud oficial. ¿Qué aspecto falló en su texto?",
+        "options": [
+          "El color del papel",
+          "La adecuación al destinatario y al registro formal",
+          "El margen izquierdo únicamente",
+          "La fecha del calendario"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tutear con tono imperativo a una autoridad rompe la adecuación comunicativa."
+      },
+      {
+        "prompt": "Cuando citas brevemente lo que te contó un poblador mayor dentro de tu informe comunitario, ¿qué frase es adecuada?",
+        "options": [
+          "«Eso me lo inventé hoy en la mañana»",
+          "«Según nos explicó don Pablo Quispe, hace treinta años las heladas llegaban después...»",
+          "«Un desconocido dijo algo pero no importa»",
+          "«Todo esto salió de mi imaginación»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Atribuir la fuente oral da seriedad y respeto al testimonio."
+      },
+      {
+        "prompt": "¿Por qué planificar antes de escribir en castellano ahorra tiempo y evita errores?",
+        "options": [
+          "Porque reemplaza la lectura",
+          "Porque ya no necesitas revisar la ortografía",
+          "Porque te exime de poner título",
+          "Porque ordenas destinatario, propósito e ideas centrales antes de redactar oraciones"
+        ],
+        "correctIndex": 3,
+        "explanation": "La planificación guía toda la redacción con coherencia."
+      }
+    ]
+  },
+  {
+    "title": "Organizar ideas en párrafos con coherencia",
+    "objective": "Organizar textos en castellano en párrafos bien estructurados alrededor de un tema central, evitando digresiones.",
+    "explanation": "En 6.º grado ya no escribimos todas las ideas amontonadas en un solo bloque. Dividimos el texto en párrafos: cada párrafo desarrolla un subtema o aspecto del tema central. Si una oración se desvía hacia otro asunto que no aporta (digresión), la retiramos.",
+    "example": "Ejemplo estructurado: Párrafo 1: Presenta qué es la chía andina o kiwicha. Párrafo 2: Explica cómo se cultiva. Párrafo 3: Destaca sus usos en la alimentación.",
+    "guidedPractice": "Ordena cuatro oraciones sobre «El cuidado del biohuerto» en dos párrafos temáticos y tacha la oración que no pertenece al tema.",
+    "learned": "Ahora organizo mis textos en párrafos coherentes sin salirme del tema principal.",
+    "id": "g6.spanishSecond.es.writing.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=114 — Castellano como segunda lengua, Escribe diversos tipos de textos en castellano como segunda lengua, sexto grado: adecuación a destinatario y registro usando más de una fuente, organización en párrafos con conectores y referentes, recursos ortográficos, expresiones formulaicas y revisión de coherencia.",
+    "questions": [
+      {
+        "prompt": "¿Cuándo conviene iniciar un párrafo nuevo al redactar un texto informativo en castellano?",
+        "options": [
+          "Cuando pasas a desarrollar otro aspecto o subtema del asunto principal",
+          "Cada tres palabras sin terminar la idea",
+          "Únicamente cuando se acaba la tinta",
+          "Solo al final de la hoja"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cada párrafo agrupa oraciones ligadas a un mismo subtema."
+      },
+      {
+        "prompt": "Lee este borrador sobre «La llama en los Andes»: «La llama es un camélido adaptado a la altura. Sus pezuñas suaves no dañan el suelo ni los pastos. Ayer compré dos naranjas dulces en la tienda». ¿Qué oración es una digresión que rompe la coherencia?",
+        "options": [
+          "«Ayer compré dos naranjas dulces en la tienda»",
+          "«La llama es un camélido adaptado a la altura»",
+          "«Sus pezuñas suaves no dañan el suelo ni los pastos»",
+          "Ninguna oración"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comprar naranjas no guarda relación con las características de la llama."
+      },
+      {
+        "prompt": "Un cuento bien organizado suele respetar tres grandes momentos en sus párrafos. ¿Cuáles son?",
+        "options": [
+          "Inicio, nudo o conflicto y desenlace",
+          "Índice, factura y firma",
+          "Pregunta, resta y suma",
+          "Saludo, descuento y despedida"
+        ],
+        "correctIndex": 0,
+        "explanation": "La estructura narrativa clásica organiza los hechos en inicio, nudo y desenlace."
+      },
+      {
+        "prompt": "Si vas a escribir un informe de tres párrafos sobre «Cómo proteger nuestra laguna», ¿qué orden resulta más lógico?",
+        "options": [
+          "1) Despedida final, 2) Problemas, 3) Título",
+          "1) Descripción e importancia de la laguna, 2) Problemas que la afectan, 3) Acciones para cuidarla",
+          "Mezclar problemas y consejos en cada línea sin separación",
+          "Hablar primero del océano Pacífico y no volver al tema"
+        ],
+        "correctIndex": 1,
+        "explanation": "Avanza lógicamente desde presentar el lugar hasta problemas y soluciones."
+      },
+      {
+        "prompt": "Lee: «El pan de maíz es muy nutritivo. El maíz crece en nuestra chacra. El maíz sirve también para mote. El maíz es amarillo o morado». ¿Qué falla estilística se repite demasiado?",
+        "options": [
+          "Se repite innecesariamente la palabra «maíz» en cada oración seguida",
+          "Falta la palabra «maíz»",
+          "Las oraciones están en idioma extranjero",
+          "Hay demasiados adjetivos largos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Conviene sustituir repeticiones usando pronombres o sinónimos («este cereal», «sus granos»)."
+      },
+      {
+        "prompt": "¿Cómo identificas visualmente dónde empieza y termina un párrafo en un texto impreso o escrito?",
+        "options": [
+          "Empieza con punto final y termina con coma",
+          "Inicia con mayúscula (a veces con sangría) y termina con punto y aparte",
+          "Se escribe todo en mayúsculas sostenidas",
+          "No lleva ningún punto"
+        ],
+        "correctIndex": 1,
+        "explanation": "El punto y aparte cierra un párrafo para dar paso al siguiente."
+      },
+      {
+        "prompt": "¿Cuál es el propósito del primer párrafo en un artículo escolar sobre «Energía solar en zonas rurales»?",
+        "options": [
+          "Agradecer al impresor",
+          "Colocar únicamente la lista bibliográfica",
+          "Presentar el tema y despertar el interés del lector",
+          "Escribir una suma de watts"
+        ],
+        "correctIndex": 2,
+        "explanation": "La introducción ubica al lector en el tema del texto."
+      },
+      {
+        "prompt": "Si en un párrafo estás describiendo los ingredientes de un plato y de pronto empiezas a contar el cumpleaños de tu vecino sin relación alguna, eso se llama:",
+        "options": [
+          "Puntuación perfecta",
+          "Uso brillante de sinónimos",
+          "Resumen sintético",
+          "Digresión o pérdida de coherencia temática"
+        ],
+        "correctIndex": 3,
+        "explanation": "Desviarse del hilo del tema debilita la unidad del párrafo."
+      },
+      {
+        "prompt": "En un texto descriptivo de un lugar querido, ¿qué ayuda a organizar la descripción con claridad?",
+        "options": [
+          "Mencionar todo sin pausas ni comas",
+          "Seguir un orden espacial (por ejemplo, de lo general al detalle cercano) en párrafos distintos",
+          "Saltar de un tema a otro sin aviso",
+          "Repetir la misma frase cinco veces"
+        ],
+        "correctIndex": 1,
+        "explanation": "El orden espacial guía al lector para imaginar el paisaje."
+      },
+      {
+        "prompt": "¿Qué logra un párrafo final de conclusión en un texto argumentativo?",
+        "options": [
+          "Cerrar resumiendo la idea central y reafirmando la propuesta",
+          "Abrir un tema totalmente nuevo sin explicarlo",
+          "Repetir el saludo de bienvenida",
+          "Dejar la última oración incompleta"
+        ],
+        "correctIndex": 0,
+        "explanation": "La conclusión sintetiza y cierra el propósito del texto."
+      }
+    ]
+  },
+  {
+    "title": "Conectores, pronombres y concordancia",
+    "objective": "Usar conectores lógicos, referentes gramaticales y concordancia adecuada al escribir en castellano.",
+    "explanation": "Para unir oraciones con fluidez en castellano usamos conectores (de adición: «además»; contraste: «pero, sin embargo»; causa: «porque»; consecuencia: «por eso»; secuencia: «luego») y referentes como pronombres («él, ella, lo, la, los, le, su») para no repetir nombres. También cuidamos la concordancia entre género y número («las chacras verdes», no «la chacras verde»).",
+    "example": "Ejemplo sin repeticiones: «Rosa y Elena cosecharon habas frescas; luego, ellas las llevaron en canastas al mercado» («ellas» refiere a Rosa y Elena; «las» refiere a las habas).",
+    "guidedPractice": "Corrige la concordancia y evita repetir nombres en: «Los niña trajo unos libro nueva».",
+    "learned": "Ahora enlazo mejor mis escritos en castellano usando conectores, referentes y concordancia correcta.",
+    "id": "g6.spanishSecond.es.writing.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=114 — Castellano como segunda lengua, Escribe diversos tipos de textos en castellano como segunda lengua, sexto grado: adecuación a destinatario y registro usando más de una fuente, organización en párrafos con conectores y referentes, recursos ortográficos, expresiones formulaicas y revisión de coherencia.",
+    "questions": [
+      {
+        "prompt": "Completa con el conector adecuado: «Sembramos árboles nativos en la ladera, ______ ayudan a retener el agua de lluvia».",
+        "options": [
+          "o",
+          "sin embargo",
+          "a pesar de que",
+          "porque"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Porque» introduce la razón por la que siembran árboles nativos."
+      },
+      {
+        "prompt": "Elige la oración con concordancia perfecta de género y número en castellano:",
+        "options": [
+          "Las estudiante entusiastas presentaron bueno trabajo.",
+          "Los estudiantes entusiasta presentó buen trabajos.",
+          "Las estudiantes entusiastas presentaron buenos trabajos.",
+          "La estudiantes entusiastas presentó buenos trabajos."
+        ],
+        "correctIndex": 2,
+        "explanation": "Artículo, sustantivo, adjetivo y verbo concuerdan en femenino/masculino plural."
+      },
+      {
+        "prompt": "En «Juan encontró un libro antiguo en la biblioteca y se lo mostró a la profesora», ¿a qué se refiere el pronombre «lo»?",
+        "options": [
+          "A Juan",
+          "Al libro antiguo",
+          "A la biblioteca",
+          "A la profesora"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Lo» sustituye a «un libro antiguo» para evitar repetirlo."
+      },
+      {
+        "prompt": "¿Qué conector completa mejor esta idea de contraste? «Queríamos jugar en el patio; ______, empezó a granizar con fuerza».",
+        "options": [
+          "sin embargo",
+          "por eso",
+          "además",
+          "en primer lugar"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Sin embargo» introduce un obstáculo opuesto a lo planeado."
+      },
+      {
+        "prompt": "Corrige la frase «El maíz es dulce. El maíz crece rápido. Cosechamos el maíz en abril» reemplazando la segunda y tercera mención con referentes:",
+        "options": [
+          "«El maíz es dulce y ellas la cosechan en abril».",
+          "«El maíz es dulce. Maíz maíz abril».",
+          "«El maíz es dulce y crece rápido; por ello lo cosechamos en abril».",
+          "«El maíz es dulce porque las cosechamos»."
+        ],
+        "correctIndex": 2,
+        "explanation": "Une la descripción y usa «lo» (masculino singular) para referir al maíz."
+      },
+      {
+        "prompt": "Elige la concordancia verbal correcta con el sujeto en castellano:",
+        "options": [
+          "Mi hermana y yo preparamos una maqueta sobre el sistema solar.",
+          "Mi hermana y yo preparó una maqueta.",
+          "Mi hermana y yo preparan una maqueta.",
+          "Mi hermana y yo preparaste una maqueta."
+        ],
+        "correctIndex": 0,
+        "explanation": "«Mi hermana y yo» equivale a «nosotros/as», que concuerda con «preparamos»."
+      },
+      {
+        "prompt": "¿Qué pronombre reemplaza correctamente a «las semillas andinas» en «Guardamos ______ en frascos de vidrio bien tapados»?",
+        "options": [
+          "las",
+          "lo",
+          "les",
+          "nos"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Las semillas» es femenino plural objeto directo, por lo que corresponde «las»."
+      },
+      {
+        "prompt": "Completa con un conector de adición: «El proyecto mejora la lectura en clase; ______, fortalece el trabajo en equipo».",
+        "options": [
+          "aunque",
+          "además",
+          "sino",
+          "mientras que"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Además» suma un nuevo beneficio a lo ya mencionado."
+      },
+      {
+        "prompt": "Señala la oración que usa correctamente el tiempo verbal pasado:",
+        "options": [
+          "Ayer fuiste nosotros al museo.",
+          "Ayer vamos al museo y aprenderemos historia.",
+          "Ayer iríamos al museo todos los mañanas.",
+          "Ayer fuimos al museo comunitario y aprendimos historia local."
+        ],
+        "correctIndex": 3,
+        "explanation": "El marcador «ayer» pide pretérito perfecto simple concordado con «nosotros»: «fuimos», «aprendimos»."
+      },
+      {
+        "prompt": "¿Para qué sirven los conectores «por lo tanto» y «por consiguiente» en un párrafo?",
+        "options": [
+          "Para anunciar una consecuencia lógica de lo explicado antes",
+          "Para cambiar de idioma a mitad del texto",
+          "Para iniciar siempre un cuento infantil",
+          "Para expresar una duda sin respuesta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ambos conectores señalan efecto o conclusión derivada."
+      }
+    ]
+  },
+  {
+    "title": "Ortografía, tildes y fórmulas de escritura",
+    "objective": "Aplicar recursos ortográficos básicos, puntuación y expresiones formulaicas adecuadas al tipo de texto en castellano.",
+    "explanation": "Para escribir con claridad en castellano cuidamos la puntuación, la tilde general (agudas terminadas en n, s o vocal llevan tilde como «canción»; graves que NO terminan en n, s o vocal como «árbol»; todas las esdrújulas como «música») y el uso correcto de b/v, c/s/z. También empleamos fórmulas propias de cada texto, como «Había una vez...» en cuentos o «Atentamente» al despedir una carta formal.",
+    "example": "Ejemplo de fórmulas y tildes: Carta: «Estimada señora directora: ... Atentamente, los estudiantes de sexto grado». Cuento: «Érase una vez un pequeño colibrí...».",
+    "guidedPractice": "Clasifica estas tres palabras según su acentuación: «camión», «lápiz» y «cántaro».",
+    "learned": "Ahora aplico reglas básicas de tildes, ortografía y fórmulas propias de distintos textos en castellano.",
+    "id": "g6.spanishSecond.es.writing.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=114 — Castellano como segunda lengua, Escribe diversos tipos de textos en castellano como segunda lengua, sexto grado: adecuación a destinatario y registro usando más de una fuente, organización en párrafos con conectores y referentes, recursos ortográficos, expresiones formulaicas y revisión de coherencia.",
+    "questions": [
+      {
+        "prompt": "¿Qué expresión formulaica sirve mejor para iniciar un cuento tradicional escrito?",
+        "options": [
+          "«Había una vez en un valle rodeado de nevados...»",
+          "«Por medio de la presente carta notifico...»",
+          "«Artículo primero del reglamento interno...»",
+          "«Ingredientes: medio kilo de sal...»"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Había una vez...» ubica el relato en el mundo narrativo clásico."
+      },
+      {
+        "prompt": "¿Cuál de estas palabras es ESDRÚJULA y siempre lleva tilde?",
+        "options": [
+          "«camino»",
+          "«árboles»",
+          "«reloj»",
+          "«pared»"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Ár-bo-les» tiene la mayor fuerza en la antepenúltima sílaba, por eso lleva tilde siempre."
+      },
+      {
+        "prompt": "Elige la palabra AGUDA correctamente tildada:",
+        "options": [
+          "«corazón»",
+          "«cárcel»",
+          "«mesa»",
+          "«teléfono»"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Co-ra-zón» es aguda terminada en «n», así que lleva tilde."
+      },
+      {
+        "prompt": "Elige la palabra GRAVE (llana) que lleva tilde correctamente:",
+        "options": [
+          "«casa»",
+          "«árboles»",
+          "«canción»",
+          "«lápiz»"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Lá-piz» es grave terminada en «z» (distinta de n, s o vocal), por lo que lleva tilde."
+      },
+      {
+        "prompt": "¿Qué palabra está escrita con ortografía correcta en castellano?",
+        "options": [
+          "«envierno»",
+          "«imbierno»",
+          "«inbierno»",
+          "«invierno»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Tras «n» en castellano se escribe «v», nunca «b»: «invierno», «enviar», «invento»."
+      },
+      {
+        "prompt": "Antes de las consonantes «p» y «b», ¿qué letra se escribe siempre en castellano?",
+        "options": [
+          "«n» (como en «canpo»)",
+          "«m» (como en «campo» y «tambor»)",
+          "«r» (como en «carpo»)",
+          "«s» (como en «caspo»)"
+        ],
+        "correctIndex": 1,
+        "explanation": "La regla fija siempre «m» antes de «p» y «b»: «campo», «siembra», «sombra»."
+      },
+      {
+        "prompt": "¿Cuál de las siguientes despedidas pertenece a una carta formal dirigida a una autoridad?",
+        "options": [
+          "«Nos vemos en el recreo»",
+          "«Chau, cuídate mucho»",
+          "«Atentamente, los estudiantes de sexto grado»",
+          "«Abrazos a mil»"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Atentamente» es la fórmula estándar de cierre formal."
+      },
+      {
+        "prompt": "En una pregunta directa en castellano, ¿dónde deben colocarse los signos de interrogación?",
+        "options": [
+          "Dos juntos únicamente al final",
+          "Solo uno al final como en inglés",
+          "Ninguno si lleva tilde",
+          "Uno de apertura al inicio (¿) y otro de cierre al final (?)"
+        ],
+        "correctIndex": 3,
+        "explanation": "En castellano es obligatorio abrir con «¿» y cerrar con «?»."
+      },
+      {
+        "prompt": "Elige la oración con ortografía impecable:",
+        "options": [
+          "El domingo bicitaremos la biblioteca comunal.",
+          "El domingo bisitaremos la vivlioteca comunal.",
+          "El domingo visitaremos la bibloteca komunal.",
+          "El domingo visitaremos la biblioteca comunal."
+        ],
+        "correctIndex": 3,
+        "explanation": "«Visitaremos» lleva v y s; «biblioteca» lleva dos b."
+      },
+      {
+        "prompt": "En las palabras terminadas en «-ción» derivadas de verbos como «educar → educación», ¿cómo se escribe correctamente el sustantivo derivado de «informar»?",
+        "options": [
+          "«informaxión»",
+          "«informasión»",
+          "«informazión»",
+          "«información»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Se escribe con «c» y tilde en la «o»: «información»."
+      }
+    ]
+  },
+  {
+    "title": "Revisar y mejorar borradores en castellano",
+    "objective": "Evaluar y corregir borradores propios en castellano revisando adecuación, coherencia, conectores y ortografía.",
+    "explanation": "Escribir bien es un proceso que incluye revisar. Después de terminar tu primer borrador en castellano, reléelo como si fueras el lector: 1) ¿Responde al propósito y trata con respeto al destinatario? 2) ¿Cada párrafo sigue una idea sin desvíos? 3) ¿Funcionan bien los conectores, verbos, mayúsculas, puntos y tildes?",
+    "example": "Borrador: «hola profesora el viernes asemos limpieza en el jardin porque esta suzio». Revisión: «Estimada profesora: Le escribimos para proponer una limpieza del jardín este viernes, ya que necesita mantenimiento».",
+    "guidedPractice": "Revisa esta oración buscando tres errores y corrígela: «ayer nosotros fuemos al rio y bimos muchas aves linda».",
+    "learned": "Ahora reviso, corrijo y perfecciono mis textos en castellano antes de compartir la versión final.",
+    "id": "g6.spanishSecond.es.writing.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=114 — Castellano como segunda lengua, Escribe diversos tipos de textos en castellano como segunda lengua, sexto grado: adecuación a destinatario y registro usando más de una fuente, organización en párrafos con conectores y referentes, recursos ortográficos, expresiones formulaicas y revisión de coherencia.",
+    "questions": [
+      {
+        "prompt": "Lee el borrador: «ayer mis amigos y yo sembramos arbolitos en el patio». ¿Qué dos mejoras ortográficas necesita con urgencia?",
+        "options": [
+          "Escribir «sembramos» con v",
+          "Cambiar «patio» a mayúsculas totales",
+          "Quitar todos los espacios",
+          "Mayúscula inicial («Ayer») y punto final"
+        ],
+        "correctIndex": 3,
+        "explanation": "Toda oración empieza con mayúscula y culmina con punto."
+      },
+      {
+        "prompt": "¿Qué debes comprobar PRIMERO al revisar un borrador en castellano?",
+        "options": [
+          "Únicamente si las letras quedaron del mismo color",
+          "Si comunica con claridad lo que querías decir al destinatario elegido",
+          "Cuántas comas caben en una sola línea",
+          "Si el cuaderno pesa poco"
+        ],
+        "correctIndex": 1,
+        "explanation": "Primero revisamos sentido, propósito y adecuación; luego pulimos detalles mecánicos."
+      },
+      {
+        "prompt": "Detecta y corrige el error en: «Habían muchos niños jugando cerca del árbol». ¿Cómo se expresa con mayor corrección normativa?",
+        "options": [
+          "«Había muchos niños jugando cerca del árbol»",
+          "«Habíamos muchos niños jugando»",
+          "«Habo muchos niños jugando»",
+          "«Haber muchos niños jugando»"
+        ],
+        "correctIndex": 0,
+        "explanation": "El verbo impersonal «haber» se mantiene en singular («Había»), incluso con sustantivos plurales."
+      },
+      {
+        "prompt": "En el borrador «Las niñas recogió sus mochilas», ¿qué debe corregirse para lograr concordancia?",
+        "options": [
+          "Cambiar «niñas» por «niña» y dejar «sus mochilas»",
+          "Cambiar «recogió» por «recogieron»",
+          "Eliminar el verbo",
+          "Cambiar «las» por «el»"
+        ],
+        "correctIndex": 1,
+        "explanation": "El sujeto plural «Las niñas» exige verbo plural: «recogieron»."
+      },
+      {
+        "prompt": "Si encuentras una oración larga de seis líneas seguidas sin ningún punto ni conector claro, ¿qué haces al editar?",
+        "options": [
+          "Reemplazas las comas por signos de interrogación",
+          "La alargas a doce líneas sin respirar",
+          "Borras todo el texto y entregas la hoja vacía",
+          "La divides en oraciones más cortas usando puntos seguidos y conectores precisos"
+        ],
+        "correctIndex": 3,
+        "explanation": "Dividir oraciones extensas mejora notablemente la claridad lectora."
+      },
+      {
+        "prompt": "Identifica la versión corregida de «Cuando llegemos a la casa haremos la tarea»:",
+        "options": [
+          "«Cuando llegamos ayer a la casa haremos mañana».",
+          "«Cuando llegemos a la kasa, aremos la tarea».",
+          "«Cuamdo lleguemos a la casa haremos».",
+          "«Cuando lleguemos a la casa, haremos la tarea»."
+        ],
+        "correctIndex": 3,
+        "explanation": "Antes de «e/i» el sonido /g/ de «llegar» requiere «gu»: «lleguemos»; además lleva coma tras la cláusula inicial."
+      },
+      {
+        "prompt": "¿Por qué leer en voz alta tu propio borrador en castellano facilita la corrección?",
+        "options": [
+          "Hace más lenta la escritura",
+          "Sirve para cambiar la historia a otro país",
+          "Evita revisar las tildes",
+          "Permite escuchar repeticiones, palabras faltantes y falta de pausas"
+        ],
+        "correctIndex": 3,
+        "explanation": "El oído detecta torpezas de ritmo y concordancia que a veces la vista pasa por alto."
+      },
+      {
+        "prompt": "Tu compañero escribió en su informe: «El agua limpia es vital. Mi perro se llama Toby. Sin agua no hay cosecha». ¿Qué consejo constructivo le das?",
+        "options": [
+          "Poner cinco veces más el nombre del perro",
+          "Retirar «Mi perro se llama Toby» porque rompe la coherencia del párrafo sobre el agua",
+          "Quitar la oración sobre la cosecha",
+          "Cambiar el título a «Los perros»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Señala con respeto una digresión para mejorar la unidad temática."
+      },
+      {
+        "prompt": "Elige la oración lista para pasar a la versión final sin errores:",
+        "options": [
+          "El biernes pasado los estudiante de sesto grado espusieron sus poema bilingue.",
+          "El viernes pasado, los estudiantes de sexto grado expusieron sus poemas bilingües.",
+          "el viernes pasado, los estudiantes de sexto grado expuso sus poemas bilingües",
+          "El viernes pasado los estudiantes de sexto grado exponieron su poemas."
+        ],
+        "correctIndex": 1,
+        "explanation": "Presenta mayúsculas, ortografía correcta («viernes», «sexto», «expusieron», «bilingües»), concordancia y punto final."
+      },
+      {
+        "prompt": "¿Qué actitud demuestra dominio de la escritura en castellano como segunda lengua?",
+        "options": [
+          "Dejar los borradores llenos de faltas sin corregir",
+          "Negarse a releer lo escrito",
+          "Copiar sin entender lo que dice el texto",
+          "Planificar, escribir sin temor, revisar con criterios claros y agradecer sugerencias para mejorar"
+        ],
+        "correctIndex": 3,
+        "explanation": "Asumir la revisión como parte natural del aprendizaje construye autonomía."
+      }
+    ]
+  }
+]

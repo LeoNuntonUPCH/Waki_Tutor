@@ -1,0 +1,1832 @@
+[
+  {
+    "title": "Escuchar saludos, avisos y pedidos claros",
+    "objective": "Comprender datos explícitos sencillos al escuchar saludos, diálogos y avisos en castellano.",
+    "explanation": "Cuando escuchamos castellano en la escuela, posta o feria, nos fijamos en quién habla, qué pide o avisa, cuándo y dónde. Si no entendemos una palabra, preguntamos con confianza «¿Puede repetir más despacio, por favor?».",
+    "example": "Ejemplo en castellano: «Buenos días, niños. Hoy salimos al huerto a las diez de la mañana con sombrero y botellita de agua».",
+    "guidedPractice": "Escucha un aviso corto en castellano dicho en casa o clase y repite qué debes traer y a qué hora.",
+    "learned": "Ahora comprendo saludos, pedidos y avisos claros en castellano.",
+    "id": "g4.spanishSecond.es.oral.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=103 — Castellano como segunda lengua, Se comunica oralmente en castellano como segunda lengua, cuarto grado: textos orales sencillos, deducción de personajes y lugares, secuencias y cortesía.",
+    "questions": [
+      {
+        "prompt": "Escucha este mensaje en castellano: «Hola, Rosa. Soy tu prima Nayra. Por favor, trae dos lápices rojos para dibujar las montañas». ¿Qué pide Nayra?",
+        "options": [
+          "Tres cuadernos verdes",
+          "Dos lápices rojos",
+          "Un plato de sopa",
+          "Una pelota grande"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pide directamente «dos lápices rojos»."
+      },
+      {
+        "prompt": "Aviso en la puerta de la escuela: «Mañana miércoles a las nueve habrá taller de cuentos en la biblioteca». ¿Dónde será el taller?",
+        "options": [
+          "En la cocina",
+          "En el río",
+          "En la biblioteca",
+          "En el mercado"
+        ],
+        "correctIndex": 2,
+        "explanation": "El lugar explícito es «en la biblioteca»."
+      },
+      {
+        "prompt": "En la posta, el doctor saluda: «¡Buenas tardes, señora! ¿Cómo se siente hoy su hijo?» ¿Qué expresa ese saludo?",
+        "options": [
+          "Un regaño",
+          "Una despedida rápida",
+          "Enojo por llegar tarde",
+          "Trato amable y pregunta sobre la salud del niño"
+        ],
+        "correctIndex": 3,
+        "explanation": "Combina cortesía y preocupación médica."
+      },
+      {
+        "prompt": "Si alguien habla castellano muy rápido y no entendiste una palabra, ¿qué frase cortés te ayuda?",
+        "options": [
+          "«No entiendo nunca» y salir corriendo",
+          "«Disculpe, ¿puede repetir más despacio, por favor?»",
+          "Quedarte callado con miedo",
+          "Reírte sin preguntar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pedir repetición amablemente facilita comprender mejor."
+      },
+      {
+        "prompt": "Escucha: «Antes de empezar el partido en el patio, todos deben amarrarse bien los pasadores y tomar agua». ¿Qué deben hacer primero?",
+        "options": [
+          "Irse a casa",
+          "Sentarse a dormir",
+          "Correr descalzos",
+          "Amarrarse los pasadores y tomar agua"
+        ],
+        "correctIndex": 3,
+        "explanation": "Instrucciones claras antes de jugar."
+      },
+      {
+        "prompt": "Tu tío dice: «Voy al pueblo en el carro de las siete y vuelvo a las cuatro de la tarde». ¿A qué hora regresa?",
+        "options": [
+          "A las siete de la mañana",
+          "A las cuatro de la tarde",
+          "Al mediodía",
+          "El próximo domingo"
+        ],
+        "correctIndex": 1,
+        "explanation": "Indica exactamente «vuelvo a las cuatro de la tarde»."
+      },
+      {
+        "prompt": "En una tienda: «Buenos días, casera. ¿Cuánto cuesta el kilo de habas frescas?» «Cuesta cuatro soles, caserito». ¿Quién vende las habas?",
+        "options": [
+          "Un médico",
+          "Un profesor de música",
+          "El hermano menor",
+          "La casera de la tienda"
+        ],
+        "correctIndex": 3,
+        "explanation": "Responde con el precio como vendedora."
+      },
+      {
+        "prompt": "«Atención: no dejen mochilas en la entrada porque tapan el paso». ¿Por qué dan ese aviso?",
+        "options": [
+          "Para dejar libre el paso de la entrada sin tropiezos",
+          "Para esconder mochilas",
+          "Para perder cuadernos",
+          "Para cerrar la puerta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Previene obstáculos en la salida."
+      },
+      {
+        "prompt": "¿Cuál saludo corresponde cuando ya cayó la tarde y empieza a oscurecer?",
+        "options": [
+          "¡Hasta mañana temprano!",
+          "¡Buenos días!",
+          "¡Buenas noches!",
+          "¡Feliz año!"
+        ],
+        "correctIndex": 2,
+        "explanation": "Saludo nocturno cordial."
+      },
+      {
+        "prompt": "Cuando escuchamos con atención en castellano respetando también nuestra lengua materna (quechua u otra), ¿qué ganamos?",
+        "options": [
+          "Dejamos de escuchar a los mayores",
+          "Olvidamos nuestra lengua materna",
+          "Nos comunicamos con más personas sin perder el orgullo por nuestra propia lengua",
+          "No aprendemos palabras nuevas"
+        ],
+        "correctIndex": 2,
+        "explanation": "El bilingüismo suma capacidades manteniendo identidad."
+      }
+    ]
+  },
+  {
+    "title": "Quién habla y cómo se siente en diálogos",
+    "objective": "Deducir características, sentimientos e intenciones simples al escuchar conversaciones en castellano.",
+    "explanation": "Al escuchar una conversación en castellano, además de las palabras notamos el tono de voz, las pausas y lo que hacen los personajes. Así deducimos si alguien está alegre, asustado, cansado o apurado, y qué quiere lograr.",
+    "example": "Ejemplo: Si Pedro suspira y dice bajito «Camino hace dos horas cargando leña...», deducimos que está muy cansado.",
+    "guidedPractice": "Escucha una escena corta dicha con voz alegre o triste y explica cómo se siente quien habla y por qué.",
+    "learned": "Ahora deduzco sentimientos y rasgos en diálogos escuchados en castellano.",
+    "id": "g4.spanishSecond.es.oral.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=103 — Castellano como segunda lengua, Se comunica oralmente en castellano como segunda lengua, cuarto grado: textos orales sencillos, deducción de personajes y lugares, secuencias y cortesía.",
+    "questions": [
+      {
+        "prompt": "Escucha a Lucía decir saltando y sonriendo: «¡Mira! ¡Mi abuela llegó de visita trayendo quesos frescos y choclos!» ¿Cómo se siente Lucía?",
+        "options": [
+          "Aburrida",
+          "Asustada y llorando",
+          "Muy alegre y emocionada",
+          "Muy enojada"
+        ],
+        "correctIndex": 2,
+        "explanation": "Saltar, sonreír y exclamar muestran alegría."
+      },
+      {
+        "prompt": "Don Pablo habla despacio mirando el cielo gris: «Si cae helada esta noche, debemos tapar las plantitas tiernas del huerto». ¿Qué sentimiento y preocupación muestra?",
+        "options": [
+          "Miedo a los cuadernos",
+          "Alegría por perder cultivos",
+          "Pereza total",
+          "Cuidado responsable para proteger las plantas del frío"
+        ],
+        "correctIndex": 3,
+        "explanation": "Anticipa cuidado agrícola ante el clima."
+      },
+      {
+        "prompt": "«¡Cuidado, Mateo, esa piedra está floja junto al agua!» El tono fuerte y rápido de quien habla indica:",
+        "options": [
+          "Que está contando un chiste",
+          "Advertencia urgente para evitar que Mateo caiga",
+          "Que está cantando para dormir",
+          "Que quiere empujarlo"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tono urgente previene peligro físico."
+      },
+      {
+        "prompt": "En un diálogo, Ana pregunta con voz bajita: «¿Será que puedo leer aunque me equivoque un poquito?» ¿Cómo se siente Ana?",
+        "options": [
+          "Indiferente",
+          "Furiosa con todos",
+          "Tímida o un poco nerviosa al intentar algo nuevo",
+          "Aburrida del recreo"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pregunta dudosa con voz baja revela timidez inicial."
+      },
+      {
+        "prompt": "¿Qué respuesta amable ayuda a Ana en esa situación?",
+        "options": [
+          "Reírse fuerte",
+          "«Si te equivocas no leas»",
+          "«¡Claro que sí, Ana! Todos aprendemos practicando despacio, aquí te escuchamos con cariño»",
+          "Cambiar de página rápido"
+        ],
+        "correctIndex": 2,
+        "explanation": "Brinda seguridad afectiva bilingüe."
+      },
+      {
+        "prompt": "Si en un cuento oral la vizcacha se esconde detrás de una roca apenas escucha pasos del zorro, ¿por qué actúa así?",
+        "options": [
+          "Porque busca pelotas",
+          "Por precaución y miedo de ser atrapada por el zorro",
+          "Porque quiere bailar con el zorro",
+          "Porque hace calor"
+        ],
+        "correctIndex": 1,
+        "explanation": "Comportamiento animal lógico en fábula."
+      },
+      {
+        "prompt": "«Gracias, hermano, por ayudarme a recoger las mazorcas antes de la lluvia». ¿Qué relación y emoción expresa?",
+        "options": [
+          "Agradecimiento fraterno y cooperación",
+          "Competencia dura",
+          "Enojo familiar",
+          "Olvido"
+        ],
+        "correctIndex": 0,
+        "explanation": "Agradece apoyo mutuo oportunamente."
+      },
+      {
+        "prompt": "Si alguien dice «No quiero ir al patio solo...» bajando los hombros, ¿qué pistas no verbales acompañan su voz?",
+        "options": [
+          "Hombros caídos y postura encogida que muestran tristeza o desánimo",
+          "Saltos altos",
+          "Risa muy fuerte",
+          "Aplausos rápidos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lenguaje corporal coincide con desánimo."
+      },
+      {
+        "prompt": "En un diálogo radial entre una madre y una enfermera: «¿Cuándo le toca su vacuna al bebé?», ¿dónde probablemente ocurre la conversación?",
+        "options": [
+          "En una carpintería",
+          "En el puesto de salud o posta médica",
+          "En medio de un partido de fútbol",
+          "En una panadería"
+        ],
+        "correctIndex": 1,
+        "explanation": "Enfermera + vacuna ubican el contexto médico."
+      },
+      {
+        "prompt": "¿Por qué fijarnos en tono y gestos ayuda tanto cuando aprendemos una segunda lengua?",
+        "options": [
+          "Porque reemplazan al oído",
+          "Porque completan el significado aunque no conozcamos todas las palabras",
+          "Porque impiden hablar",
+          "Porque no existen gestos"
+        ],
+        "correctIndex": 1,
+        "explanation": "Apoyos paraverbales y visuales facilitan comprensión L2."
+      }
+    ]
+  },
+  {
+    "title": "Secuencias temporales y pasos al escuchar",
+    "objective": "Ordenar qué ocurrió primero, después y al final en relatos o instrucciones orales en castellano.",
+    "explanation": "Cuando alguien cuenta una historia o explica cómo hacer algo en castellano, usa palabras clave de orden: «primero», «luego», «después», «mientras tanto» y «al final». Seguir esas pistas nos permite recordar y explicar todo en orden.",
+    "example": "Ejemplo: «Primero lavamos el maíz pelado, después lo cocemos hasta que reviente, y al final servimos el mote calentito».",
+    "guidedPractice": "Escucha tres pasos de una receta sencilla en castellano y repítelos respetando «primero, luego y al final».",
+    "learned": "Ahora sigo el orden temporal al escuchar relatos e instrucciones en castellano.",
+    "id": "g4.spanishSecond.es.oral.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=103 — Castellano como segunda lengua, Se comunica oralmente en castellano como segunda lengua, cuarto grado: textos orales sencillos, deducción de personajes y lugares, secuencias y cortesía.",
+    "questions": [
+      {
+        "prompt": "Escucha: «Primero abrimos el cuaderno en hoja limpia. Luego escribimos la fecha arriba. Después dibujamos nuestro mapa». ¿Qué hacemos inmediatamente después de abrir el cuaderno?",
+        "options": [
+          "Cerrar el cuaderno",
+          "Dibujar el mapa",
+          "Escribir la fecha arriba",
+          "Salir al recreo"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Luego» introduce el paso 2: escribir la fecha."
+      },
+      {
+        "prompt": "En «Al amanecer salieron al cerro. Al mediodía almorzaron bajo un árbol. Al anochecer regresaron felices a casa», ¿cuándo regresaron a casa?",
+        "options": [
+          "Al anochecer",
+          "Al amanecer",
+          "Al mediodía",
+          "A la mañana siguiente"
+        ],
+        "correctIndex": 0,
+        "explanation": "Último momento del día: «al anochecer»."
+      },
+      {
+        "prompt": "¿Cuál conector escuchado anuncia el ÚLTIMO paso de una preparación?",
+        "options": [
+          "«Finalmente...» o «Al final...»",
+          "«Para empezar...»",
+          "«Primero...»",
+          "«Antes de todo...»"
+        ],
+        "correctIndex": 0,
+        "explanation": "Marca cierre secuencial."
+      },
+      {
+        "prompt": "Escucha la anécdota desordenada:\nA. Al final encontramos su sombrero detrás de la puerta.\nB. Primero Pedro notó que faltaba su sombrero.\nC. Luego buscamos por toda la chacra.\n¿Cuál es el orden verdadero?",
+        "options": [
+          "A → B → C",
+          "B → C → A",
+          "C → A → B",
+          "A → C → B"
+        ],
+        "correctIndex": 1,
+        "explanation": "Primero nota falta (B), luego buscan (C), al final hallan (A)."
+      },
+      {
+        "prompt": "Instrucción oral: «Antes de cortar la fruta, lávate bien las manos con agua y jabón». ¿Qué ocurre primero en el tiempo?",
+        "options": [
+          "Lavarse las manos con agua y jabón",
+          "Cortar la fruta",
+          "Comer la cáscara",
+          "Guardar el cuchillo"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Antes de...» exige lavar manos primero."
+      },
+      {
+        "prompt": "Escucha: «Mientras las niñas riegan el huerto, los niños juntan hojas secas para el compost». ¿Qué indica la palabra «mientras»?",
+        "options": [
+          "Que pasaron con diez años de diferencia",
+          "Que ambas acciones suceden al mismo tiempo",
+          "Que nadie trabaja",
+          "Que una prohíbe a la otra"
+        ],
+        "correctIndex": 1,
+        "explanation": "Simultaneidad de dos acciones."
+      },
+      {
+        "prompt": "Para contar qué hiciste ayer domingo en castellano, ¿en qué orden resulta más claro hablar?",
+        "options": [
+          "Todo mezclado sin orden",
+          "Noche → comida → mañana",
+          "Mañana → tarde → noche",
+          "Solo decir «ayer»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Progresión temporal natural."
+      },
+      {
+        "prompt": "«Paso uno: dobla la hoja por la mitad. Paso dos: recorta un triángulo pequeño». ¿Qué herramienta necesitas para el paso dos?",
+        "options": [
+          "Un termómetro",
+          "Una cuchara",
+          "Unas tijeras",
+          "Un peine"
+        ],
+        "correctIndex": 2,
+        "explanation": "Recortar exige tijeras."
+      },
+      {
+        "prompt": "Si un amigo se saltó «primero» al explicar cómo sembrar una semilla y empezó por «cosecha los frutos», ¿qué le faltó?",
+        "options": [
+          "Hablar más fuerte",
+          "Comer más frutas",
+          "Explicar cómo preparar la tierra y sembrar primero",
+          "Cambiar el color"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sin inicio lógico no se entiende el proceso."
+      },
+      {
+        "prompt": "¿Qué ayuda a recordar mejor una historia escuchada en castellano?",
+        "options": [
+          "Mirar el techo sin imaginar nada",
+          "Repetir una palabra suelta diez veces",
+          "Tapar tus oídos",
+          "Visualizar en tu mente las escenas paso a paso en orden"
+        ],
+        "correctIndex": 3,
+        "explanation": "Imágenes mentales ordenadas consolidan comprensión auditiva."
+      }
+    ]
+  },
+  {
+    "title": "Hablar en castellano con claridad y cortesía",
+    "objective": "Usar volumen adecuado, gestos naturales y expresiones de cortesía al hablar en castellano.",
+    "explanation": "Cuando practicamos hablar en castellano frente al aula o con vecinos, no debemos tener vergüenza por estar aprendiendo dos idiomas: hablar dos lenguas es un gran valor. Lo importante es respirar tranquilo, hablar claro para que nos escuchen, mirar a quienes nos oyen y usar palabras amables.",
+    "example": "Ejemplo: «Buenos días, compañeros. Hoy quiero compartir una costumbre hermosa de mi familia».",
+    "guidedPractice": "Presenta oralmente en castellano en tres frases un objeto o costumbre querida de tu casa.",
+    "learned": "Ahora me expreso en castellano con claridad, calma y cortesía.",
+    "id": "g4.spanishSecond.es.oral.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=103 — Castellano como segunda lengua, Se comunica oralmente en castellano como segunda lengua, cuarto grado: textos orales sencillos, deducción de personajes y lugares, secuencias y cortesía.",
+    "questions": [
+      {
+        "prompt": "¿Cuál actitud demuestra orgullo sano y respeto cuando estás practicando hablar castellano en clase?",
+        "options": [
+          "Burlarte de quien pronuncia distinto",
+          "Avergonzarte y no decir ni una palabra nunca",
+          "Hablar con voz tranquila sabiendo que saber quechua (u otra lengua) y aprender castellano te hace bilingüe valioso",
+          "Taparte la cara"
+        ],
+        "correctIndex": 2,
+        "explanation": "Bilingüismo es riqueza lingüística, nunca motivo de vergüenza."
+      },
+      {
+        "prompt": "Para pedir permiso de salir o entrar al aula con cortesía en castellano, ¿qué dices?",
+        "options": [
+          "«¡Ábreme la puerta ya!»",
+          "«Disculpe, profesora, ¿puedo pasar / salir un momento, por favor?»",
+          "Entrar corriendo empujando",
+          "No decir nada"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fórmula amable de cortesía escolar."
+      },
+      {
+        "prompt": "Un compañero habla en castellano muy bajito mirando sus zapatos y nadie escucha al fondo. ¿Qué consejo amable lo ayuda?",
+        "options": [
+          "Mandarlo a sentarse",
+          "«No sabes hablar»",
+          "Reírte desde atrás",
+          "«Habla un poquito más fuerte y mira hacia nosotros; ¡lo estás haciendo muy bien!»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ánimo respetuoso + ajuste claro de volumen."
+      },
+      {
+        "prompt": "¿Qué gesto acompaña naturalmente una explicación oral sobre cómo crece una planta desde la semilla?",
+        "options": [
+          "Cruzar los brazos rígidos en silencio",
+          "Dar la espalda al salón",
+          "Mostrar con las manos el tamaño pequeño de la semilla y cómo sube el tallo hacia arriba",
+          "Patear la silla"
+        ],
+        "correctIndex": 2,
+        "explanation": "Gestos ilustrativos refuerzan el vocabulario en L2."
+      },
+      {
+        "prompt": "Si no recuerdas una palabra exacta en castellano mientras explicas algo, ¿qué estrategia inteligente funciona?",
+        "options": [
+          "Quedarte callado veinte minutos",
+          "Salir corriendo del aula",
+          "Explicarla con otras palabras sencillas o señalar un dibujo/ejemplo en lugar de rendirte",
+          "Enojarte con el libro"
+        ],
+        "correctIndex": 2,
+        "explanation": "La paráfrasis comunicativa resuelve vacíos léxicos."
+      },
+      {
+        "prompt": "¿Cómo saludas con respeto al ingresar a la biblioteca o tienda del pueblo?",
+        "options": [
+          "Entrando en silencio y tirando cosas",
+          "«Buenos días» (o «Buenas tardes») mirando amablemente y agradeciendo al salir",
+          "Gritando un apodo",
+          "Pidiendo todo sin «por favor»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Normas básicas de cortesía comunitaria."
+      },
+      {
+        "prompt": "Cuando un compañero comete un pequeño error al pronunciar una palabra nueva en castellano, ¿qué debe hacer el grupo?",
+        "options": [
+          "Escuchar con respeto y, si hace falta, ayudar con amabilidad sin burlas",
+          "Imitarlo para reírse en el recreo",
+          "Señalarlo con el dedo",
+          "Interrumpirle con gritos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ambiente seguro multiplica práctica oral."
+      },
+      {
+        "prompt": "Al terminar una breve exposición de tres minutos en clase, ¿qué frase cierra bien?",
+        "options": [
+          "«Muchas gracias por escucharme. ¿Tienen alguna pregunta?»",
+          "«Ya me aburrí, chau»",
+          "Sentarse sin mirar a nadie",
+          "Tirar la tarjeta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cierre cortés invita diálogo."
+      },
+      {
+        "prompt": "¿Por qué hacer pausas cortas entre oraciones ayuda al hablar castellano?",
+        "options": [
+          "Borra las palabras",
+          "Hace el habla confusa",
+          "Cansa más rápido",
+          "Permite pensar la siguiente frase con calma y que el público entienda claro"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ritmo pausado mejora dicción y seguridad."
+      },
+      {
+        "prompt": "¿Qué ventaja tiene practicar pequeñas dramatizaciones de feria, posta o escuela en castellano?",
+        "options": [
+          "Impide aprender a escribir",
+          "No sirve afuera del salón",
+          "Te entrena en situaciones reales de conversación cotidiana con alegría",
+          "Solo repite memoria sin sentido"
+        ],
+        "correctIndex": 2,
+        "explanation": "Juego de rol consolida fluidez funcional."
+      }
+    ]
+  },
+  {
+    "title": "Expresar gustos, acuerdos y razones en castellano",
+    "objective": "Opinar sencillamente («me gusta / prefiero / estoy de acuerdo porque...») en diálogos.",
+    "explanation": "En castellano podemos compartir lo que pensamos y sentimos de manera sencilla dando una razón breve con «porque...». También sabemos expresar acuerdo («Estoy de acuerdo contigo porque...») o desacuerdo respetuoso («Prefiero otra opción porque...»).",
+    "example": "Ejemplo: «Me gusta trabajar en equipo porque aprendemos más rápido y nos ayudamos».",
+    "guidedPractice": "Expresa en voz alta una preferencia sobre juegos o comidas dando tu razón con «porque».",
+    "learned": "Ahora opino y doy razones sencillas en castellano.",
+    "id": "g4.spanishSecond.es.oral.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=103 — Castellano como segunda lengua, Se comunica oralmente en castellano como segunda lengua, cuarto grado: textos orales sencillos, deducción de personajes y lugares, secuencias y cortesía.",
+    "questions": [
+      {
+        "prompt": "¿Cuál respuesta expresa una opinión con razón clara en castellano?",
+        "options": [
+          "«Flores sí porque sí»",
+          "«Prefiero plantar flores nativas porque atraen a los picaflores y alegran el patio»",
+          "«No sé nada nunca»",
+          "«Porque los lunes son azules»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Conecta propuesta con beneficio concreto."
+      },
+      {
+        "prompt": "Tu amiga dice: «Es mejor cuidar los libros entre todos». Si piensas igual, ¿cómo respondes?",
+        "options": [
+          "«Los libros no sirven»",
+          "«No tienes razón» aunque pienses igual",
+          "«Cállate por favor»",
+          "«Estoy de acuerdo contigo, Lucía, porque así duran para otros grados»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Expresa acuerdo y agrega argumento."
+      },
+      {
+        "prompt": "Completa: «No me gusta botar papeles al suelo _____ ensucian nuestra escuela».",
+        "options": [
+          "quién",
+          "pero",
+          "mañana",
+          "porque"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Porque» introduce el motivo."
+      },
+      {
+        "prompt": "¿Cómo expresas un desacuerdo con respeto cuando prefieres otro cuento para leer?",
+        "options": [
+          "«Ese cuento es bonito, pero esta vez prefiero leer la leyenda del río porque aún no la conocemos»",
+          "«Tu cuento es aburridísimo»",
+          "«Nadie lee lo que tú digas»",
+          "Romper la lista"
+        ],
+        "correctIndex": 0,
+        "explanation": "Reconoce lo bueno del otro antes de proponer alternativa."
+      },
+      {
+        "prompt": "Tu compañero pregunta: «¿Qué fruta prefieres llevar para la caminata: plátano o naranja?» Responde completo:",
+        "options": [
+          "«Porque ayer»",
+          "«Camino naranja no»",
+          "«Prefiero llevar naranja porque quita la sed en el camino»",
+          "«Sí a todos»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Oración completa con preferencia + motivo."
+      },
+      {
+        "prompt": "En una conversación en grupo sobre limpiar el salón, ¿qué ayuda a llegar a un acuerdo justo?",
+        "options": [
+          "Gritar hasta ganar",
+          "Escuchar las razones de cada compañero y elegir turnos repartidos entre todos",
+          "Dejar que limpie siempre el mismo niño",
+          "Salirse del salón"
+        ],
+        "correctIndex": 1,
+        "explanation": "Turnos dialogados logran consenso."
+      },
+      {
+        "prompt": "¿Cuál conector sirve para SUMAR una razón más a tu opinión?",
+        "options": [
+          "«Ayer...»",
+          "«Jamás...»",
+          "«Nunca...»",
+          "«Además,...» (o «También,...»)"
+        ],
+        "correctIndex": 3,
+        "explanation": "Agrega argumento adicional."
+      },
+      {
+        "prompt": "«Me encanta aprender en dos lenguas porque puedo conversar con mis abuelos en quechua y leer más libros en castellano». ¿Qué valora esta idea?",
+        "options": [
+          "Que solo sirve un idioma",
+          "Los beneficios reales del bilingüismo en familia y escuela",
+          "Que los libros no sirven",
+          "No habla de idiomas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Afirma orgullo y utilidad bilingüe."
+      },
+      {
+        "prompt": "Cuando un compañero explica su opinión distinta en castellano, ¿qué haces primero?",
+        "options": [
+          "Cambiar de tema a mitad",
+          "Taparle la boca",
+          "Decir «qué tonto»",
+          "Escucharlo hasta el final sin interrumpir"
+        ],
+        "correctIndex": 3,
+        "explanation": "Respeto comunicativo en diálogo."
+      },
+      {
+        "prompt": "¿Qué frase sencilla puedes usar para proponer una mejora al grupo?",
+        "options": [
+          "«¡Hagan todo rápido!»",
+          "«Propongo que... porque así...»",
+          "«No me importa nada»",
+          "«Yo nunca propongo»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Estructura clara propuesta + justificación."
+      }
+    ]
+  },
+  {
+    "title": "Ubicar personajes, lugares y acciones en cuentos",
+    "objective": "Localizar información explícita en cuentos cortos en castellano con apoyo visual.",
+    "explanation": "Al leer cuentos cortos en castellano, las ilustraciones y el título nos orientan antes de empezar. Luego ubicamos datos claros directamente escritos en el texto: quiénes participan (personajes), dónde ocurre la historia (lugar) y qué pasó primero o al final (acciones).",
+    "example": "En «El colibrí valiente llevó gotitas de agua en su pico hasta el bosque quemado», el personaje es el colibrí y la acción es llevar agua.",
+    "guidedPractice": "Lee un cuento ilustrado corto y señala el nombre del personaje principal, el lugar y una acción.",
+    "learned": "Ahora ubico personajes, lugares y acciones al leer cuentos en castellano.",
+    "id": "g4.spanishSecond.es.reading.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=108 — Castellano como segunda lengua, Lee diversos tipos de textos escritos en castellano como segunda lengua, cuarto grado: localización de datos, idea principal e inferencias sencillas en textos ilustrados.",
+    "questions": [
+      {
+        "prompt": "Lee: «Un zorrito curioso encontró una flauta de caña junto al arroyo cristalino. Cuando sopló suave, salió una melodía tan dulce que los pajaritos bajaron a escuchar». ¿Dónde encontró el zorrito la flauta?",
+        "options": [
+          "En una tienda grande",
+          "En la cima nevada",
+          "Dentro de una cocina",
+          "Junto al arroyo cristalino"
+        ],
+        "correctIndex": 3,
+        "explanation": "El texto dice textualmente «junto al arroyo cristalino»."
+      },
+      {
+        "prompt": "En el mismo cuento del zorrito, ¿quiénes bajaron a escuchar la melodía?",
+        "options": [
+          "Los peces",
+          "Dos osos grandes",
+          "Los pajaritos",
+          "Las abejas"
+        ],
+        "correctIndex": 2,
+        "explanation": "Explícito: «los pajaritos bajaron a escuchar»."
+      },
+      {
+        "prompt": "Lee: «Camila y su abuelo subieron al andén verde temprano para cosechar papas rosadas en canastas tejidas». ¿Qué cosecharon?",
+        "options": [
+          "Maíz blanco",
+          "Papas rosadas",
+          "Naranjas dulces",
+          "Frijoles negros"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dice directamente «cosechar papas rosadas»."
+      },
+      {
+        "prompt": "En el cuento de Camila, ¿en qué guardaron las papas?",
+        "options": [
+          "En ollas de barro",
+          "En canastas tejidas",
+          "En cajas de metal",
+          "En bolsas azules"
+        ],
+        "correctIndex": 1,
+        "explanation": "Textual: «en canastas tejidas»."
+      },
+      {
+        "prompt": "¿Para qué sirven los dibujos que acompañan a un cuento corto en castellano?",
+        "options": [
+          "Para hacer el cuento aburrido",
+          "Para ocultar las palabras",
+          "Para ayudar a comprender personajes, escenarios y acciones mientras lees",
+          "No tienen utilidad"
+        ],
+        "correctIndex": 2,
+        "explanation": "El apoyo visual refuerza vocabulario L2."
+      },
+      {
+        "prompt": "«El perro Chaski corrió veloz por el puente de madera para avisar a don Mateo que había llegado el cartero». ¿Por qué corrió Chaski?",
+        "options": [
+          "Porque tenía sueño",
+          "Para avisar que había llegado el cartero",
+          "Porque quería nadar",
+          "Porque perseguía una mariposa"
+        ],
+        "correctIndex": 1,
+        "explanation": "Propósito explícito de la carrera."
+      },
+      {
+        "prompt": "Si un cuento lleva por título «La vizcacha dormilona», ¿qué esperas encontrar en la lectura?",
+        "options": [
+          "Una receta de limonada",
+          "Un relato sobre una vizcacha a la que le gusta mucho dormir",
+          "Un horario de buses",
+          "Nombres de ríos"
+        ],
+        "correctIndex": 1,
+        "explanation": "Título anticipa personaje y rasgo."
+      },
+      {
+        "prompt": "Lee: «Lucía sembró una pepita de durazno junto al muro de piedra. Cada tarde la regaba con agua limpia». ¿Con qué frecuencia regaba la planta?",
+        "options": [
+          "Una vez al año",
+          "Cada tarde",
+          "Nunca",
+          "Solo en invierno"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Cada tarde» indica frecuencia explícita."
+      },
+      {
+        "prompt": "¿Qué palabra nombra un LUGAR en «La fiesta empezó alegremente en la plaza del pueblo»?",
+        "options": [
+          "Alegremente",
+          "La plaza del pueblo",
+          "Empezó",
+          "La fiesta"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Plaza del pueblo» indica el espacio físico."
+      },
+      {
+        "prompt": "Al terminar de leer un cuento corto, ¿cómo compruebas si ubicaste bien los datos?",
+        "options": [
+          "Señalando en el texto dónde está escrito cada nombre, lugar o acción",
+          "Adivinando sin mirar el texto",
+          "Cambiando el final",
+          "Leyendo solo la última palabra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Verificación textual confirma lectura comprensiva."
+      }
+    ]
+  },
+  {
+    "title": "Leer avisos, listas y recetas sencillas",
+    "objective": "Comprender instrucciones, ingredientes y horarios en textos cotidianos en castellano.",
+    "explanation": "En la comunidad leemos muchos textos prácticos en castellano: el horario del puesto de salud, una receta de refresco o ensalada, y avisos escolares. En las recetas ubicamos primero los ingredientes y luego el orden exacto de pasos.",
+    "example": "Receta breve: «Ingredientes: quinua lavada, manzana, canela y agua. 1. Hierve el agua con canela. 2. Agrega manzana y quinua cocida».",
+    "guidedPractice": "Lee un aviso del colegio o receta familiar y responde qué ingredientes o materiales pide.",
+    "learned": "Ahora comprendo recetas, listas y avisos cotidianos en castellano.",
+    "id": "g4.spanishSecond.es.reading.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=108 — Castellano como segunda lengua, Lee diversos tipos de textos escritos en castellano como segunda lengua, cuarto grado: localización de datos, idea principal e inferencias sencillas en textos ilustrados.",
+    "questions": [
+      {
+        "prompt": "Lee este aviso:\n«BIBLIOTECA ESCOLAR — Abierta de lunes a viernes de 8:00 a. m. a 1:00 p. m. — Cuida los libros y lee en silencio».\n¿Qué días abre la biblioteca?",
+        "options": [
+          "Solo sábados y domingos",
+          "De lunes a viernes",
+          "Únicamente los miércoles",
+          "Todos los domingos de noche"
+        ],
+        "correctIndex": 1,
+        "explanation": "Horario textual: «de lunes a viernes»."
+      },
+      {
+        "prompt": "Según el aviso de biblioteca, ¿qué pide hacer adentro?",
+        "options": [
+          "Comer sopa",
+          "Cuidar los libros y leer en silencio",
+          "Correr y gritar",
+          "Escribir en los libros"
+        ],
+        "correctIndex": 1,
+        "explanation": "Normas explícitas del aviso."
+      },
+      {
+        "prompt": "Lee la receta:\n«Ensalada fresca: 2 tomates, 1 palta, 1 limón y sal.\n1. Lava los tomates. 2. Pica el tomate y la palta. 3. Echa gotas de limón y una pizca de sal.»\n¿Cuál es el paso 1?",
+        "options": [
+          "Servir en la mesa",
+          "Picar la palta",
+          "Echar la sal",
+          "Lavar los tomates"
+        ],
+        "correctIndex": 3,
+        "explanation": "Numeral 1: «Lava los tomates»."
+      },
+      {
+        "prompt": "En la receta de ensalada fresca, ¿cuántos ingredientes se usan en total?",
+        "options": [
+          "2 ingredientes",
+          "10 ingredientes",
+          "4 ingredientes (tomates, palta, limón y sal)",
+          "1 ingrediente"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cuatro elementos en la lista inicial."
+      },
+      {
+        "prompt": "¿Qué verbo de acción aparece en el paso 3 de la receta?",
+        "options": [
+          "«Fresca»",
+          "«Tomates»",
+          "«Echa»",
+          "«Palta»"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Echa» indica qué hacer con limón y sal."
+      },
+      {
+        "prompt": "Lee la etiqueta de un frasco: «Miel pura de flores de eucalipto — Contenido: 250 g — Conservar tapado en lugar fresco». ¿Cómo debes guardar el frasco?",
+        "options": [
+          "Tapado en lugar fresco",
+          "Destapado bajo la lluvia",
+          "Al sol todo el día",
+          "En el piso sin tapa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Indicación de conservación textual."
+      },
+      {
+        "prompt": "Lista escolar para Arte: «Traer cartulina amarilla, goma, tijera sin punta y colores». ¿Qué NO está en la lista?",
+        "options": [
+          "Cartulina amarilla",
+          "Goma",
+          "Pintura en aerosol",
+          "Tijera sin punta"
+        ],
+        "correctIndex": 2,
+        "explanation": "Aerosol no figura en la lista."
+      },
+      {
+        "prompt": "Aviso comunal: «Vacunación gratuita para perros y gatos — Domingo 20 en la plaza — De 9:00 a. m. a 12:00 m.» ¿Cuánto cuesta vacunar a tu perro?",
+        "options": [
+          "Veinte soles",
+          "Nada, es gratuita",
+          "Diez soles",
+          "Cincuenta soles"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Gratuita» significa sin costo."
+      },
+      {
+        "prompt": "¿Por qué las recetas ponen la lista de ingredientes ANTES que los pasos?",
+        "options": [
+          "Para reunir todo lo necesario antes de empezar a cocinar",
+          "Por error de impresión",
+          "Para no lavar nada",
+          "Para comer crudo siempre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Organiza preparación previa."
+      },
+      {
+        "prompt": "Si en una lista de pasos falta «1. Pela la naranja» y pasa directo a exprimir con cáscara gruesa, ¿qué ocurre?",
+        "options": [
+          "Sale amargo o difícil porque faltó un paso clave",
+          "Sale el doble de dulce",
+          "Se pela sola",
+          "No importa el orden"
+        ],
+        "correctIndex": 0,
+        "explanation": "El orden instruccional asegura el resultado."
+      }
+    ]
+  },
+  {
+    "title": "Idea principal y palabras nuevas al leer",
+    "objective": "Deducir de qué trata un texto corto e inferir palabras desconocidas por contexto.",
+    "explanation": "Cuando leemos un texto informativo corto en castellano, no necesitamos conocer de memoria cada palabra difícil: las demás palabras de la oración dan pistas de su significado. Luego nos preguntamos «¿Qué es lo más importante que dice este texto?» para encontrar la idea principal.",
+    "example": "Ejemplo: «El rocío humedeció las hojas al amanecer, dejando gotitas brillantes como perlas sin que hubiera llovido». Así entendemos que «rocío» son gotitas matinales sobre las hojas.",
+    "guidedPractice": "Lee un párrafo sobre el agua o un cultivo andino y di en una frase de qué trata y qué significa una palabra nueva.",
+    "learned": "Ahora encuentro la idea principal y deduzco palabras nuevas en castellano.",
+    "id": "g4.spanishSecond.es.reading.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=108 — Castellano como segunda lengua, Lee diversos tipos de textos escritos en castellano como segunda lengua, cuarto grado: localización de datos, idea principal e inferencias sencillas en textos ilustrados.",
+    "questions": [
+      {
+        "prompt": "Lee: «La llama tiene patas con almohadillas suaves que no rompen la tierra ni arrancan de raíz el ichu. Así ayuda a cuidar los pastizales de la puna». ¿Cuál es la idea principal?",
+        "options": [
+          "Ningún animal camina por cerros",
+          "El ichu es de color azul",
+          "Las llamas viven debajo del agua",
+          "Las patas suaves de la llama protegen la tierra y pastizales al pastar"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sintetiza lo central del párrafo."
+      },
+      {
+        "prompt": "Lee: «El sendero estaba tan estrecho que solo cabía una persona a la vez y caminábamos en fila india». ¿Qué significa «estrecho»?",
+        "options": [
+          "Angosto o de poco ancho",
+          "Ancho como una cancha",
+          "Pintado de blanco",
+          "Lleno de agua profunda"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Solo cabía una persona en fila» aclara angosto."
+      },
+      {
+        "prompt": "«Al ver el cielo despejado sin ninguna nube, los niños salieron felices a volar cometas». ¿Qué quiere decir «despejado»?",
+        "options": [
+          "Claro y libre de nubes",
+          "Cubierto de neblina espesa",
+          "Muy oscuro de noche",
+          "Lleno de tormenta"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Sin ninguna nube» define despejado."
+      },
+      {
+        "prompt": "Lee: «Don Luis madruga todos los días: apenas canta el gallo a las cinco de la mañana, ya enciende el fogón para preparar pan caliente». ¿Qué significa «madruga»?",
+        "options": [
+          "Se acuesta a mediodía",
+          "Se levanta muy temprano al amanecer",
+          "Duerme hasta las doce",
+          "Trabaja solo los sábados"
+        ],
+        "correctIndex": 1,
+        "explanation": "Levantarse a las cinco con el gallo aclara madrugar."
+      },
+      {
+        "prompt": "«El biohuerto escolar nos da verduras frescas como rabanito, lechuga y zanahoria; además nos enseña a trabajar en equipo y cuidar la tierra». ¿De qué trata este texto?",
+        "options": [
+          "De cómo reparar bicicletas",
+          "De los beneficios alimenticios y educativos del biohuerto escolar",
+          "De los peces del océano",
+          "De canciones de cuna"
+        ],
+        "correctIndex": 1,
+        "explanation": "Resume el tema y beneficios centrales."
+      },
+      {
+        "prompt": "«El vidrio es un material frágil: si cae al piso de piedra, se quiebra en mil pedazos». ¿Qué significa «frágil»?",
+        "options": [
+          "Que rebota como pelota de goma",
+          "Que se rompe fácilmente",
+          "Que es blando como algodón",
+          "Que pesa mucho más que el hierro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Quebrarse al caer explica fragilidad."
+      },
+      {
+        "prompt": "Si un párrafo describe qué comen, cómo nacen y dónde viven las truchas, ¿qué título resume mejor el tema?",
+        "options": [
+          "«Cómo hacer pan»",
+          "«Mi pelota nueva»",
+          "«Así viven las truchas»",
+          "«Los colores del semáforo»"
+        ],
+        "correctIndex": 2,
+        "explanation": "El título fiel engloba todo el contenido."
+      },
+      {
+        "prompt": "«Cuando el agua del puquio está cristalina, podemos ver claramente las piedritas del fondo». ¿Qué significa «cristalina»?",
+        "options": [
+          "Color negro oscuro",
+          "Llena de barro espeso",
+          "Muy caliente",
+          "Muy limpia y transparente"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ver el fondo muestra transparencia total."
+      },
+      {
+        "prompt": "Para distinguir la idea principal de un detalle pequeño en «Las abejas polinizan manzanas, paltas, zapallos y cuidan así nuestros alimentos», ¿qué es lo más general e importante?",
+        "options": [
+          "Que las abejas cuidan nuestros alimentos mediante la polinización",
+          "Que los zapallos son redondos",
+          "El nombre de una sola flor",
+          "El color de una hoja"
+        ],
+        "correctIndex": 0,
+        "explanation": "Abarca el sentido global de toda la frase."
+      },
+      {
+        "prompt": "¿Cuál es un buen paso cuando encuentras una palabra nueva leyendo en castellano?",
+        "options": [
+          "Saltarte toda la lectura",
+          "Cerrar el libro enseguida",
+          "Releer toda la oración buscando pistas antes de ir al diccionario",
+          "Adivinar cualquier cosa sin leer el contexto"
+        ],
+        "correctIndex": 2,
+        "explanation": "El contexto aclara sentido antes o junto con consulta."
+      }
+    ]
+  },
+  {
+    "title": "Causas y efectos en lecturas cotidianas",
+    "objective": "Reconocer por qué ocurre un hecho y cuál es su resultado en textos cortos en castellano.",
+    "explanation": "En las lecturas sobre nuestra vida en el campo y la ciudad, unos hechos provocan otros. La causa explica por qué pasó («porque...», «debido a...») y el efecto muestra la consecuencia («por eso...», «entonces...»).",
+    "example": "Ejemplo: «Debido a la limpieza del canal entre todos los vecinos, el agua llegó limpia a todas las chacras».",
+    "guidedPractice": "Encuentra dos parejas de causa y efecto en un texto corto sobre el clima o la escuela.",
+    "learned": "Ahora identifico causas y efectos en lecturas escritas en castellano.",
+    "id": "g4.spanishSecond.es.reading.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=108 — Castellano como segunda lengua, Lee diversos tipos de textos escritos en castellano como segunda lengua, cuarto grado: localización de datos, idea principal e inferencias sencillas en textos ilustrados.",
+    "questions": [
+      {
+        "prompt": "Lee: «El salón se mantuvo ordenado y limpio durante la semana porque todos usaron los tachos y guardaron sus útiles». ¿Por qué estuvo limpio el salón?",
+        "options": [
+          "Porque todos usaron los tachos y guardaron sus útiles",
+          "Porque nadie vino a clases",
+          "Porque quitaron todas las sillas",
+          "Porque llovió adentro"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Porque» introduce la causa directa."
+      },
+      {
+        "prompt": "«Como olvidaron regar las flores del jardín durante quince días de sol, las hojas se marchitaron». ¿Cuál fue el EFECTO o consecuencia?",
+        "options": [
+          "Llovió quince días",
+          "Crecieron el doble",
+          "Salieron frutos gigantes",
+          "Las hojas de las flores se marchitaron"
+        ],
+        "correctIndex": 3,
+        "explanation": "Consecuencia de no regar: marchitamiento."
+      },
+      {
+        "prompt": "«La lluvia trajo alegría a los agricultores, pues las semillas recién sembradas recibieron la humedad necesaria para germinar». ¿Qué causó la alegría?",
+        "options": [
+          "Que la lluvia humedeció la tierra ayudando a brotar las semillas",
+          "Que perdieron las semillas",
+          "Que hizo demasiado frío",
+          "Que no hubo siembra"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Pues» explica el motivo de la alegría."
+      },
+      {
+        "prompt": "«El camino tenía mucha neblina; por eso el chofer encendió las luces y manejó despacio». ¿Qué conectó la palabra «por eso»?",
+        "options": [
+          "Un saludo final",
+          "Dos recetas distintas",
+          "Una adivinanza",
+          "La causa (neblina) con su efecto (encender luces y manejar despacio)"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Por eso» señala resultado lógico."
+      },
+      {
+        "prompt": "Si lees: «Al hervir el agua durante unos minutos, se eliminan microbios peligrosos; gracias a ello protegemos el estómago». ¿Cuál es la acción preventiva (causa)?",
+        "options": [
+          "Tener dolor de estómago",
+          "Beber agua sucia",
+          "Hervir el agua durante unos minutos",
+          "Romper la jarra"
+        ],
+        "correctIndex": 2,
+        "explanation": "Hervir el agua causa la protección estomacal."
+      },
+      {
+        "prompt": "«Pedro leyó un poco cada tarde durante el año; en consecuencia, ahora lee cuentos con mucha seguridad». ¿Qué produjo el hábito de lectura diaria?",
+        "options": [
+          "No terminar ninguna página",
+          "Olvidar todas las letras",
+          "Perder sus libros",
+          "Leer cuentos con mucha seguridad"
+        ],
+        "correctIndex": 3,
+        "explanation": "«En consecuencia» anuncia el logro obtenido."
+      },
+      {
+        "prompt": "¿Cuál conector introduce normalmente el EFECTO o resultado?",
+        "options": [
+          "«Por lo tanto...» (o «Por eso...»)",
+          "«Porque...»",
+          "«Ya que...»",
+          "«Debido a que...»"
+        ],
+        "correctIndex": 0,
+        "explanation": "Los últimos tres anuncian causa; «por lo tanto» anuncia consecuencia."
+      },
+      {
+        "prompt": "«Cuando dejamos basura plástica cerca del río, el viento la arrastra al agua y daña a los peces». ¿Cuál es la cadena correcta?",
+        "options": [
+          "Peces saltan → sale viento → desaparece el río",
+          "Basura cerca del río → viento la lleva al agua → daño a los peces",
+          "Agua limpia → más basura",
+          "No existe relación"
+        ],
+        "correctIndex": 1,
+        "explanation": "Orden lógico causal completo."
+      },
+      {
+        "prompt": "«Elena se abrigó con poncho y bufanda antes de salir al amanecer, así que no sintió frío en la caminata». ¿Por qué no sintió frío?",
+        "options": [
+          "Porque se abrigó con poncho y bufanda",
+          "Porque era mediodía caliente",
+          "Porque corrió cinco horas sin ropa",
+          "Porque caminó dentro de casa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Prenda adecuada evita enfriamiento."
+      },
+      {
+        "prompt": "¿Para qué ayuda comprender causas y efectos al leer en castellano?",
+        "options": [
+          "Para borrar los verbos",
+          "Para leer sin entender",
+          "Para entender por qué ocurren las cosas y anticipar consecuencias de nuestras acciones",
+          "Para confundir las fechas"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pensamiento causal fortalece comprensión crítica."
+      }
+    ]
+  },
+  {
+    "title": "Opinar con frases claras sobre lo leído",
+    "objective": "Expresar en castellano tu opinión sobre acciones o mensajes de un texto dando una razón.",
+    "explanation": "Leer también es pensar si estamos de acuerdo con lo que hicieron los personajes o con el consejo de un afiche. En castellano opinamos usando frases útiles como «Pienso que estuvo bien porque...», «Me gustó cuando... porque...» o «No estoy de acuerdo con... porque...».",
+    "example": "Ejemplo: «Pienso que los vecinos hicieron muy bien al reconstruir el puente juntos porque así todos los niños llegan seguros a la escuela».",
+    "guidedPractice": "Lee una acción de un cuento leído hoy y escribe una oración de opinión usando «Pienso que... porque...».",
+    "learned": "Ahora opino con claridad y respeto sobre lo que leo en castellano.",
+    "id": "g4.spanishSecond.es.reading.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=108 — Castellano como segunda lengua, Lee diversos tipos de textos escritos en castellano como segunda lengua, cuarto grado: localización de datos, idea principal e inferencias sencillas en textos ilustrados.",
+    "questions": [
+      {
+        "prompt": "En una lectura, una niña devuelve un monedero olvidado en la tienda del mercado. ¿Cuál opinión está bien fundamentada en castellano?",
+        "options": [
+          "«Pienso que actuó muy bien porque fue honesta y evitó preocupación a quien lo perdió»",
+          "«Sí, tienda»",
+          "«No sé por qué»",
+          "«Porque los lunes hay mercado»"
+        ],
+        "correctIndex": 0,
+        "explanation": "Expresa valoración clara + motivo ético."
+      },
+      {
+        "prompt": "Completa la oración de opinión: «_____ estuvo mal que el zorro engañara a su amigo _____ rompió la confianza».",
+        "options": [
+          "Pienso que / porque",
+          "Tal vez / mañana",
+          "Hola / gracias",
+          "Primero / ayer"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Pienso que... porque...» estructura opinión + razón."
+      },
+      {
+        "prompt": "Un afiche dice: «Cuida las plantas del parque: son aire puro y sombra para todos». ¿Qué opinas con criterio?",
+        "options": [
+          "«Las plantas nunca crecen»",
+          "«Estoy de acuerdo porque las plantas refrescan la plaza y cuidan la salud del pueblo»",
+          "«Es mejor arrancar flores»",
+          "«No entiendo qué es aire»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Apoya el mensaje con argumento real."
+      },
+      {
+        "prompt": "Si un personaje del cuento decide esconder la comida para él solo mientras sus amigos tienen hambre, ¿qué opinas?",
+        "options": [
+          "«No pasó nada»",
+          "«Hizo genial siendo egoísta»",
+          "«No estoy de acuerdo porque compartir nos ayuda a cuidarnos entre todos»",
+          "«Siempre hay que esconder panes»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Critica el egoísmo defendiendo solidaridad."
+      },
+      {
+        "prompt": "¿Cuál frase expresa respeto cuando opinas distinto a un compañero sobre un relato?",
+        "options": [
+          "«Mi respuesta gana sola»",
+          "«Estás totalmente mal y no sabes»",
+          "«No hables más»",
+          "«Respeto tu opinión, pero yo pienso diferente porque...»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Discrepancia respetuosa con argumento."
+      },
+      {
+        "prompt": "Al recomendar un libro bilingüe quechua-castellano a un amigo, ¿qué razón sencilla convence mejor?",
+        "options": [
+          "«Tiene muchas hojas»",
+          "«Te lo recomiendo porque tiene dibujos claros, lindas historias y palabras en ambos idiomas»",
+          "«Es pesado para cargar»",
+          "«No tiene título»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Destaca cualidades útiles reales."
+      },
+      {
+        "prompt": "¿Qué falta en «Me gustó mucho la historia porque estuvo bonita» para mejorar en cuarto grado?",
+        "options": [
+          "Quitar las mayúsculas",
+          "Explicar qué parte o enseñanza específica te gustó (por ejemplo, «porque ayudaron al río»)",
+          "Agregar diez signos «¡»",
+          "Cambiar el nombre del autor"
+        ],
+        "correctIndex": 1,
+        "explanation": "Especificar el porqué enriquece la opinión."
+      },
+      {
+        "prompt": "Si lees una noticia falsa que dice «Tomar gaseosa reemplaza al agua limpia y sana los huesos», ¿qué haces?",
+        "options": [
+          "La crees sin preguntar",
+          "Opinas con razones científicas que es falso, pues el agua limpia hidrata mejor y las gaseosas tienen exceso de azúcar",
+          "Dejas de beber agua",
+          "La copias como verdad"
+        ],
+        "correctIndex": 1,
+        "explanation": "Evaluación crítica contrastada con conocimiento sano."
+      },
+      {
+        "prompt": "«El cuento enseña que escuchar a los abuelos nos ayuda a cuidar mejor el agua». ¿Estás frente a una:",
+        "options": [
+          "Idea reflexiva / enseñanza que puedes valorar y aplicar",
+          "Suma aritmética",
+          "Lista de compras",
+          "Tabla de horarios"
+        ],
+        "correctIndex": 0,
+        "explanation": "Identifica mensaje formativo."
+      },
+      {
+        "prompt": "¿Qué demuestra que opinar en castellano está mejorando tu aprendizaje?",
+        "options": [
+          "Que repites solo una palabra ajena sin pensar",
+          "Que puedes expresar con palabras propias qué piensas y dar una razón comprensible",
+          "Que no lees nada",
+          "Que evitas conversar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Autonomía expresiva con sentido."
+      }
+    ]
+  },
+  {
+    "title": "Escribir avisos, saludos y datos personales",
+    "objective": "Redactar saludos, notas cortas y avisos claros en castellano para situaciones cotidianas.",
+    "explanation": "Escribir textos breves y funcionales en castellano nos sirve mucho en la vida diaria: dejar una nota en casa, llenar nuestros datos en la escuela o escribir un aviso comunal con título, fecha, hora y lugar.",
+    "example": "Aviso breve: «REUNIÓN DE PADRES — Sábado 10 de mayo a las 4:00 p. m. en el patio escolar — ¡Los esperamos!»",
+    "guidedPractice": "Redacta una nota breve de dos oraciones avisando a tu mamá dónde estás y a qué hora vuelves.",
+    "learned": "Ahora escribo notas, saludos y avisos funcionales claros en castellano.",
+    "id": "g4.spanishSecond.es.writing.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=113 — Castellano como segunda lengua, Escribe diversos tipos de textos en castellano como segunda lengua, cuarto grado: textos cotidianos, concordancia, conectores simples, mayúsculas y punto.",
+    "questions": [
+      {
+        "prompt": "Quieres dejar una nota breve en casa avisando que fuiste a estudiar a casa de tu primo. ¿Cuál nota es más clara?",
+        "options": [
+          "«Cinco tarde primo»",
+          "«Fui allí ya vengo»",
+          "«Mamá, fui a hacer la tarea con mi primo Mateo. Regreso a las cinco de la tarde. Un abrazo, Ana.»",
+          "«Hola chau»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Indica quién, dónde, para qué y cuándo vuelve."
+      },
+      {
+        "prompt": "Al llenar una ficha escolar en castellano, ¿qué dato va en «Apellidos y nombres»?",
+        "options": [
+          "Tu(s) apellido(s) y nombre completo con mayúsculas iniciales",
+          "Tu fruta favorita",
+          "El clima del día",
+          "Un número de página"
+        ],
+        "correctIndex": 0,
+        "explanation": "Identificación personal completa."
+      },
+      {
+        "prompt": "En un aviso para limpiar la plaza: «LIMPIEZA COMUNAL — Este domingo — Traer escoba». ¿Qué dos datos faltan para que todos puedan llegar a tiempo?",
+        "options": [
+          "La receta del desayuno",
+          "El color de la escoba",
+          "La hora exacta y el lugar de encuentro",
+          "El nombre de las nubes"
+        ],
+        "correctIndex": 2,
+        "explanation": "Todo aviso necesita qué, cuándo (fecha y hora) y dónde."
+      },
+      {
+        "prompt": "¿Cuál saludo escrito es correcto para empezar una tarjeta o carta a tu tía?",
+        "options": [
+          "«Atentamente adiós»",
+          "«Oye tía»",
+          "«Tía, comida»",
+          "«Querida tía Rosa:»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Saludo afectuoso apropiado con coma o dos puntos."
+      },
+      {
+        "prompt": "¿Para qué sirve poner un TÍTULO grande en un aviso escolar?",
+        "options": [
+          "Para ocupar toda la hoja sin mensaje",
+          "Para tapar la fecha",
+          "Para que quien pase sepa rápidamente de qué trata el anuncio",
+          "No sirve el título"
+        ],
+        "correctIndex": 2,
+        "explanation": "El título llama la atención y resume el evento."
+      },
+      {
+        "prompt": "Escribe correctamente la despedida de una carta a tu profesora:",
+        "options": [
+          "«Con respeto, su estudiante Luis.»",
+          "«Me voy rápido, chau.»",
+          "«Sin saludo ni firma.»",
+          "«Pásame la nota.»"
+        ],
+        "correctIndex": 0,
+        "explanation": "Despedida cortés acorde al vínculo escolar."
+      },
+      {
+        "prompt": "En «Cusco, 18 de octubre de 2026», ¿qué parte de la carta estás escribiendo?",
+        "options": [
+          "La firma",
+          "El lugar y la fecha",
+          "El cuerpo",
+          "La lista de compras"
+        ],
+        "correctIndex": 1,
+        "explanation": "Encabezado estándar de carta."
+      },
+      {
+        "prompt": "¿Qué falta en esta nota rápida: «_____ profesor, mañana llevaré mis colores. Gracias, Rosa»?",
+        "options": [
+          "Un dibujo de fútbol",
+          "Tres signos de resta",
+          "El saludo inicial como «Buenos días,» o «Estimado»",
+          "Nada en absoluto"
+        ],
+        "correctIndex": 2,
+        "explanation": "Abrir saludando cuida la cortesía escrita."
+      },
+      {
+        "prompt": "Si invitas a familias de tu comunidad a la feria escolar, ¿en qué idioma o idiomas conviene escribir el afiche si todos hablan quechua y castellano?",
+        "options": [
+          "Solo con siglas secretas",
+          "En un idioma que nadie entiende",
+          "Sin ninguna palabra",
+          "En castellano y quechua juntos para que todas las familias y abuelos comprendan y se sientan incluidos"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cartelería bilingüe fortalece inclusión real."
+      },
+      {
+        "prompt": "¿Por qué conviene releer un aviso corto antes de pegarlo en la pared?",
+        "options": [
+          "Para quitar el lugar",
+          "Para borrar la hora",
+          "Para doblarlo sin leer",
+          "Para verificar que tenga fecha, hora, lugar y ningún error de ortografía"
+        ],
+        "correctIndex": 3,
+        "explanation": "Asegura información completa y clara."
+      }
+    ]
+  },
+  {
+    "title": "Concordancia de género y número al escribir",
+    "objective": "Asegurar que artículos, sustantivos y adjetivos concuerden bien en género y número.",
+    "explanation": "Al escribir en castellano, las palabras compañeras deben «ponerse de acuerdo» (concordar) en género (masculino el/un/bueno o femenino la/una/buena) y en número (singular uno o plural varios con -s / -es). Decimos «las flores amarillas» y «los libros nuevos», no «las flores amarillo».",
+    "example": "Correcto: «La montaña alta», «Unos perros fieles». Incorrecto: «La montaña alto», «Unos perro fiel».",
+    "guidedPractice": "Corrige tres frases cuidando que artículo, sustantivo y adjetivo vayan juntos en género y número.",
+    "learned": "Ahora aplico correctamente concordancia de género y número en castellano.",
+    "id": "g4.spanishSecond.es.writing.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=113 — Castellano como segunda lengua, Escribe diversos tipos de textos en castellano como segunda lengua, cuarto grado: textos cotidianos, concordancia, conectores simples, mayúsculas y punto.",
+    "questions": [
+      {
+        "prompt": "Elige la frase que concuerda bien en género y número:",
+        "options": [
+          "Las papas nativas son deliciosas.",
+          "Los papas nativas son delicioso.",
+          "La papas nativas son deliciosas.",
+          "Las papa nativa es deliciosos."
+        ],
+        "correctIndex": 0,
+        "explanation": "Femenino plural en artículo, sustantivo, adjetivo y verbo plural."
+      },
+      {
+        "prompt": "Completa correctamente: «Compramos _____ manzanas _____ en la feria dominical».",
+        "options": [
+          "una / dulces",
+          "unos / dulce",
+          "unas / dulces",
+          "un / dulce"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Manzanas» es femenino plural → «unas ... dulces»."
+      },
+      {
+        "prompt": "Corrige el error en: «El niño alegre trajeron dos cuaderno nuevo».",
+        "options": [
+          "«Los niños alegres trajeron dos cuadernos nuevos» (o «El niño alegre trajo un cuaderno nuevo»)",
+          "«Las niño alegre trajeron cuaderno»",
+          "«El niños alegres trajo»",
+          "Dejar igual sin cambiar nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Verbo y sustantivo/adjetivo deben concordar."
+      },
+      {
+        "prompt": "¿Cuál grupo de palabras concuerda correctamente en masculino singular?",
+        "options": [
+          "Un puente larga y seguros",
+          "La puente largo y segura",
+          "Los puente largos y seguro",
+          "El puente largo y seguro"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Puente» es masculino singular → el puente largo y seguro."
+      },
+      {
+        "prompt": "¿Qué plural es correcto para «el lápiz azul»?",
+        "options": [
+          "Los lápiz azules",
+          "Los lápices azules",
+          "Las lápices azules",
+          "El lápices azul"
+        ],
+        "correctIndex": 1,
+        "explanation": "Palabras terminadas en -z forman plural en -ces (lápices)."
+      },
+      {
+        "prompt": "Completa: «Nuestras manos _____ ayudan a sembrar _____ semillas sanas».",
+        "options": [
+          "limpias / estas",
+          "limpio / este",
+          "limpias / estos",
+          "limpios / esta"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Manos» (fem. pl.) + «semillas» (fem. pl.)."
+      },
+      {
+        "prompt": "Ojo con palabras trampa: se dice «EL agua limpia» (en singular por sonido) y en plural se dice:",
+        "options": [
+          "«LA agua limpio»",
+          "«LOS aguas limpios»",
+          "«EL aguas limpia»",
+          "«LAS aguas limpias»"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Agua» es sustantivo femenino: el agua / las aguas limpias."
+      },
+      {
+        "prompt": "¿Cuál oración tiene error de concordancia entre sujeto y verbo?",
+        "options": [
+          "«Las niñas caminó alegre hacia el patio»",
+          "«Las niñas caminaron alegres hacia el patio»",
+          "«Mi hermana teje una bufanda roja»",
+          "«Nosotros cantamos en clase»"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sujeto plural «Las niñas» pide verbo plural «caminaron» y «alegres»."
+      },
+      {
+        "prompt": "Completa correctamente: «Había _____ flores _____ junto al río».",
+        "options": [
+          "muchas / blancas",
+          "mucho / blanco",
+          "muchos / blanca",
+          "mucha / blancos"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Flores» es femenino plural → muchas flores blancas."
+      },
+      {
+        "prompt": "¿Por qué cuidar la concordancia hace más claro tu texto en castellano?",
+        "options": [
+          "Porque quita los verbos",
+          "Porque cambia los significados al azar",
+          "Porque las palabras encajan naturalmente sin confundir si hablas de uno o varios ni de masculino o femenino",
+          "No influye al leer"
+        ],
+        "correctIndex": 2,
+        "explanation": "Da naturalidad gramatical y precisión."
+      }
+    ]
+  },
+  {
+    "title": "Unir oraciones con conectores sencillos",
+    "objective": "Enlazar ideas en castellano usando «y», «primero», «luego», «además», «pero» y «porque».",
+    "explanation": "Para que nuestras ideas escritas en castellano no suenen cortadas como telegramas, las unimos con conectores sencillos: «primero, luego, finalmente» (orden), «además, también» (sumar), «pero» (oposición) y «porque» (motivo o causa).",
+    "example": "Ejemplo: «Fuimos al biohuerto porque tocaba regar; además, cosechamos lechugas frescas».",
+    "guidedPractice": "Une dos oraciones sueltas sobre tu escuela usando «además», «pero» y «porque».",
+    "learned": "Ahora enlazo oraciones claras en castellano usando conectores apropiados.",
+    "id": "g4.spanishSecond.es.writing.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=113 — Castellano como segunda lengua, Escribe diversos tipos de textos en castellano como segunda lengua, cuarto grado: textos cotidianos, concordancia, conectores simples, mayúsculas y punto.",
+    "questions": [
+      {
+        "prompt": "Une con contraste: «Quise jugar en la cancha. Empezó a llover fuerte». ¿Cómo queda mejor?",
+        "options": [
+          "«Empezó a llover pero jugué ayer mañana»",
+          "«Quise jugar en la cancha porque quiero lluvia nunca»",
+          "«Quise jugar en la cancha, pero empezó a llover fuerte»",
+          "«Quise jugar además empezó fuerte»"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Pero» contrasta el deseo con la lluvia."
+      },
+      {
+        "prompt": "Completa con motivo: «Llevamos gorro y agua limpia _____ haremos una caminata larga bajo el sol».",
+        "options": [
+          "finalmente",
+          "pero",
+          "porque",
+          "primero"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Porque» explica la razón de llevar gorro y agua."
+      },
+      {
+        "prompt": "Completa con adición: «En el huerto sembramos cebollas y zanahorias; _____, cuidamos flores para las abejas».",
+        "options": [
+          "pero nunca",
+          "además",
+          "antes que ayer",
+          "sino"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Además» suma otra acción en el huerto."
+      },
+      {
+        "prompt": "«_____ preparamos la tierra con abono; luego hacemos los surcos; finalmente colocamos las semillas». ¿Qué conector abre?",
+        "options": [
+          "Sin embargo",
+          "Porque",
+          "Primero",
+          "Además nunca"
+        ],
+        "correctIndex": 2,
+        "explanation": "Inicia el orden de pasos."
+      },
+      {
+        "prompt": "¿Cuál versión evita repetir «y... y... y...» tantas veces?",
+        "options": [
+          "«Visitamos vimos dibujamos»",
+          "«Visitamos y vimos y dibujamos y caminamos y reímos»",
+          "«Visitamos la laguna, vimos patos silvestres y además dibujamos el paisaje»",
+          "«Y visitamos y vimos»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Combina coma enumerativa y «y además» con fluidez."
+      },
+      {
+        "prompt": "Completa: «Mateo habló en voz baja, _____ todos escucharon con atención por el silencio del salón».",
+        "options": [
+          "primero",
+          "porque no",
+          "sin embargo (o «pero»)",
+          "también nunca"
+        ],
+        "correctIndex": 2,
+        "explanation": "Contrasta voz baja con escucha lograda."
+      },
+      {
+        "prompt": "¿Qué función cumple «por eso» en «El viento soplaba fuerte; por eso volamos cometas»?",
+        "options": [
+          "Cerrar una carta",
+          "Indicar una pregunta",
+          "Nombrar un animal",
+          "Presentar la consecuencia o resultado"
+        ],
+        "correctIndex": 3,
+        "explanation": "Efecto derivado del viento fuerte."
+      },
+      {
+        "prompt": "Lee: «Me gusta el pan de quinua _____ es nutritivo y suave». ¿Qué palabra encaja?",
+        "options": [
+          "después",
+          "pero",
+          "finalmente",
+          "porque"
+        ],
+        "correctIndex": 3,
+        "explanation": "Da la razón del gusto."
+      },
+      {
+        "prompt": "¿Cómo mejoras: «Tengo un perro. Mi perro es juguetón. Mi perro cuida el corral»?",
+        "options": [
+          "Dejar exactamente igual",
+          "«Tengo perro. Perro juguetón. Perro corral»",
+          "«Perro cuida pero tengo»",
+          "«Tengo un perro juguetón que además cuida el corral»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Evita repetición uniendo atributos."
+      },
+      {
+        "prompt": "¿Por qué conviene usar conectores variados al escribir en segunda lengua?",
+        "options": [
+          "Sirven solo para alargar palabras",
+          "Conectan causas, tiempos y contrastes haciendo claro y agradable todo lo que explicas",
+          "Reemplazan al punto",
+          "No tienen sentido"
+        ],
+        "correctIndex": 1,
+        "explanation": "Construyen coherencia discursiva."
+      }
+    ]
+  },
+  {
+    "title": "Mayúsculas, punto final y signos de pregunta",
+    "objective": "Usar mayúscula inicial y en nombres propios, punto al cerrar y signos «¿?» completos.",
+    "explanation": "Al escribir en castellano cuidamos cuatro reglas muy fáciles: 1. Toda oración empieza con mayúscula. 2. Los nombres de personas, comunidades, ríos y escuelas llevan mayúscula inicial (Rosa, Cusco, Vilcanota). 3. Cada oración termina con punto (.) o signo de cierre. 4. Las preguntas siempre abren con «¿» y cierran con «?».",
+    "example": "Correcto: «¿Fuiste con Ana al río Vilcanota? Sí, fuimos el sábado.»",
+    "guidedPractice": "Corrige cuatro faltas de mayúsculas o signos en una nota breve escrita en castellano.",
+    "learned": "Ahora aplico mayúsculas, punto final y signos «¿?» completos en castellano.",
+    "id": "g4.spanishSecond.es.writing.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=113 — Castellano como segunda lengua, Escribe diversos tipos de textos en castellano como segunda lengua, cuarto grado: textos cotidianos, concordancia, conectores simples, mayúsculas y punto.",
+    "questions": [
+      {
+        "prompt": "¿Cuál oración está correctamente escrita con mayúsculas y signos?",
+        "options": [
+          "¿cuál se llama tu amigo de abancay.",
+          "como se llama tu amigo abancay?",
+          "¿Cómo se llama tu amigo de Abancay?",
+          "Cómo se llama de tu amigo Abancay!"
+        ],
+        "correctIndex": 2,
+        "explanation": "Apertura y cierre «¿?», mayúscula inicial y nombre propio «Abancay»."
+      },
+      {
+        "prompt": "Encuentra los tres nombres propios que SIEMPRE deben empezar con mayúscula:",
+        "options": [
+          "cuaderno, agua, montaña",
+          "Mateo, Huancayo, Perú",
+          "lunes, viento, azul",
+          "pan, silla, árbol"
+        ],
+        "correctIndex": 1,
+        "explanation": "Personas, ciudades y países son nombres propios."
+      },
+      {
+        "prompt": "¿Qué signo falta en «¡Qué alegre estuvo la cosecha de papa»?",
+        "options": [
+          "Un signo de interrogación",
+          "El signo de exclamación de cierre «!» al final",
+          "Dos puntos",
+          "Nada falta"
+        ],
+        "correctIndex": 1,
+        "explanation": "Toda exclamación que abre con «¡» cierra con «!»."
+      },
+      {
+        "prompt": "¿Qué cambio corrige completamente «ayer fui con pedro a la escuela»?",
+        "options": [
+          "Dejar todo en minúsculas con coma al final",
+          "Poner mayúscula únicamente en «Escuela» y quitar «fui»",
+          "Empezar «Ayer» y «Pedro» con mayúscula y poner punto final",
+          "Cambiar el orden por «escuela la a Pedro fui ayer»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Toda oración inicia con mayúscula, todo nombre propio lleva mayúscula y cierra con punto."
+      },
+      {
+        "prompt": "¿Por qué después de un punto seguido la siguiente palabra empieza con mayúscula?",
+        "options": [
+          "Nunca se pone mayúscula ahí",
+          "Porque todas las palabras llevan mayúscula",
+          "Solo si es un color",
+          "Porque comienza una nueva oración completa"
+        ],
+        "correctIndex": 3,
+        "explanation": "Regla fija ortográfica después de punto."
+      },
+      {
+        "prompt": "«¿Trajiste agua, pan, queso y fruta?» Aquí se usaron bien los signos de:",
+        "options": [
+          "Multiplicación",
+          "Solo exclamación",
+          "Interrogación completos («¿?»), coma enumerativa y mayúscula inicial",
+          "Ningún signo"
+        ],
+        "correctIndex": 2,
+        "explanation": "Combina apertura/cierre correcto y lista."
+      },
+      {
+        "prompt": "¿Qué error tiene «¿Cuándo iremos a sembrar.»?",
+        "options": [
+          "No tiene verbos",
+          "Sobra «a»",
+          "«Cuándo» empieza en minúscula",
+          "Termina con punto en lugar de signo de interrogación de cierre «?»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Las preguntas cierran con «?», no con punto."
+      },
+      {
+        "prompt": "Los días de la semana y meses en castellano (lunes, martes, mayo, junio) dentro de una oración se escriben normalmente:",
+        "options": [
+          "Sin vocales",
+          "Siempre todo en mayúsculas",
+          "Con signos de pregunta",
+          "En minúscula (solo con mayúscula si inician la oración)"
+        ],
+        "correctIndex": 3,
+        "explanation": "Regla ortográfica del español (a diferencia del inglés)."
+      },
+      {
+        "prompt": "Elige el diálogo breve bien puntuado:",
+        "options": [
+          "buenos días rosa vamos a la biblioteca? sí vamos juntas!",
+          "—Buenos días, Rosa. ¿Vamos a la biblioteca? —¡Sí, vamos juntas!",
+          "—Buenos días, Rosa ¿Vamos a la biblioteca.",
+          "Buenos, días Rosa! Vamos?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Guion, comas, «¿?» y «¡!» correctos."
+      },
+      {
+        "prompt": "¿Cómo revisas rápidamente mayúsculas y puntos antes de entregar tu cuaderno?",
+        "options": [
+          "Borras todos los puntos",
+          "Miras solo los dibujos",
+          "Cuentas cuántas líneas hay",
+          "Señalas con el dedo el inicio y final de cada oración y revisas nombres de personas y lugares"
+        ],
+        "correctIndex": 3,
+        "explanation": "Revisión focalizada detecta fallos al instante."
+      }
+    ]
+  },
+  {
+    "title": "Escribir y revisar un texto breve desde una lectura",
+    "objective": "Redactar una descripción o nota de 4–5 oraciones basada en una lectura y corregir su borrador.",
+    "explanation": "En cuarto grado escribimos textos cotidianos en castellano usando una fuente de información (una lectura, ficha o entrevista). Primero leemos el dato clave; luego escribimos 4 a 5 oraciones ordenadas con conectores; por último revisamos concordancia, mayúsculas, puntos y tildes básicas.",
+    "example": "Fuente: «El cóndor vive en los Andes y ayuda a mantener limpios los campos». Texto propio: «El cóndor es un ave grande de los Andes. Tiene plumas negras con collar blanco. Además, ayuda a limpiar el ambiente. ¡Debemos cuidarlo mucho!»",
+    "guidedPractice": "Lee una ficha corta sobre un árbol o ave local y redacta 4 oraciones propias; luego revísalas con un compañero.",
+    "learned": "Ahora redacto y reviso textos breves en castellano apoyándome en una fuente.",
+    "id": "g4.spanishSecond.es.writing.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=113 — Castellano como segunda lengua, Escribe diversos tipos de textos en castellano como segunda lengua, cuarto grado: textos cotidianos, concordancia, conectores simples, mayúsculas y punto.",
+    "questions": [
+      {
+        "prompt": "Tienes esta ficha informativa: «La quinua crece en zonas altas de la sierra. Puede tener granos blancos, rojos o negros. Aporta energía y proteínas». ¿Qué opción resume un texto propio fiel sin copiar todo igual?",
+        "options": [
+          "«Copia de internet sin leer»",
+          "«La quinua es un pez azul del mar»",
+          "«La quinua es un grano andino muy nutritivo de colores blanco, rojo o negro. Crece en lo alto de la sierra y da fuerza para estudiar. ¡Es deliciosa!»",
+          "«Me gusta el fútbol ayer»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Usa fielmente la fuente con palabras propias y orden."
+      },
+      {
+        "prompt": "Lee este borrador breve:\n«el gato de mi tía es blanco y dormilón. siempre duerme sobre la frazada roja. además le gusta jugar con lanas»\n¿Qué correcciones necesita?",
+        "options": [
+          "Mayúscula inicial en «El», «Siempre», «Además» (con coma detrás) y punto final después de «lanas»",
+          "Cambiar «gato» por «cóndor»",
+          "Borrar todas las palabras",
+          "Quitar «blanca»"
+        ],
+        "correctIndex": 0,
+        "explanation": "Falta mayúscula tras puntos y puntuación final."
+      },
+      {
+        "prompt": "Revisa la concordancia en el borrador: «Las montañas altas tiene nieve blanca en sus cumbre».",
+        "options": [
+          "«Las montañas altas tienen nieve blanca en sus cumbres»",
+          "«La montañas altas tiene nieves blanco»",
+          "«Las montaña alta tienen»",
+          "Está perfecta sin cambios"
+        ],
+        "correctIndex": 0,
+        "explanation": "Verbo plural «tienen» y sustantivo plural «cumbres»."
+      },
+      {
+        "prompt": "¿Para qué sirve apoyar tu escrito en una fuente informativa (ficha o entrevista) en vez de inventar datos?",
+        "options": [
+          "Para escribir palabras inventadas",
+          "Para no pensar nada",
+          "Para cambiar las cifras reales",
+          "Para dar información verdadera y precisa además de tu opinión"
+        ],
+        "correctIndex": 3,
+        "explanation": "Fuentes confiables respaldan textos informativos."
+      },
+      {
+        "prompt": "Si tu texto tiene cuatro oraciones seguidas sin ningún conector («El árbol da sombra. Da frutos. Cuida el suelo. Limpia el aire»), ¿cómo suena mejor?",
+        "options": [
+          "«El árbol da. El árbol cuida. El árbol da»",
+          "«Árbol sombra frutos suelo aire»",
+          "«El árbol da sombra fresca y ricos frutos; además, cuida el suelo y limpia nuestro aire»",
+          "Quitar todos los verbos"
+        ],
+        "correctIndex": 2,
+        "explanation": "Enlazar ideas da fluidez y ritmo natural."
+      },
+      {
+        "prompt": "¿Cuál palabra necesita tilde obligatoria en «El colibri volo rapido hasta el arbol del jardin»?",
+        "options": [
+          "Ninguna lleva tilde",
+          "colibrí, voló, rápido, árbol y jardín",
+          "Solo «hasta» y «del»",
+          "Solo «el»"
+        ],
+        "correctIndex": 1,
+        "explanation": "Agudas en vocal/n (colibrí, voló, jardín), esdrújula (rápido) y grave en l (árbol)."
+      },
+      {
+        "prompt": "En la revisión final de una nota o texto breve de cinco oraciones, ¿qué revisamos primero?",
+        "options": [
+          "Si tiene el borde dorado",
+          "Si se entiende claramente la idea central y sigue el tema sin mezclarlo con otro",
+          "Cuántos lápices usaste",
+          "Si escribiste el nombre del vecino al revés"
+        ],
+        "correctIndex": 1,
+        "explanation": "Coherencia global precede detalles finales."
+      },
+      {
+        "prompt": "¿Por qué escribir un primer borrador y corregirlo mejora tanto tu castellano?",
+        "options": [
+          "Porque prohíbe usar ideas propias",
+          "Porque borrador significa no terminar",
+          "Porque solo sirve repetir de memoria",
+          "Porque nadie escribe perfecto de golpe: revisar enseña ortografía, concordancia y claridad real"
+        ],
+        "correctIndex": 3,
+        "explanation": "La escritura es un proceso recursivo de mejora."
+      },
+      {
+        "prompt": "Lee: «Querida comunidad: Cuidemos el agua limpia de nuestro río. No botemos plásticos porque dañan a los peces y las chacras. ¡Juntos protegemos la vida!». ¿Qué logra este texto breve?",
+        "options": [
+          "Mezcla cinco historias sin sentido",
+          "No tiene tema ni propósito",
+          "Está lleno de insultos",
+          "Comunica mensaje claro, da una razón causal («porque...») y cierra con llamado alegre"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cumple propósito apelativo claro y bien puntuado."
+      },
+      {
+        "prompt": "¿Qué muestra que ya logras comunicarte bien por escrito en castellano como segunda lengua?",
+        "options": [
+          "Planificas brevemente, escribes oraciones concordantes conectadas con sentido y revisas mayúsculas y puntos antes de compartir",
+          "Copias palabras largas sin entenderlas",
+          "Escribes sin signos ni separación",
+          "Evitas escribir oraciones completas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Integra planificación, cohesión, gramática y revisión."
+      }
+    ]
+  }
+]

@@ -2,6 +2,7 @@
 
 **Estado:** propuesta acordada; todavía no es una descripción de funciones implementadas.  
 **Contexto:** hackathon DevFest Lima, tracks *IA para Impacto Social* e *IA Local e Inteligencia Edge*.
+**Fase 3 aprobada:** [FASE3_MALLA_RUTA_ACUERDOS.md](FASE3_MALLA_RUTA_ACUERDOS.md) concreta el currículo y la Ruta; [ESTADO_IMPLEMENTACION.md](ESTADO_IMPLEMENTACION.md) registra qué está realmente implementado.
 
 ## Acuerdo de desarrollo y comprobación (12/12/2026)
 
@@ -15,8 +16,8 @@
 - WasiTutor será una aplicación **Flutter para Android**. Kotlin se usará únicamente como puente hacia la inferencia local de Google AI Edge.
 - La app debe funcionar **sin internet** después de instalarla y transferir el modelo una vez desde la laptop al teléfono por USB. Las actualizaciones por Wi-Fi serán opcionales.
 - Se conservarán el diseño, la navegación y las funciones de la app Android actual. El código fuente existente será la referencia funcional principal; Stitch servirá de referencia visual complementaria.
-- La estructura curricular abarcará **1.º a 6.º de primaria**. La creación y validación de contenidos empezará por **1.º**, con las nueve áreas del programa curricular aplicables según el contexto lingüístico.
-- Las paradas de la Ruta mostrarán la **competencia u objetivo de aprendizaje**, no una semana ni solamente un nivel de dificultad. Su cantidad podrá variar por grado y área.
+- La fase 3 prioriza **1.º y 6.º de primaria** como grados jugables; 2.º a 5.º se mostrarán «en preparación». El alcance detallado y la distribución aprobada están en [FASE3_MALLA_RUTA_ACUERDOS.md](FASE3_MALLA_RUTA_ACUERDOS.md).
+- La Ruta se organiza por **grado → curso → competencia → clase → preguntas**, sin prerrequisitos entre clases. Las clases mostrarán un objetivo de aprendizaje, no una semana.
 - El quechua sureño de Cusco debe estar presente en la interfaz, las actividades y el Tutor por texto. Los textos y audios se revisarán con una persona hablante de esa variante.
 - La voz en quechua, tanto entrada como salida, es una función objetivo. Se mostrará como operativa en la demo solo después de comprobarla offline en el teléfono real.
 - Se compararán **Gemma 3 y Gemma 4 en el teléfono de la demo** antes de elegir el modelo.
@@ -46,23 +47,16 @@ Los perfiles pedirán únicamente el nombre del niño. La app conservará por se
 
 ## 3. Malla curricular y Ruta
 
-Tomar como marco el [Currículo Nacional de la Educación Básica](https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=163) y el [Programa Curricular de Educación Primaria](https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf). La malla contemplará:
+Tomar como marco el [Currículo Nacional de la Educación Básica](https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=163) y el [Programa Curricular de Educación Primaria](https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf). La decisión vigente para esta fase está detallada en [FASE3_MALLA_RUTA_ACUERDOS.md](FASE3_MALLA_RUTA_ACUERDOS.md):
 
-1. Personal Social.
-2. Educación Física.
-3. Arte y Cultura.
-4. Comunicación.
-5. Castellano como segunda lengua, cuando corresponda a la lengua materna configurada.
-6. Inglés.
-7. Matemática.
-8. Ciencia y Tecnología.
-9. Educación Religiosa, **tal como figura en el currículo**.
+- Grados jugables: **1.º y 6.º**. Grados 2.º–5.º: visibles como «en preparación».
+- Seis cursos por estudiante: Personal Social; Comunicación en su lengua materna; **Inglés si la lengua materna es castellano o Castellano como segunda lengua si es quechua**; Matemática; Ciencia y Tecnología; Educación Religiosa. Esta última se trata como curso ordinario. **Educación Física y Arte y Cultura quedan fuera de WasiTutor en esta versión**, aunque figuren en el programa oficial.
+- Ruta por grado → curso → competencia → clase → preguntas. Cada clase disponible puede abrirse libremente, según lo que el docente esté trabajando. Se proyectan **5–10 clases por competencia**, con la distribución aprobada en el documento de fase 3.
+- Cada clase de este prototipo tendrá **10 preguntas estáticas**; se podrá variar su orden. La ampliación futura del banco es de 50 por clase. El check indica que se completó la clase y una ronda, mientras los aciertos y el nivel de práctica se registran por separado.
+- El nivel orientativo de la ronda se calcula como C: 0–2, B: 3–5, A: 6–8, AD: 9–10 aciertos. Se puede compartir una imagen del resultado desde Android. Este cálculo no es una calificación oficial de la competencia.
+- El acceso contextual a Kawsay desde una clase se mostrará como pendiente de la integración de la fase 4.
 
-Tutoría y orientación educativa se tratará como acompañamiento transversal, sin confundirla con la pantalla **Tutor IA**. La disponibilidad curricular de Inglés y de Castellano como segunda lengua se describirá conforme a las condiciones indicadas por el MINEDU.
-
-Conservar el aspecto y la mecánica de progreso de la Ruta, pero sustituir la regla actual de cuatro áreas y trece paradas fijas por una ruta de objetivos. Cada actividad deberá identificar grado, área, competencia, propósito, idioma, pregunta o tarea, respuesta y explicación revisadas, dificultad y referencia curricular.
-
-Preparar el esquema de datos para los seis grados; desarrollar y validar **1.º primero**. No presentar como terminados los grados o áreas cuyo contenido aún no haya sido elaborado y revisado. Los ejercicios serán originales. Los materiales del MINEDU servirán de referencia pedagógica y se verificará la licencia antes de redistribuir cualquier texto, imagen o actividad. Los libros de editoriales privadas, como Santillana, no se incorporarán sin permiso de uso.
+El contenido de esta fase es un **borrador de prototipo**, pendiente de revisión pedagógica y lingüística. Esta condición se documentará aquí y en el estado de implementación, sin mostrar avisos de revisión a los niños. Los ejercicios serán originales. Los materiales del MINEDU servirán de referencia pedagógica y se verificará la licencia antes de redistribuir cualquier texto, imagen o actividad. Los libros de editoriales privadas, como Santillana, no se incorporarán sin permiso de uso.
 
 ## 4. Tutor IA y modelo local
 
@@ -103,7 +97,7 @@ El código Android existente implementa cuatro áreas y una Ruta fija de trece p
 
 1. Inventariar pantallas, estados y funciones del código Android; preparar la correspondencia con Flutter.
 2. Crear la app Flutter y reproducir diseño, navegación, perfiles, idiomas y almacenamiento local.
-3. Modelar la malla de 1.º a 6.º y elaborar contenido original y revisable para las nueve áreas de 1.º, aplicando Castellano como segunda lengua cuando corresponda.
+3. Implementar el alcance de [fase 3](FASE3_MALLA_RUTA_ACUERDOS.md): Ruta y contenido de prototipo para 1.º y 6.º, con 2.º–5.º en preparación y el curso de segunda lengua según la lengua materna.
 4. Integrar el puente Kotlin y comparar Gemma 3 con Gemma 4 en el teléfono real.
 5. Validar textos, respuestas y voz en quechua sureño.
 6. Probar el flujo completo en **modo avión**: abrir la app, seleccionar perfil, cambiar idioma, avanzar en la Ruta, resolver un reto, consultar al Tutor y conservar el progreso.
@@ -112,7 +106,7 @@ El código Android existente implementa cuatro áreas y una Ruta fija de trece p
 ## 8. Criterios para afirmar que la demo está lista
 
 - Diseño y funciones acordadas disponibles en la app Flutter sin pérdida de navegación esencial.
-- Al menos el contenido de 1.º que se presente como terminado está alineado con competencias del MINEDU y revisado en los idiomas anunciados.
+- El contenido de 1.º y 6.º que se presente como jugable está vinculado a competencias del MINEDU; su revisión pedagógica y lingüística pendiente se declara en la documentación del prototipo.
 - Un modelo Gemma real responde localmente en el teléfono, con evidencia de prueba en modo avión.
 - Se puede crear más de un perfil por nombre y el progreso no se mezcla.
 - El cambio cotidiano español ↔ quechua funciona y no altera la lengua materna configurada.
@@ -125,7 +119,7 @@ El código Android existente implementa cuatro áreas y una Ruta fija de trece p
 |---|---|
 | Gemma 4 no cabe o funciona lentamente en el teléfono objetivo | Medirlo en el dispositivo y conservar Gemma 3 como candidato si ofrece una demo más fiable. |
 | Migrar a Flutter puede perder funciones de la app nativa | Usar inventario y lista de equivalencia por pantalla antes de dar la migración por terminada. |
-| Nueve áreas por seis grados requieren mucho contenido | Preparar la estructura completa y validar 1.º primero; mostrar con claridad qué está listo. |
+| El alcance de 1.º y 6.º comprende cientos de clases de prototipo | Seguir la distribución aprobada en el documento de fase 3; registrar con precisión qué se implementó y probó antes de la presentación. |
 | Quechua y voz pueden contener errores lingüísticos | Revisar textos y audios con hablantes; anunciar la voz solo tras pruebas offline. |
 | Materiales educativos pueden tener restricciones de reutilización | Elaborar actividades originales y verificar la licencia de cualquier material incorporado. |
 
@@ -136,3 +130,16 @@ El código Android existente implementa cuatro áreas y una Ruta fija de trece p
 - [Currículo Nacional de la Educación Básica](https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf).
 - [Programa Curricular de Educación Primaria](https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf).
 - [LiteRT-LM en Android](https://developers.google.com/edge/litert-lm/android).
+
+## Integración técnica del compañero (12/12/2026)
+
+Se preservan los acuerdos de fase 2 y 3. La integración selectiva del tutor y su adaptación a perfiles se registra en [INTEGRACION_COMPANERO.md](INTEGRACION_COMPANERO.md). El código y APK están listos para la comprobación manual descrita allí. El contenido completo de los grados y la tarjeta compartible continúan en sus lotes 3.3–3.5; no se dan por terminados con esta integración.
+
+### Ajuste de regreso por suspensión (12/12/2026)
+
+Por indicación del usuario, el regreso tras 5–10 segundos ya no muestra carga. Se quitó la carga duplicada de Flutter y Android solo muestra la pantalla de regreso tras 5 minutos continuos en segundo plano. Se mantiene el arranque inicial. Se repitieron 6 pruebas Flutter afectadas; análisis limpio, 33 pruebas Kotlin aprobadas y APK recompilado. Guía y huella actualizadas en `INTEGRACION_COMPANERO.md` y `ENTREGA_INTEGRACION.json`. Pendiente validación manual: regreso a los 10 segundos, tras 5 minutos y conservación de pantalla/perfil.
+
+
+## Lote 3.2.1 · 12/12/2026
+
+[Base cooperativa](DESARROLLO_COOPERATIVO.md) preparada con paquetes JSON por grado y curso, muestra ES/QU y validador. Ver [estado del equipo](ESTADO_COOPERATIVO.md). 3.3, 3.4 y 3.5 pueden avanzar en paralelo. Validación manual pendiente.

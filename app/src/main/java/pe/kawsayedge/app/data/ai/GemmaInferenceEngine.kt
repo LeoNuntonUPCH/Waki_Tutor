@@ -21,6 +21,7 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
+import pe.kawsayedge.app.domain.parser.GenerationProvenance
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -124,10 +125,13 @@ class GemmaInferenceEngine @Inject constructor(
         fallbackResponse: String,
         temperature: Float = 0.7f,
         sessionKey: String? = null,
-        followUpPrompt: String? = null
+        followUpPrompt: String? = null,
+        provenance: GenerationProvenance = GenerationProvenance()
     ): Flow<String> = flow {
-        if (!isModelAvailable()) emitAll(streamSimulatedFallback(fallbackResponse))
-        else emitAll(streamFromModel(prompt, fallbackResponse, temperature, sessionKey, followUpPrompt))
+        if (!isModelAvailable()) {
+            provenance.recordFallback()
+            emitAll(streamSimulatedFallback(fallbackResponse))
+        } else emitAll(streamFromModel(prompt, fallbackResponse, temperature, sessionKey, followUpPrompt, provenance))
     }.flowOn(Dispatchers.IO)
 
     private fun streamFromModel(
@@ -135,7 +139,8 @@ class GemmaInferenceEngine @Inject constructor(
         fallbackResponse: String,
         temperature: Float,
         sessionKey: String?,
-        followUpPrompt: String?
+        followUpPrompt: String?,
+        provenance: GenerationProvenance
     ): Flow<String> {
         return callbackFlow {
             generationLock.lock()
@@ -169,6 +174,7 @@ class GemmaInferenceEngine @Inject constructor(
                 }
 
                 if (activeSession == null) {
+                    provenance.recordFallback()
                     generationDone.complete(Unit)
                     fallbackResponse.split(" ").forEach { word ->
                         trySend("$word ")
@@ -188,6 +194,7 @@ class GemmaInferenceEngine @Inject constructor(
                         activeSession.addQueryChunk(queryToSend)
                         activeSession.generateResponseAsync { partialResult, done ->
                             if (partialResult != null) {
+                                provenance.recordModelChunk(partialResult)
                                 outputChars.append(partialResult)
                                 trySend(partialResult)
                             }
@@ -201,6 +208,7 @@ class GemmaInferenceEngine @Inject constructor(
                         }
                     }
                     if (started.isFailure) {
+                        provenance.recordFallback()
                         resetSession()
                         generationDone.complete(Unit)
                         trySend(fallbackResponse)
@@ -234,25 +242,40 @@ class GemmaInferenceEngine @Inject constructor(
         prompt: String,
         fallbackResponse: String,
         temperature: Float = 0.6f,
-        stopWhen: (CharSequence) -> Boolean = { false }
+        stopWhen: (CharSequence) -> Boolean = { false },
+        provenance: GenerationProvenance = GenerationProvenance()
     ): String {
         val sb = StringBuilder()
         try {
-            streamPrompt(prompt, fallbackResponse, temperature)
+            streamPrompt(prompt, fallbackResponse, temperature, provenance = provenance)
                 .takeWhile { sb.append(it); !stopWhen(sb) }
                 .collect()
         } catch (e: CancellationException) {
             throw e
         } catch (_: Exception) {
-            // Falla del motor: se usa el texto de respaldo.
+            provenance.recordFallback()
+            // Engine failure: do not label partial or fallback output as model success.
         }
-        return sb.toString().trim().ifBlank { fallbackResponse }
+        return sb.toString().trim().ifBlank {
+            provenance.recordFallback()
+            fallbackResponse
+        }
     }
 
     private fun streamSimulatedFallback(text: String): Flow<String> = flow {
         for (token in text.split(" ")) {
             emit("$token ")
             delay(14)
+        }
+    }
+
+    /** Wait for active generation before replacing the on-disk model. */
+    suspend fun <T> replaceModel(importModel: suspend () -> T): T = withContext(Dispatchers.IO) {
+        generationLock.withLock {
+            initLock.withLock {
+                release()
+                importModel()
+            }
         }
     }
 

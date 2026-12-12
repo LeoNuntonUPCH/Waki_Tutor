@@ -1,0 +1,5858 @@
+[
+  {
+    "title": "Observo con mis sentidos",
+    "objective": "Usar los sentidos para observar y describir lo que me rodea.",
+    "explanation": "Tenemos cinco sentidos: vista, oído, olfato, gusto y tacto. Con ellos observamos: vemos colores, oímos sonidos, olemos, probamos y tocamos texturas. Observar bien es el primer paso para investigar.",
+    "example": "Al observar una papa: veo que es marrón, la toco y es áspera, la huelo y huele a tierra.",
+    "guidedPractice": "Toma una hoja y di qué notas con la vista y con el tacto.",
+    "learned": "Ahora observo usando mis sentidos y describo lo que percibo.",
+    "id": "g1.science.es.inquiry.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "¿Cuántos sentidos tenemos?",
+        "options": [
+          "5",
+          "2",
+          "3",
+          "7"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vista, oído, olfato, gusto y tacto."
+      },
+      {
+        "prompt": "Con la vista percibimos…",
+        "options": [
+          "colores y formas",
+          "olores",
+          "sabores",
+          "sonidos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Colores y formas."
+      },
+      {
+        "prompt": "Con el oído percibimos…",
+        "options": [
+          "sonidos",
+          "colores",
+          "sabores",
+          "texturas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sonidos."
+      },
+      {
+        "prompt": "Para saber si algo es áspero o suave usamos…",
+        "options": [
+          "el tacto",
+          "la vista",
+          "el oído",
+          "el olfato"
+        ],
+        "correctIndex": 0,
+        "explanation": "El tacto."
+      },
+      {
+        "prompt": "Para saber si la comida está salada usamos…",
+        "options": [
+          "el gusto",
+          "la vista",
+          "el oído",
+          "el tacto"
+        ],
+        "correctIndex": 0,
+        "explanation": "El gusto."
+      },
+      {
+        "prompt": "El olfato sirve para…",
+        "options": [
+          "percibir olores",
+          "ver",
+          "oír",
+          "tocar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Percibir olores."
+      },
+      {
+        "prompt": "Observar bien es…",
+        "options": [
+          "el primer paso para investigar",
+          "perder tiempo",
+          "adivinar",
+          "copiar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primer paso de la indagación."
+      },
+      {
+        "prompt": "No se debe probar ni oler…",
+        "options": [
+          "sustancias desconocidas",
+          "la comida de casa",
+          "una fruta lavada",
+          "agua hervida"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lo desconocido puede ser peligroso."
+      },
+      {
+        "prompt": "Si describo una piedra, puedo decir…",
+        "options": [
+          "es dura, gris y fría",
+          "tiene seis años",
+          "se llama Juan",
+          "habla"
+        ],
+        "correctIndex": 0,
+        "explanation": "Describimos lo que percibimos."
+      },
+      {
+        "prompt": "Observar es distinto de adivinar porque…",
+        "options": [
+          "se basa en lo que percibo",
+          "se inventa",
+          "es más rápido",
+          "no usa sentidos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se basa en lo percibido."
+      }
+    ]
+  },
+  {
+    "title": "Hago una pregunta investigable",
+    "objective": "Formular preguntas que se puedan responder observando o probando.",
+    "explanation": "No todas las preguntas se responden igual. Una pregunta investigable se puede responder observando, midiendo o probando: «¿Qué semilla germina más rápido?». Otras preguntas se responden preguntando a alguien.",
+    "example": "«¿Flota la papa en el agua?» se puede responder probándolo con un balde.",
+    "guidedPractice": "Piensa una pregunta sobre las plantas que podrías responder observando.",
+    "learned": "Ahora formulo preguntas que puedo responder observando o probando.",
+    "id": "g1.science.es.inquiry.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "¿Cuál pregunta se responde probando?",
+        "options": [
+          "¿Flota la papa en el agua?",
+          "¿Cómo se llama mi vecino?",
+          "¿Qué día es mi santo?",
+          "¿Quién es el alcalde?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se puede probar con agua."
+      },
+      {
+        "prompt": "Una pregunta investigable se responde…",
+        "options": [
+          "observando o probando",
+          "adivinando",
+          "solo preguntando a otro",
+          "nunca"
+        ],
+        "correctIndex": 0,
+        "explanation": "Observando o probando."
+      },
+      {
+        "prompt": "¿Cuál NO es una pregunta investigable en el aula?",
+        "options": [
+          "¿Qué pensó mi abuelo hace años?",
+          "¿Qué planta crece más?",
+          "¿Cuál piedra es más dura?",
+          "¿Qué objeto flota?"
+        ],
+        "correctIndex": 0,
+        "explanation": "No se puede observar ni medir."
+      },
+      {
+        "prompt": "«¿Qué semilla germina más rápido?» se responde…",
+        "options": [
+          "sembrando y observando",
+          "adivinando",
+          "leyendo el título",
+          "preguntando al perro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sembrando y observando."
+      },
+      {
+        "prompt": "Para responder una pregunta investigable necesito…",
+        "options": [
+          "observar con cuidado",
+          "inventar datos",
+          "copiar",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Observar con cuidado."
+      },
+      {
+        "prompt": "«¿Se seca más rápido la ropa al sol o a la sombra?» es…",
+        "options": [
+          "investigable",
+          "imposible",
+          "una opinión",
+          "una orden"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se puede probar."
+      },
+      {
+        "prompt": "Antes de investigar conviene…",
+        "options": [
+          "escribir la pregunta",
+          "borrar todo",
+          "adivinar el resultado y no probar",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Escribir la pregunta."
+      },
+      {
+        "prompt": "Si mi pregunta es muy vaga…",
+        "options": [
+          "conviene hacerla más precisa",
+          "está bien",
+          "no importa",
+          "es mejor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se precisa la pregunta."
+      },
+      {
+        "prompt": "«¿Cuál es el color favorito de mi amiga?» se responde…",
+        "options": [
+          "preguntándole a ella",
+          "midiendo",
+          "pesando",
+          "sembrando"
+        ],
+        "correctIndex": 0,
+        "explanation": "Preguntando a la persona."
+      },
+      {
+        "prompt": "Las preguntas guían…",
+        "options": [
+          "la investigación",
+          "el juego",
+          "nada",
+          "la copia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Guían la indagación."
+      }
+    ]
+  },
+  {
+    "title": "Comparo y clasifico",
+    "objective": "Agrupar objetos o seres según una característica observable.",
+    "explanation": "Clasificar es agrupar según una característica: por color, por tamaño, por si son seres vivos o no. Antes de clasificar hay que decidir el criterio y usarlo para todos.",
+    "example": "Agrupo las semillas en grandes y pequeñas; el criterio es el tamaño.",
+    "guidedPractice": "Junta diez objetos de tu casa y agrúpalos por un criterio que tú elijas.",
+    "learned": "Ahora clasifico usando un criterio y lo mantengo para todos.",
+    "id": "g1.science.es.inquiry.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Clasificar es…",
+        "options": [
+          "agrupar según una característica",
+          "contar",
+          "dibujar",
+          "borrar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Agrupar según una característica."
+      },
+      {
+        "prompt": "Si agrupo por tamaño, el criterio es…",
+        "options": [
+          "el tamaño",
+          "el color",
+          "el olor",
+          "el peso"
+        ],
+        "correctIndex": 0,
+        "explanation": "El tamaño."
+      },
+      {
+        "prompt": "¿Qué grupo formarían la vaca, la oveja y el cuy?",
+        "options": [
+          "animales",
+          "plantas",
+          "piedras",
+          "herramientas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Son animales."
+      },
+      {
+        "prompt": "¿Qué grupo formarían la papa, el maíz y la quinua?",
+        "options": [
+          "alimentos que da la chacra",
+          "animales",
+          "herramientas",
+          "piedras"
+        ],
+        "correctIndex": 0,
+        "explanation": "Son alimentos de la chacra."
+      },
+      {
+        "prompt": "Si clasifico por color, pongo juntos los que…",
+        "options": [
+          "tienen el mismo color",
+          "tienen el mismo tamaño",
+          "huelen igual",
+          "pesan igual"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comparten el color."
+      },
+      {
+        "prompt": "Un criterio debe usarse…",
+        "options": [
+          "para todos los objetos",
+          "solo para algunos",
+          "a veces",
+          "nunca"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para todos por igual."
+      },
+      {
+        "prompt": "La piedra y el agua NO son…",
+        "options": [
+          "seres vivos",
+          "cosas",
+          "objetos naturales",
+          "materia"
+        ],
+        "correctIndex": 0,
+        "explanation": "No son seres vivos."
+      },
+      {
+        "prompt": "La planta y el perro son…",
+        "options": [
+          "seres vivos",
+          "objetos sin vida",
+          "herramientas",
+          "minerales"
+        ],
+        "correctIndex": 0,
+        "explanation": "Son seres vivos."
+      },
+      {
+        "prompt": "Si mezclo dos criterios a la vez…",
+        "options": [
+          "la clasificación se confunde",
+          "queda mejor",
+          "es más rápida",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se confunde."
+      },
+      {
+        "prompt": "Clasificar ayuda a…",
+        "options": [
+          "ordenar la información",
+          "olvidar",
+          "perder objetos",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "A ordenar la información."
+      }
+    ]
+  },
+  {
+    "title": "Mido con objetos y con la regla",
+    "objective": "Medir longitudes con unidades no convencionales y con la regla.",
+    "explanation": "Medir es comparar con una unidad. Podemos medir con pasos, con palmos o con clips; también con la regla, que mide en centímetros. Hay que usar siempre la misma unidad para comparar.",
+    "example": "La mesa mide 8 palmos de Ana, pero 10 palmos de su hermanito: la unidad debe ser la misma.",
+    "guidedPractice": "Mide tu mesa con palmos y luego con la regla.",
+    "learned": "Ahora mido con una misma unidad y uso la regla.",
+    "id": "g1.science.es.inquiry.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Medir es…",
+        "options": [
+          "comparar con una unidad",
+          "adivinar",
+          "pesar siempre",
+          "contar personas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comparar con una unidad."
+      },
+      {
+        "prompt": "La regla mide en…",
+        "options": [
+          "centímetros",
+          "kilos",
+          "litros",
+          "horas"
+        ],
+        "correctIndex": 0,
+        "explanation": "En centímetros."
+      },
+      {
+        "prompt": "Si Ana y su hermanito miden con sus palmos…",
+        "options": [
+          "obtienen números distintos",
+          "obtienen el mismo número",
+          "no pueden medir",
+          "miden en kilos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sus palmos son distintos."
+      },
+      {
+        "prompt": "Para comparar dos medidas hay que usar…",
+        "options": [
+          "la misma unidad",
+          "unidades distintas",
+          "ninguna unidad",
+          "la mano de cada uno"
+        ],
+        "correctIndex": 0,
+        "explanation": "La misma unidad."
+      },
+      {
+        "prompt": "¿Con qué se puede medir el largo del aula?",
+        "options": [
+          "pasos",
+          "vasos de agua",
+          "horas",
+          "colores"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con pasos, por ejemplo."
+      },
+      {
+        "prompt": "Para empezar a medir con la regla, el objeto va…",
+        "options": [
+          "en el cero de la regla",
+          "en el número 5",
+          "al final",
+          "donde sea"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se alinea con el cero."
+      },
+      {
+        "prompt": "Si mido mal el punto de inicio…",
+        "options": [
+          "la medida sale equivocada",
+          "sale igual",
+          "no importa",
+          "mejora"
+        ],
+        "correctIndex": 0,
+        "explanation": "La medida sale mal."
+      },
+      {
+        "prompt": "Un lápiz mide 10 cm y otro 15 cm. El más largo es…",
+        "options": [
+          "el de 15 cm",
+          "el de 10 cm",
+          "miden igual",
+          "no se sabe"
+        ],
+        "correctIndex": 0,
+        "explanation": "15 cm es más que 10 cm."
+      },
+      {
+        "prompt": "Medir sirve para…",
+        "options": [
+          "comparar con exactitud",
+          "adivinar",
+          "jugar",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comparar con exactitud."
+      },
+      {
+        "prompt": "Las unidades no convencionales son…",
+        "options": [
+          "pasos, palmos, clips",
+          "centímetros",
+          "metros",
+          "litros"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pasos, palmos, clips."
+      }
+    ]
+  },
+  {
+    "title": "Hago una predicción",
+    "objective": "Anticipar lo que pasará en un experimento sencillo y luego comprobarlo.",
+    "explanation": "Predecir es decir qué creo que pasará antes de probar. Después se hace la prueba y se compara: si no acerté, aprendo algo nuevo. Equivocarse en una predicción no es un error grave.",
+    "example": "Antes de echar una piedra al agua, predigo que se hundirá. Lo pruebo y se hunde.",
+    "guidedPractice": "Predice si una hoja seca flotará y luego pruébalo con agua.",
+    "learned": "Ahora predigo antes de probar y comparo con lo que pasó.",
+    "id": "g1.science.es.inquiry.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Predecir es…",
+        "options": [
+          "decir qué creo que pasará",
+          "contar lo que ya pasó",
+          "copiar",
+          "adivinar sin pensar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Decir qué creemos que pasará."
+      },
+      {
+        "prompt": "La predicción se hace…",
+        "options": [
+          "antes de probar",
+          "después de probar",
+          "nunca",
+          "mientras se olvida"
+        ],
+        "correctIndex": 0,
+        "explanation": "Antes de probar."
+      },
+      {
+        "prompt": "Si echo una piedra al agua, predigo que…",
+        "options": [
+          "se hunde",
+          "flota",
+          "se evapora",
+          "crece"
+        ],
+        "correctIndex": 0,
+        "explanation": "La piedra se hunde."
+      },
+      {
+        "prompt": "Si mi predicción no se cumple…",
+        "options": [
+          "aprendo algo nuevo",
+          "fracasé",
+          "debo ocultarlo",
+          "cambio el resultado"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se aprende de la observación."
+      },
+      {
+        "prompt": "Después de predecir hay que…",
+        "options": [
+          "comprobar con la prueba",
+          "olvidar",
+          "no probar",
+          "adivinar más"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comprobar con la prueba."
+      },
+      {
+        "prompt": "Una buena predicción se basa en…",
+        "options": [
+          "lo que ya observé antes",
+          "la suerte",
+          "el color favorito",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "En observaciones previas."
+      },
+      {
+        "prompt": "Si suelto una pelota, predigo que…",
+        "options": [
+          "caerá al suelo",
+          "subirá sola",
+          "quedará flotando",
+          "desaparecerá"
+        ],
+        "correctIndex": 0,
+        "explanation": "Caerá por la gravedad."
+      },
+      {
+        "prompt": "Cambiar el resultado para que calce con mi predicción es…",
+        "options": [
+          "deshonesto",
+          "lo normal",
+          "científico",
+          "necesario"
+        ],
+        "correctIndex": 0,
+        "explanation": "No se altera lo observado."
+      },
+      {
+        "prompt": "Si predigo que la ropa se seca más rápido al sol…",
+        "options": [
+          "puedo probarlo con dos prendas",
+          "no se puede probar",
+          "debo creerlo sin probar",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se prueba comparando."
+      },
+      {
+        "prompt": "Predecir ayuda a…",
+        "options": [
+          "pensar antes de actuar",
+          "perder tiempo",
+          "copiar",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "A pensar antes de actuar."
+      }
+    ]
+  },
+  {
+    "title": "Pruebo y registro",
+    "objective": "Realizar una prueba sencilla y registrar lo observado.",
+    "explanation": "Para investigar hacemos una prueba y anotamos lo que vemos, con dibujos o palabras. Si no registramos, lo olvidamos. El registro debe decir qué hicimos y qué pasó.",
+    "example": "Pongo una semilla en algodón húmedo y otra en algodón seco. Cada día dibujo lo que veo.",
+    "guidedPractice": "Haz la prueba de las dos semillas y dibuja lo que ves durante tres días.",
+    "learned": "Ahora hago una prueba y registro lo que observo.",
+    "id": "g1.science.es.inquiry.l06",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Registrar es…",
+        "options": [
+          "anotar o dibujar lo observado",
+          "adivinar",
+          "olvidar",
+          "copiar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Anotar lo observado."
+      },
+      {
+        "prompt": "Si no registro lo que observo…",
+        "options": [
+          "lo puedo olvidar",
+          "lo recuerdo igual",
+          "mejora",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se olvida con facilidad."
+      },
+      {
+        "prompt": "En la prueba de las semillas, ¿qué cambia?",
+        "options": [
+          "el algodón húmedo o seco",
+          "el color del aula",
+          "la hora",
+          "la maestra"
+        ],
+        "correctIndex": 0,
+        "explanation": "La humedad es lo que cambia."
+      },
+      {
+        "prompt": "¿Qué semilla germinará probablemente?",
+        "options": [
+          "la del algodón húmedo",
+          "la del algodón seco",
+          "ninguna",
+          "las dos igual"
+        ],
+        "correctIndex": 0,
+        "explanation": "La que tiene humedad."
+      },
+      {
+        "prompt": "El registro debe decir…",
+        "options": [
+          "qué hicimos y qué pasó",
+          "solo el título",
+          "nada",
+          "nuestra opinión"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qué hicimos y qué pasó."
+      },
+      {
+        "prompt": "Registrar con dibujos es…",
+        "options": [
+          "una forma válida",
+          "inútil",
+          "prohibido",
+          "solo para arte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es válido en primer grado."
+      },
+      {
+        "prompt": "Si un día olvido anotar…",
+        "options": [
+          "anoto que faltó ese dato",
+          "invento el dato",
+          "borro todo",
+          "no sigo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se indica que falta el dato."
+      },
+      {
+        "prompt": "Para comparar, las dos semillas deben…",
+        "options": [
+          "estar en el mismo lugar y recibir la misma luz",
+          "estar en lugares muy distintos",
+          "ser de distinto tipo",
+          "no importar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Solo debe cambiar lo que probamos."
+      },
+      {
+        "prompt": "Los registros sirven para…",
+        "options": [
+          "sacar conclusiones",
+          "adornar",
+          "nada",
+          "jugar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para concluir con evidencia."
+      },
+      {
+        "prompt": "Anotar la fecha en el registro ayuda a…",
+        "options": [
+          "saber cuándo ocurrió",
+          "nada",
+          "pesar",
+          "medir el aula"
+        ],
+        "correctIndex": 0,
+        "explanation": "A ordenar en el tiempo."
+      }
+    ]
+  },
+  {
+    "title": "Comunico lo que descubrí",
+    "objective": "Comunicar los resultados de una indagación de forma sencilla.",
+    "explanation": "Al final de una investigación contamos qué queríamos saber, qué hicimos y qué encontramos. Se puede comunicar hablando, con un dibujo o con un cartel. Lo importante es decir solo lo que observamos.",
+    "example": "«Quería saber qué semilla germina. Puse una en algodón húmedo y otra seco. Germinó la del algodón húmedo.»",
+    "guidedPractice": "Cuenta a tu familia el resultado de tu prueba de las semillas.",
+    "learned": "Ahora comunico qué quería saber, qué hice y qué encontré.",
+    "id": "g1.science.es.inquiry.l07",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Al comunicar mi indagación digo…",
+        "options": [
+          "qué quería saber, qué hice y qué encontré",
+          "solo el título",
+          "nada",
+          "lo que creía antes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pregunta, procedimiento y resultado."
+      },
+      {
+        "prompt": "Puedo comunicar con…",
+        "options": [
+          "un dibujo, un cartel o hablando",
+          "solo gritos",
+          "solo números",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dibujo, cartel o exposición oral."
+      },
+      {
+        "prompt": "Debo comunicar…",
+        "options": [
+          "solo lo que observé",
+          "lo que me gustaría que pasara",
+          "lo que dijo un amigo",
+          "cualquier cosa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Solo lo observado."
+      },
+      {
+        "prompt": "Si mi resultado no era lo que esperaba…",
+        "options": [
+          "también lo comunico",
+          "lo cambio",
+          "lo oculto",
+          "no digo nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se comunica igual."
+      },
+      {
+        "prompt": "En el ejemplo, ¿qué germinó?",
+        "options": [
+          "la semilla en algodón húmedo",
+          "la semilla seca",
+          "ninguna",
+          "las dos"
+        ],
+        "correctIndex": 0,
+        "explanation": "La del algodón húmedo."
+      },
+      {
+        "prompt": "Un cartel para comunicar debe tener…",
+        "options": [
+          "letras claras y un dibujo",
+          "letras muy pequeñas",
+          "solo adornos",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Letras claras y apoyo visual."
+      },
+      {
+        "prompt": "Si alguien pregunta por mi prueba, respondo…",
+        "options": [
+          "con lo que registré",
+          "inventando",
+          "con lo que dijo otro",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con lo que registré."
+      },
+      {
+        "prompt": "Comunicar sirve para…",
+        "options": [
+          "que otros conozcan y comprueben",
+          "esconder",
+          "nada",
+          "ganar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para compartir y comprobar."
+      },
+      {
+        "prompt": "Si otro grupo tuvo un resultado distinto…",
+        "options": [
+          "conviene comparar los procedimientos",
+          "uno miente seguro",
+          "no importa",
+          "se pelea"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se comparan los procedimientos."
+      },
+      {
+        "prompt": "Lo último de una indagación es…",
+        "options": [
+          "comunicar los resultados",
+          "hacer la pregunta",
+          "registrar",
+          "predecir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comunicar los resultados."
+      }
+    ]
+  },
+  {
+    "title": "Cuido mi seguridad al investigar",
+    "objective": "Reconocer normas de seguridad al realizar actividades de indagación.",
+    "explanation": "Al investigar usamos cuidado: no probamos sustancias desconocidas, no tocamos fuego ni electricidad sin un adulto, nos lavamos las manos al terminar y avisamos si algo se derrama.",
+    "example": "Para una prueba con agua caliente, Rosa pide ayuda a su mamá y no toca la olla sola.",
+    "guidedPractice": "Nombra dos cuidados que tendrás en tu próxima prueba.",
+    "learned": "Ahora sé cómo cuidarme cuando investigo.",
+    "id": "g1.science.es.inquiry.l08",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Al investigar, NO debo…",
+        "options": [
+          "probar sustancias desconocidas",
+          "observar",
+          "anotar",
+          "medir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nunca se prueba lo desconocido."
+      },
+      {
+        "prompt": "Para usar agua caliente necesito…",
+        "options": [
+          "ayuda de un adulto",
+          "hacerlo solo",
+          "apurarme",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayuda de un adulto."
+      },
+      {
+        "prompt": "Al terminar una prueba conviene…",
+        "options": [
+          "lavarse las manos",
+          "comer sin lavarse",
+          "guardar todo sucio",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lavarse las manos."
+      },
+      {
+        "prompt": "Si se derrama algo, debo…",
+        "options": [
+          "avisar y limpiar con cuidado",
+          "callarme",
+          "pisarlo",
+          "irme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avisar y limpiar con cuidado."
+      },
+      {
+        "prompt": "Oler directo un frasco desconocido…",
+        "options": [
+          "puede ser peligroso",
+          "es necesario",
+          "es obligatorio",
+          "no afecta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Puede ser peligroso."
+      },
+      {
+        "prompt": "Los cables y enchufes se tocan…",
+        "options": [
+          "solo con un adulto y con cuidado",
+          "siempre libremente",
+          "con las manos mojadas",
+          "nunca importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Solo con un adulto."
+      },
+      {
+        "prompt": "Si un vidrio se rompe…",
+        "options": [
+          "aviso a un adulto y no lo recojo solo",
+          "lo recojo con la mano",
+          "lo escondo",
+          "lo piso"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avisar; no recogerlo solo."
+      },
+      {
+        "prompt": "Trabajar con orden en la mesa…",
+        "options": [
+          "evita accidentes",
+          "no sirve",
+          "quita tiempo",
+          "da igual"
+        ],
+        "correctIndex": 0,
+        "explanation": "Evita accidentes."
+      },
+      {
+        "prompt": "Las plantas y animales del experimento…",
+        "options": [
+          "se tratan con cuidado",
+          "se maltratan",
+          "se botan",
+          "no importan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se tratan con cuidado."
+      },
+      {
+        "prompt": "La seguridad al investigar es…",
+        "options": [
+          "parte del trabajo científico",
+          "un estorbo",
+          "cosa de los grandes",
+          "innecesaria"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es parte del trabajo."
+      }
+    ]
+  },
+  {
+    "title": "Musyaykunaywan qhawani",
+    "objective": "Muyuriqniyta qhawanaypaq, willanaypaq musyaykunata llamk'achiy.",
+    "explanation": "Pichqa musyayniyuqmi kanchik: qhaway, uyariy, muskiy, malliy, llapchay. Chaykunawan qhawanchik: llimphikunata rikunchik, ch'aqwayta uyarinchik, muskinchik, mallinchik, llapchanchik. Allin qhawayqa maskaypa ñawpaq ñiqinmi.",
+    "example": "Papata qhawaspa: ch'umpi kasqanta rikuni, llapchaspa qhasqa kasqanta musyani, muskispa allpaman rikchakusqanta musyani.",
+    "guidedPractice": "Huk raphita hap'iy, qhawaywan, llapchaywan imata musyasqaykita niy.",
+    "learned": "Kunanqa musyayniykunawan qhawani, musyasqaytapas willani.",
+    "id": "g1.science.qu.inquiry.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "¿Hayk'a musyayniyuqmi kanchik?",
+        "options": [
+          "5",
+          "2",
+          "3",
+          "7"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qhaway, uyariy, muskiy, malliy, llapchay."
+      },
+      {
+        "prompt": "Qhawaywan musyanchik…",
+        "options": [
+          "llimphikunata, rikchakunata",
+          "muskiykunata",
+          "mallikunata",
+          "ch'aqwaykunata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llimphikunata, rikchakunata."
+      },
+      {
+        "prompt": "Uyariywan musyanchik…",
+        "options": [
+          "ch'aqwaykunata",
+          "llimphikunata",
+          "mallikunata",
+          "llapchaykunata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ch'aqwaykunata."
+      },
+      {
+        "prompt": "Qhasqa icha llampu kasqanta yachanapaq llamk'achinchik…",
+        "options": [
+          "llapchayta",
+          "qhawayta",
+          "uyariyta",
+          "muskiyta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llapchayta."
+      },
+      {
+        "prompt": "Mikhuna kachisqachu kasqanta yachanapaq llamk'achinchik…",
+        "options": [
+          "malliyta",
+          "qhawayta",
+          "uyariyta",
+          "llapchayta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Malliyta."
+      },
+      {
+        "prompt": "Muskiyqa imapaqmi?",
+        "options": [
+          "muskiykunata musyanapaq",
+          "rikunapaq",
+          "uyarinapaq",
+          "llapchanapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Muskiykunata musyanapaq."
+      },
+      {
+        "prompt": "Allin qhawayqa…",
+        "options": [
+          "maskaypa ñawpaq ñiqinmi",
+          "pacha usuchiymi",
+          "watuymi",
+          "qupyaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Maskaypa ñawpaq ñiqin."
+      },
+      {
+        "prompt": "Mana mallinachu nitaq muskinachu…",
+        "options": [
+          "mana riqsisqa imakunata",
+          "wasipa mikhunanta",
+          "maqchisqa ruruta",
+          "t'impusqa yakuta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mana riqsisqaqa manchakuypaqmi."
+      },
+      {
+        "prompt": "Huk rumimanta willaspa, atini niyta…",
+        "options": [
+          "rumiqa sinchi, uqi, chiri",
+          "suqta watayuq",
+          "Juan sutin",
+          "riman"
+        ],
+        "correctIndex": 0,
+        "explanation": "Musyasqanchikta willanchik."
+      },
+      {
+        "prompt": "Qhawayqa watuymanta hukniray, imaraykuchus…",
+        "options": [
+          "musyasqaypi takyan",
+          "yanqa ruwasqam",
+          "aswan utqaymi",
+          "mana musyaykunawanchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Musyasqapi takyan."
+      }
+    ]
+  },
+  {
+    "title": "Maskana tapukuyta ruwani",
+    "objective": "Qhawaspa utaq ruwaspa kutichina tapukuykunata ruway.",
+    "explanation": "Manam llapa tapukuy kikinwanchu kutichikun. Maskana tapukuyqa qhawaspa, tupuspa, ruwaspa kutichikun: «¿Mayqin muhutaq aswan utqaylla wiñan?». Wakin tapukuyqa pitapas tapuspallam kutichikun.",
+    "example": "«¿Papaqa yakupi tuyunchu?» tapukuyqa baldepi ruwaspa kutichikun.",
+    "guidedPractice": "Yurakunamanta qhawaspa kutichinaykipaq huk tapukuyta yuyay.",
+    "learned": "Kunanqa qhawaspa, ruwaspa kutichina tapukuykunata ruwani.",
+    "id": "g1.science.qu.inquiry.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "¿Mayqin tapukuytaq ruwaspa kutichikun?",
+        "options": [
+          "¿Papaqa yakupi tuyunchu?",
+          "¿Imataq llaqta masiypa sutin?",
+          "¿Ima punchawtaq santoy?",
+          "¿Pitaq alcalde?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yakuwan ruwaspa kutichikun."
+      },
+      {
+        "prompt": "Maskana tapukuyqa kutichikun…",
+        "options": [
+          "qhawaspa utaq ruwaspa",
+          "watuspa",
+          "hukta tapuspalla",
+          "mana haykappas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qhawaspa utaq ruwaspa."
+      },
+      {
+        "prompt": "¿Mayqintaq yachay wasipi manam maskana tapukuychu?",
+        "options": [
+          "¿Imatataq machulay unay watapi yuyarqa?",
+          "¿Mayqin yuratataq aswan wiñan?",
+          "¿Mayqin rumitaq aswan sinchi?",
+          "¿Mayqin imataq tuyun?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mana qhawaspa, tupuspa atinachu."
+      },
+      {
+        "prompt": "«¿Mayqin muhutaq aswan utqaylla wiñan?» kutichikun…",
+        "options": [
+          "tarpuspa, qhawaspa",
+          "watuspa",
+          "sutinta ñawinchaspa",
+          "allquta tapuspa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tarpuspa, qhawaspa."
+      },
+      {
+        "prompt": "Maskana tapukuyta kutichinaypaq munani…",
+        "options": [
+          "allinta qhawayta",
+          "willakuykunata yanqa ruwayta",
+          "qupyayta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allinta qhaway."
+      },
+      {
+        "prompt": "«¿P'achaqa intipichu llanthupichu aswan utqay ch'akin?» chayqa…",
+        "options": [
+          "maskanam",
+          "mana atinam",
+          "huk yuyaymi",
+          "kamachikuymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwaspa atikun."
+      },
+      {
+        "prompt": "Maskanaymanta ñawpaqta allinmi…",
+        "options": [
+          "tapukuyta qillqay",
+          "llapanta pichay",
+          "lluqsiyninta watuy, mana ruway",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tapukuyta qillqay."
+      },
+      {
+        "prompt": "Tapukuyniy ancha mana ch'uya kaptinqa…",
+        "options": [
+          "aswan chanin ruwanam",
+          "allinllam",
+          "mana imapas",
+          "aswan allinmi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tapukuyta chaninchanchik."
+      },
+      {
+        "prompt": "«¿Mayqin llimphitaq warma masiypa munasqan?» kutichikun…",
+        "options": [
+          "payta tapuspa",
+          "tupuspa",
+          "llasaspa",
+          "tarpuspa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Payta tapuspa."
+      },
+      {
+        "prompt": "Tapukuykunaqa pusanku…",
+        "options": [
+          "maskayta",
+          "pukllayta",
+          "mana imatapas",
+          "qupyayta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Maskayta pusanku."
+      }
+    ]
+  },
+  {
+    "title": "Tupachini, t'aqani",
+    "objective": "Imakunata, kawsaqkunata huk rikusqa kaqninman hina huñuy.",
+    "explanation": "T'aqayqa huk kaqninman hina huñuymi: llimphinman, sayayninman, kawsaq icha mana kawsaq kasqanman. T'aqanaykimanta ñawpaqta imawan t'aqanaykita akllanki, llapanpaq chayta llamk'achinki.",
+    "example": "Muhukunata hatunman, uchuyman t'aqani; t'aqana kaqninqa sayaynin.",
+    "guidedPractice": "Wasiykimanta chunka imata huñuy, akllasqayki kaqninman hina t'aqay.",
+    "learned": "Kunanqa huk kaqninwan t'aqani, llapanpaq chayta llamk'achini.",
+    "id": "g1.science.qu.inquiry.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "T'aqayqa…",
+        "options": [
+          "huk kaqninman hina huñuymi",
+          "yupaymi",
+          "dibujaymi",
+          "pichaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huk kaqninman hina huñuy."
+      },
+      {
+        "prompt": "Sayayninman hina huñuptiyqa, t'aqanaqa…",
+        "options": [
+          "sayaynin",
+          "llimphin",
+          "muskiynin",
+          "llasaynin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sayaynin."
+      },
+      {
+        "prompt": "¿Ima huñuytataq waka, uwiha, quwi ruwanman?",
+        "options": [
+          "uywakuna",
+          "yurakuna",
+          "rumikuna",
+          "llamk'ana ruwanakuna"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uywakunam."
+      },
+      {
+        "prompt": "¿Ima huñuytataq papa, sara, quinua ruwanman?",
+        "options": [
+          "chakrapa mikhunankuna",
+          "uywakuna",
+          "llamk'ana ruwanakuna",
+          "rumikuna"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chakrapa mikhunankunam."
+      },
+      {
+        "prompt": "Llimphinman hina t'aqaspa, kuska churani…",
+        "options": [
+          "kikin llimphiyuqkunata",
+          "kikin sayayniyuqkunata",
+          "kikin muskiyniyuqkunata",
+          "kikin llasayniyuqkunata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kikin llimphiyuqkunata."
+      },
+      {
+        "prompt": "T'aqana kaqninqa llamk'achikunan…",
+        "options": [
+          "llapa imapaq",
+          "wakinpaqlla",
+          "wakinpi",
+          "mana haykappas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llapanpaq kikillan."
+      },
+      {
+        "prompt": "Rumiwan yakuqa manam…",
+        "options": [
+          "kawsaqkunachu",
+          "imakunachu",
+          "pachamamapa imankunachu",
+          "materiachu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Manam kawsaqkunachu."
+      },
+      {
+        "prompt": "Yurawan allquqa…",
+        "options": [
+          "kawsaqkunam",
+          "mana kawsaq imakunam",
+          "llamk'ana ruwanakunam",
+          "rumikunam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kawsaqkunam."
+      },
+      {
+        "prompt": "Iskay t'aqana kaqninta kuska chaqruptiyqa…",
+        "options": [
+          "t'aqayqa pantan",
+          "aswan allin kan",
+          "aswan utqaymi",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "T'aqayqa pantan."
+      },
+      {
+        "prompt": "T'aqayqa yanapan…",
+        "options": [
+          "willakuyta churayta",
+          "qunqayta",
+          "imakunata chinkachiyta",
+          "mana imapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Willakuyta churanapaq."
+      }
+    ]
+  },
+  {
+    "title": "Imakunawan, reglawan tupuni",
+    "objective": "Sunin kasqanta mana kamachisqa tupuykunawan, reglawanpas tupuy.",
+    "explanation": "Tupuyqa huk tupuywan tupachiymi. Thatkikunawan, khapakunawan, clipkunawan tupuyta atinchik; reglawanpas, centimetropi tupun. Tupachinapaqqa wiñaypaq kikin tupuywan llamk'ananchik.",
+    "example": "Mesaqa Anapa pusaq khapan, wawqichanpa chunka khapan: tupuyqa kikinmi kanan.",
+    "guidedPractice": "Mesaykita khapawan tupuy, chaymanta reglawan tupuy.",
+    "learned": "Kunanqa kikin tupuywan tupuni, reglatapas llamk'achini.",
+    "id": "g1.science.qu.inquiry.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Tupuyqa…",
+        "options": [
+          "huk tupuywan tupachiymi",
+          "watuymi",
+          "wiñaypaq llasaymi",
+          "runa yupaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huk tupuywan tupachiy."
+      },
+      {
+        "prompt": "Reglaqa tupun…",
+        "options": [
+          "centimetropi",
+          "kilopi",
+          "litropi",
+          "horapi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Centimetropi."
+      },
+      {
+        "prompt": "Anawan wawqichan khapankunawan tupuptinku…",
+        "options": [
+          "hukniray yupaykunata tarinku",
+          "kikin yupayta tarinku",
+          "mana tupuyta atinkuchu",
+          "kilopi tupunku"
+        ],
+        "correctIndex": 0,
+        "explanation": "Khapankuna huknirayllam."
+      },
+      {
+        "prompt": "Iskay tupuyta tupachinapaqqa llamk'achinanchik…",
+        "options": [
+          "kikin tupuyta",
+          "hukniray tupuykunata",
+          "mana tupuyta",
+          "sapankapa makinta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kikin tupuyta."
+      },
+      {
+        "prompt": "¿Imawantaq yachay wasipa suninta tupuyta atinchik?",
+        "options": [
+          "thatkikunawan",
+          "yaku vasokunawan",
+          "horakunawan",
+          "llimphikunawan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Thatkikunawan, ejemplopaq."
+      },
+      {
+        "prompt": "Reglawan tupuy qallarinapaq, imaqa churakun…",
+        "options": [
+          "reglapa ch'usaqninpi",
+          "pichqa yupaypi",
+          "tukuyninpi",
+          "maypipas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ch'usaqwan churakun."
+      },
+      {
+        "prompt": "Qallariy pachata pantaspa tupuptiyqa…",
+        "options": [
+          "tupuyqa pantasqa lluqsin",
+          "kikinllam lluqsin",
+          "mana imapas",
+          "allinyan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tupuyqa pantan."
+      },
+      {
+        "prompt": "Huk lapizqa chunka cm, hukqa chunka pichqayuq cm. Aswan suninqa…",
+        "options": [
+          "chunka pichqayuq cm kaq",
+          "chunka cm kaq",
+          "kikinmi",
+          "mana yachakunchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "15 cm aswan hatunmi."
+      },
+      {
+        "prompt": "Tupuyqa imapaqmi?",
+        "options": [
+          "chaninta tupachinapaq",
+          "watunapaq",
+          "pukllanapaq",
+          "mana imapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaninta tupachinapaq."
+      },
+      {
+        "prompt": "Mana kamachisqa tupuykunaqa…",
+        "options": [
+          "thatki, khapa, clip",
+          "centimetro",
+          "metro",
+          "litro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Thatki, khapa, clip."
+      }
+    ]
+  },
+  {
+    "title": "Ñawpaqta imataq kanqa nini",
+    "objective": "Pisi ruwaypi imataq kananta ñawpaqta niy, chaymanta qhaway.",
+    "explanation": "Ñawpaqta niyqa ruwanaymanta ñawpaqta imataq kananmanta yuyasqayta niymi. Chaymanta ruwanchik, tupachinchik: mana chanin kaptin, musuqta yachani. Ñawpaq niypi pantayqa manam hatun pantaychu.",
+    "example": "Rumita yakuman wikch'unaymanta ñawpaqta chinkananta nini. Ruwani, chinkanmi.",
+    "guidedPractice": "Ch'aki raphi tuyunanmanta ñawpaqta niy, chaymanta yakuwan ruway.",
+    "learned": "Kunanqa ruwanaymanta ñawpaqta nini, pasasqanwan tupachinipas.",
+    "id": "g1.science.qu.inquiry.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Ñawpaqta niyqa…",
+        "options": [
+          "imataq kananmanta yuyasqayta niymi",
+          "pasasqataña willaymi",
+          "qupyaymi",
+          "mana yuyaspa watuymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Imataq kananmanta yuyasqanchikta niy."
+      },
+      {
+        "prompt": "Ñawpaq niyqa ruwakun…",
+        "options": [
+          "ruwanamanta ñawpaqta",
+          "ruwasqamanta qhipaman",
+          "mana haykappas",
+          "qunqachkaspa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwanamanta ñawpaqta."
+      },
+      {
+        "prompt": "Rumita yakuman wikch'uptiy, nini…",
+        "options": [
+          "chinkananta",
+          "tuyunanta",
+          "ch'akinanta",
+          "wiñananta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rumiqa chinkanmi."
+      },
+      {
+        "prompt": "Ñawpaq nisqay mana hunt'akuptinqa…",
+        "options": [
+          "musuqta yachani",
+          "urmarqani",
+          "pakanaymi",
+          "lluqsiyninta tikrani"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qhawasqamanta yachanchik."
+      },
+      {
+        "prompt": "Ñawpaqta nisqamanta qhipaman ruwanaqa…",
+        "options": [
+          "ruwaspa qhaway",
+          "qunqay",
+          "mana ruway",
+          "aswanta watuy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwaspa qhaway."
+      },
+      {
+        "prompt": "Allin ñawpaq niyqa takyan…",
+        "options": [
+          "ñawpaqta qhawasqaypi",
+          "suertepi",
+          "munasqa llimphipi",
+          "mana imapi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ñawpaq qhawasqapi."
+      },
+      {
+        "prompt": "Pelotata kacharispa, nini…",
+        "options": [
+          "pampaman urmananta",
+          "sapallan wichananta",
+          "tuyunanta",
+          "chinkananta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pachamamapa aysayninrayku urman."
+      },
+      {
+        "prompt": "Lluqsiyninta nisqayman hina tikrayqa…",
+        "options": [
+          "mana chaninchu",
+          "normalmi",
+          "cienciamantam",
+          "necesariomi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qhawasqaqa mana tikranachu."
+      },
+      {
+        "prompt": "P'acha intipi aswan utqay ch'akinanta niptiy…",
+        "options": [
+          "iskay p'achawan ruwayta atini",
+          "mana ruway atinachu",
+          "mana ruwaspa iñinaymi",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tupachispa ruwanchik."
+      },
+      {
+        "prompt": "Ñawpaqta niyqa yanapan…",
+        "options": [
+          "ruwanaymanta ñawpaqta yuyayta",
+          "pacha usuchiyta",
+          "qupyayta",
+          "mana imapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwanamanta ñawpaqta yuyay."
+      }
+    ]
+  },
+  {
+    "title": "Ruwani, qillqaspa hap'ini",
+    "objective": "Pisi ruwayta ruway, qhawasqanta qillqaspa hap'iy.",
+    "explanation": "Maskanapaqqa ruwanchik, rikusqanchikta qillqanchik utaq dibujanchik. Mana hap'iptinchikqa qunqanchik. Hap'isqaqa ninan imata ruwasqanchikta, imataq pasasqanta.",
+    "example": "Huk muhuta huq'u algodonpi churani, hukta ch'aki algodonpi. Sapa punchaw rikusqayta dibujani.",
+    "guidedPractice": "Iskay muhuwan ruwayta ruway, kimsa punchawpi rikusqaykita dibujay.",
+    "learned": "Kunanqa ruwayta ruwani, qhawasqaytapas qillqaspa hap'ini.",
+    "id": "g1.science.qu.inquiry.l06",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Qillqaspa hap'iyqa…",
+        "options": [
+          "qhawasqanchikta qillqay utaq dibujaymi",
+          "watuymi",
+          "qunqaymi",
+          "qupyaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qhawasqanchikta qillqay."
+      },
+      {
+        "prompt": "Qhawasqayta mana hap'iptiyqa…",
+        "options": [
+          "qunqayta atini",
+          "kikinllata yuyani",
+          "allinyan",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Facilta qunqakun."
+      },
+      {
+        "prompt": "Muhukunawan ruwaypi, ¿imataq tikran?",
+        "options": [
+          "huq'u icha ch'aki algodon",
+          "yachay wasipa llimphin",
+          "hora",
+          "yachachiq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huq'u kayninmi tikran."
+      },
+      {
+        "prompt": "¿Mayqin muhutaq wiñanman?",
+        "options": [
+          "huq'u algodonpi kaq",
+          "ch'aki algodonpi kaq",
+          "manam mayqinpas",
+          "iskaynin kikin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huq'uyuq kaqmi."
+      },
+      {
+        "prompt": "Hap'isqaqa ninan…",
+        "options": [
+          "imata ruwasqanchikta, imataq pasasqanta",
+          "sutillanta",
+          "mana imatapas",
+          "yuyayninchikllata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Imata ruwasqanta, pasasqanta."
+      },
+      {
+        "prompt": "Dibujowan hap'iyqa…",
+        "options": [
+          "chanin ñanmi",
+          "mana valeqmi",
+          "harkasqam",
+          "artepaqllam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ñawpaq ñiqipi chaninmi."
+      },
+      {
+        "prompt": "Huk punchaw qillqayta qunqaptiyqa…",
+        "options": [
+          "chay willakuy pisisqanta qillqani",
+          "willakuyta yanqa ruwani",
+          "llapanta pichani",
+          "manaña qatinichu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pisisqanta rikuchinchik."
+      },
+      {
+        "prompt": "Tupachinapaqqa iskaynin muhuqa…",
+        "options": [
+          "kikin pachapi, kikin k'anchaypi kanan",
+          "ancha hukniray pachapi kanan",
+          "hukniray muhu kanan",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwasqanchiklla tikrananmi."
+      },
+      {
+        "prompt": "Hap'isqakunaqa imapaqmi?",
+        "options": [
+          "tukuy yuyayta hap'inapaq",
+          "sumaqchanapaq",
+          "mana imapaq",
+          "pukllanapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rikusqawan tukuchinapaq."
+      },
+      {
+        "prompt": "Hap'isqapi punchawta qillqayqa yanapan…",
+        "options": [
+          "haykap pasasqanta yachayta",
+          "mana imapaq",
+          "llasayta",
+          "yachay wasi tupuyta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pachapi churayta."
+      }
+    ]
+  },
+  {
+    "title": "Tarisqayta willani",
+    "objective": "Maskasqaypa lluqsiyninta pisimanta willay.",
+    "explanation": "Maskay tukuypiqa imata yachayta munasqanchikta, imata ruwasqanchikta, imataq tarisqanchikta willanchik. Rimaspa, dibujowan, cartelwan willayta atinchik. Chaninqa qhawasqallanchikta niymi.",
+    "example": "«Mayqin muhu wiñananta yachayta munarqani. Hukta huq'u algodonpi, hukta ch'akipi churarqani. Huq'u algodonpi kaqmi wiñarqa.»",
+    "guidedPractice": "Muhukunawan ruwasqaykipa lluqsiyninta aylluykiman willay.",
+    "learned": "Kunanqa imata yachayta munasqayta, imata ruwasqayta, tarisqaytapas willani.",
+    "id": "g1.science.qu.inquiry.l07",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Maskasqayta willaspa nini…",
+        "options": [
+          "imata yachayta munasqayta, ruwasqayta, tarisqayta",
+          "sutillanta",
+          "mana imatapas",
+          "ñawpaqta yuyasqayta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tapukuyta, ruwayta, lluqsiyta."
+      },
+      {
+        "prompt": "Willayta atini…",
+        "options": [
+          "dibujowan, cartelwan, rimaspa",
+          "qaparillawan",
+          "yupaykunallawan",
+          "mana imawanpas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dibujowan, cartelwan, rimaspa."
+      },
+      {
+        "prompt": "Willanaymi…",
+        "options": [
+          "qhawasqallayta",
+          "munasqay pasananta",
+          "masiypa nisqanta",
+          "mayqintapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qhawasqallanchikta."
+      },
+      {
+        "prompt": "Lluqsiynin suyasqay mana kaptinqa…",
+        "options": [
+          "chaytapas willani",
+          "tikrani",
+          "pakani",
+          "mana imata nini"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaynapas willanchik."
+      },
+      {
+        "prompt": "Rikuchiypi, ¿imataq wiñarqa?",
+        "options": [
+          "huq'u algodonpi muhu",
+          "ch'aki muhu",
+          "manam mayqinpas",
+          "iskaynin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huq'u algodonpi kaq."
+      },
+      {
+        "prompt": "Willanapaq cartelqa kanan…",
+        "options": [
+          "ch'uya qillqayuq, dibujoyuq",
+          "ancha uchuy qillqayuq",
+          "sumaqchaqllayuq",
+          "mana imayuq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ch'uya qillqayuq, dibujoyuq."
+      },
+      {
+        "prompt": "Pipas ruwasqaymanta tapuptin, kutichini…",
+        "options": [
+          "hap'isqaywan",
+          "yanqa ruwaspa",
+          "hukpa nisqanwan",
+          "mana imawanpas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hap'isqaywan."
+      },
+      {
+        "prompt": "Willayqa imapaqmi?",
+        "options": [
+          "hukkuna riqsinanpaq, qhawananpaq",
+          "pakanapaq",
+          "mana imapaq",
+          "llallinapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rakinapaq, qhawanapaq."
+      },
+      {
+        "prompt": "Huk huñu hukniray lluqsiyta tariptinqa…",
+        "options": [
+          "ruwasqanchikta tupachinam",
+          "hukninqa llullakun",
+          "mana imapas",
+          "maqanakunam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwasqanchikta tupachinchik."
+      },
+      {
+        "prompt": "Maskaypa tukuy ñiqinqa…",
+        "options": [
+          "lluqsiykunata willay",
+          "tapukuyta ruway",
+          "qillqaspa hap'iy",
+          "ñawpaqta niy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lluqsiykunata willay."
+      }
+    ]
+  },
+  {
+    "title": "Maskaspa hawkalla kani",
+    "objective": "Maskay ruwaykunapi hawka kana kamachikuykunata riqsiy.",
+    "explanation": "Maskaspaqa allinta kanchik: mana riqsisqa imakunata mana mallinchikchu, ninata, k'anchay cableta hatun runa mana kaptin mana llapchanchikchu, tukuspa makita maqchikunchik, imapas hich'akuptin willanchik.",
+    "example": "Q'uñi yakuwan ruwanapaq, Rosaqa mamanmanta yanapayta mañakun, sapallan mankata mana llapchanchu.",
+    "guidedPractice": "Hamuq ruwayniykipi iskay waqaychakuymanta niy.",
+    "learned": "Kunanqa maskaspa imayna waqaychakunay yachani.",
+    "id": "g1.science.qu.inquiry.l08",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, indaga mediante métodos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Maskaspa manam ruwanaychu…",
+        "options": [
+          "mana riqsisqa imakunata malliy",
+          "qhaway",
+          "qillqay",
+          "tupuy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mana riqsisqaqa mana mallinachu."
+      },
+      {
+        "prompt": "Q'uñi yakuwan llamk'anaypaq munani…",
+        "options": [
+          "hatun runapa yanapayninta",
+          "sapallay ruwayta",
+          "utqayta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hatun runapa yanapaynin."
+      },
+      {
+        "prompt": "Ruwayta tukuspa allinmi…",
+        "options": [
+          "makita maqchikuy",
+          "mana maqchikuspa mikhuy",
+          "llapanta qhilli waqaychay",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Makita maqchikuy."
+      },
+      {
+        "prompt": "Imapas hich'akuptin, ruwanay…",
+        "options": [
+          "willay, allinta pichay",
+          "upallay",
+          "sarunchay",
+          "ripuy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Willay, allinta pichay."
+      },
+      {
+        "prompt": "Mana riqsisqa frascota kikinmanta muskiyqa…",
+        "options": [
+          "manchakuypaq kanman",
+          "necesariomi",
+          "ruwanam",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Manchakuypaq kanman."
+      },
+      {
+        "prompt": "Cablekuna, enchufekunaqa llapchakun…",
+        "options": [
+          "hatun runawanlla, allinta",
+          "wiñaypaq munayninchikpi",
+          "huq'u makiwan",
+          "mana haykappas chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hatun runawanlla."
+      },
+      {
+        "prompt": "Huk vidrio p'akikuptin…",
+        "options": [
+          "hatun runaman willani, sapallay mana huqarinichu",
+          "makiywan huqarini",
+          "pakani",
+          "sarunchani"
+        ],
+        "correctIndex": 0,
+        "explanation": "Willay; sapallayki mana huqarinachu."
+      },
+      {
+        "prompt": "Mesapi allin churasqa llamk'ayqa…",
+        "options": [
+          "urmaykunata hark'an",
+          "mana valenchu",
+          "pachata qichun",
+          "kikinllam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Urmaykunata hark'an."
+      },
+      {
+        "prompt": "Ruwaypi yurakuna, uywakunaqa…",
+        "options": [
+          "allinta hap'ikun",
+          "maqakun",
+          "wikch'ukun",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allinta hap'inchik."
+      },
+      {
+        "prompt": "Maskaspa hawka kayqa…",
+        "options": [
+          "ciencia llamk'aypa ñiqinmi",
+          "harkaqmi",
+          "hatunkunapaqllam",
+          "mana necesariochu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llamk'aypa ñiqinmi."
+      }
+    ]
+  },
+  {
+    "title": "Seres vivos y cosas sin vida",
+    "objective": "Distinguir seres vivos de objetos sin vida por sus características.",
+    "explanation": "Los seres vivos nacen, crecen, se alimentan, respiran y pueden tener hijos: personas, animales y plantas. Las cosas sin vida no hacen nada de eso: una piedra, una mesa, el agua.",
+    "example": "El cuy come, crece y tiene hijos: es un ser vivo. La olla no crece ni se alimenta: no tiene vida.",
+    "guidedPractice": "Nombra tres seres vivos y tres cosas sin vida de tu casa.",
+    "learned": "Ahora distingo los seres vivos de las cosas sin vida.",
+    "id": "g1.science.es.explanation.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "¿Cuál es un ser vivo?",
+        "options": [
+          "el cuy",
+          "la olla",
+          "la piedra",
+          "la mesa"
+        ],
+        "correctIndex": 0,
+        "explanation": "El cuy nace, crece y se alimenta."
+      },
+      {
+        "prompt": "¿Cuál NO es un ser vivo?",
+        "options": [
+          "la piedra",
+          "la planta",
+          "el perro",
+          "la persona"
+        ],
+        "correctIndex": 0,
+        "explanation": "La piedra no tiene vida."
+      },
+      {
+        "prompt": "Los seres vivos…",
+        "options": [
+          "nacen, crecen y se alimentan",
+          "solo brillan",
+          "no cambian",
+          "se fabrican"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nacen, crecen y se alimentan."
+      },
+      {
+        "prompt": "Una planta es…",
+        "options": [
+          "un ser vivo",
+          "un objeto sin vida",
+          "una herramienta",
+          "un mineral"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es un ser vivo."
+      },
+      {
+        "prompt": "El agua de la acequia es…",
+        "options": [
+          "algo sin vida",
+          "un ser vivo",
+          "un animal",
+          "una planta"
+        ],
+        "correctIndex": 0,
+        "explanation": "No tiene vida."
+      },
+      {
+        "prompt": "Los seres vivos necesitan…",
+        "options": [
+          "alimento y agua",
+          "pilas",
+          "pintura",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Alimento y agua."
+      },
+      {
+        "prompt": "Un árbol crece porque…",
+        "options": [
+          "es un ser vivo",
+          "alguien lo estira",
+          "es de madera",
+          "no crece"
+        ],
+        "correctIndex": 0,
+        "explanation": "Porque está vivo."
+      },
+      {
+        "prompt": "Una silla de madera…",
+        "options": [
+          "ya no es un ser vivo",
+          "está viva",
+          "crece",
+          "respira"
+        ],
+        "correctIndex": 0,
+        "explanation": "La madera trabajada ya no vive."
+      },
+      {
+        "prompt": "Las personas somos…",
+        "options": [
+          "seres vivos",
+          "objetos",
+          "minerales",
+          "máquinas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Somos seres vivos."
+      },
+      {
+        "prompt": "¿Qué tienen en común el perro y la papa?",
+        "options": [
+          "los dos son seres vivos",
+          "los dos ladran",
+          "los dos caminan",
+          "ninguno crece"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ambos son seres vivos."
+      }
+    ]
+  },
+  {
+    "title": "Las partes de una planta",
+    "objective": "Reconocer raíz, tallo, hojas, flor y fruto, y su función.",
+    "explanation": "La planta tiene raíz (sujeta y toma agua), tallo (sostiene y lleva el agua), hojas (reciben la luz), flor y fruto (sirven para dar nuevas semillas).",
+    "example": "En la planta de papa, la raíz está bajo tierra; las hojas, arriba, reciben el sol.",
+    "guidedPractice": "Observa una planta de tu casa y señala su raíz, tallo y hojas.",
+    "learned": "Ahora reconozco las partes de la planta y para qué sirven.",
+    "id": "g1.science.es.explanation.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "La parte que toma agua del suelo es…",
+        "options": [
+          "la raíz",
+          "la hoja",
+          "la flor",
+          "el fruto"
+        ],
+        "correctIndex": 0,
+        "explanation": "La raíz absorbe agua."
+      },
+      {
+        "prompt": "La parte que sostiene la planta es…",
+        "options": [
+          "el tallo",
+          "la raíz",
+          "la flor",
+          "la semilla"
+        ],
+        "correctIndex": 0,
+        "explanation": "El tallo la sostiene."
+      },
+      {
+        "prompt": "Las hojas reciben…",
+        "options": [
+          "la luz del sol",
+          "la lluvia solamente",
+          "el viento solo",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Reciben la luz."
+      },
+      {
+        "prompt": "Del fruto se obtienen…",
+        "options": [
+          "semillas",
+          "piedras",
+          "raíces",
+          "hojas secas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Semillas para nuevas plantas."
+      },
+      {
+        "prompt": "¿Dónde está la raíz?",
+        "options": [
+          "bajo la tierra",
+          "en el aire",
+          "en la flor",
+          "en la hoja"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bajo la tierra."
+      },
+      {
+        "prompt": "Si cortamos la raíz, la planta…",
+        "options": [
+          "no puede tomar agua",
+          "crece más",
+          "florece",
+          "no cambia"
+        ],
+        "correctIndex": 0,
+        "explanation": "No puede absorber agua."
+      },
+      {
+        "prompt": "La flor sirve para…",
+        "options": [
+          "formar el fruto y las semillas",
+          "sostener",
+          "tomar agua",
+          "dar sombra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para formar fruto y semillas."
+      },
+      {
+        "prompt": "El tallo también…",
+        "options": [
+          "lleva el agua hacia las hojas",
+          "come",
+          "ladra",
+          "camina"
+        ],
+        "correctIndex": 0,
+        "explanation": "Conduce el agua."
+      },
+      {
+        "prompt": "Si una planta no recibe luz…",
+        "options": [
+          "crece débil",
+          "crece mejor",
+          "no le afecta",
+          "da más frutos"
+        ],
+        "correctIndex": 0,
+        "explanation": "La luz es necesaria."
+      },
+      {
+        "prompt": "Las partes de la planta trabajan…",
+        "options": [
+          "juntas para que viva",
+          "cada una sola sin relación",
+          "en contra",
+          "nunca"
+        ],
+        "correctIndex": 0,
+        "explanation": "Funcionan juntas."
+      }
+    ]
+  },
+  {
+    "title": "Los animales y su alimento",
+    "objective": "Relacionar animales con su alimento y su utilidad en la comunidad.",
+    "explanation": "Algunos animales comen pasto y plantas (oveja, vaca, cuy); otros comen carne (zorro, gato) y otros comen de todo (cerdo, gallina). En la comunidad nos dan lana, leche, carne, huevos o ayuda en el trabajo.",
+    "example": "La oveja come pasto y nos da lana. La gallina come maíz e insectos y nos da huevos.",
+    "guidedPractice": "Nombra un animal de tu casa, qué come y qué nos da.",
+    "learned": "Ahora relaciono cada animal con su alimento y su utilidad.",
+    "id": "g1.science.es.explanation.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "La oveja come…",
+        "options": [
+          "pasto",
+          "carne",
+          "piedras",
+          "lana"
+        ],
+        "correctIndex": 0,
+        "explanation": "Come pasto."
+      },
+      {
+        "prompt": "La oveja nos da…",
+        "options": [
+          "lana",
+          "huevos",
+          "miel",
+          "madera"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nos da lana."
+      },
+      {
+        "prompt": "La gallina nos da…",
+        "options": [
+          "huevos",
+          "lana",
+          "leche",
+          "cuero"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huevos."
+      },
+      {
+        "prompt": "La vaca nos da…",
+        "options": [
+          "leche",
+          "huevos",
+          "lana",
+          "miel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Leche."
+      },
+      {
+        "prompt": "El cuy come…",
+        "options": [
+          "alfalfa y pasto",
+          "carne",
+          "piedras",
+          "plástico"
+        ],
+        "correctIndex": 0,
+        "explanation": "Alfalfa y pasto."
+      },
+      {
+        "prompt": "Un animal que come carne es…",
+        "options": [
+          "el zorro",
+          "la oveja",
+          "la vaca",
+          "el cuy"
+        ],
+        "correctIndex": 0,
+        "explanation": "El zorro es carnívoro."
+      },
+      {
+        "prompt": "La llama ayuda en…",
+        "options": [
+          "cargar y da lana",
+          "poner huevos",
+          "dar leche de vaca",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Carga y da fibra."
+      },
+      {
+        "prompt": "Si un animal no recibe agua…",
+        "options": [
+          "se enferma",
+          "crece más",
+          "no le pasa nada",
+          "come más"
+        ],
+        "correctIndex": 0,
+        "explanation": "El agua es necesaria."
+      },
+      {
+        "prompt": "Los animales de la casa necesitan…",
+        "options": [
+          "alimento, agua y limpieza",
+          "solo gritos",
+          "nada",
+          "golpes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Alimento, agua y aseo."
+      },
+      {
+        "prompt": "La abeja produce…",
+        "options": [
+          "miel",
+          "leche",
+          "lana",
+          "huevos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Miel."
+      }
+    ]
+  },
+  {
+    "title": "El día, la noche y el clima",
+    "objective": "Explicar el día y la noche y describir el clima del lugar.",
+    "explanation": "De día vemos el Sol y hay luz; de noche vemos la Luna y las estrellas. El clima cambia: puede haber sol, lluvia, viento, frío o helada. Nos vestimos según el clima.",
+    "example": "En la mañana hace sol y en la tarde llueve: hay que llevar abrigo y manta.",
+    "guidedPractice": "Observa el cielo y di qué clima hay hoy.",
+    "learned": "Ahora explico el día y la noche y describo el clima.",
+    "id": "g1.science.es.explanation.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "De día hay luz porque…",
+        "options": [
+          "está el Sol",
+          "está la Luna",
+          "hay estrellas",
+          "hay focos"
+        ],
+        "correctIndex": 0,
+        "explanation": "El Sol ilumina."
+      },
+      {
+        "prompt": "De noche vemos…",
+        "options": [
+          "la Luna y las estrellas",
+          "el Sol",
+          "el arcoíris",
+          "nada nunca"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Luna y las estrellas."
+      },
+      {
+        "prompt": "Si está lloviendo conviene llevar…",
+        "options": [
+          "algo para la lluvia",
+          "ropa de verano solo",
+          "sandalias",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Protegerse de la lluvia."
+      },
+      {
+        "prompt": "La helada ocurre cuando…",
+        "options": [
+          "hace mucho frío de noche",
+          "hace mucho calor",
+          "llueve fuerte",
+          "hay viento tibio"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con frío intenso nocturno."
+      },
+      {
+        "prompt": "Si hace mucho sol conviene…",
+        "options": [
+          "protegerse la cabeza y tomar agua",
+          "correr sin agua",
+          "no usar sombrero nunca",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Protegerse y hidratarse."
+      },
+      {
+        "prompt": "El clima…",
+        "options": [
+          "cambia durante el año",
+          "nunca cambia",
+          "es igual en todo el Perú",
+          "depende del color de la ropa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cambia con las estaciones."
+      },
+      {
+        "prompt": "Las heladas pueden dañar…",
+        "options": [
+          "los cultivos",
+          "las piedras",
+          "las ollas",
+          "los cuadernos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dañan los cultivos."
+      },
+      {
+        "prompt": "Después del día viene…",
+        "options": [
+          "la noche",
+          "otro día igual sin noche",
+          "la lluvia siempre",
+          "el invierno"
+        ],
+        "correctIndex": 0,
+        "explanation": "Viene la noche."
+      },
+      {
+        "prompt": "Para saber el clima de hoy…",
+        "options": [
+          "observo el cielo o escucho el pronóstico",
+          "adivino",
+          "pregunto al perro",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se observa o se consulta."
+      },
+      {
+        "prompt": "En época de lluvias, los caminos…",
+        "options": [
+          "pueden estar resbalosos",
+          "están más limpios siempre",
+          "no cambian",
+          "se secan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pueden estar resbalosos."
+      }
+    ]
+  },
+  {
+    "title": "El agua cambia de estado",
+    "objective": "Reconocer que el agua puede ser líquida, sólida o vapor.",
+    "explanation": "El agua del río es líquida. Con mucho frío se congela y se vuelve hielo, que es sólido. Con mucho calor hierve y sale vapor. El agua sigue siendo agua, solo cambia su estado.",
+    "example": "Al hervir agua en la olla sale vapor; en la madrugada de helada, el charco tiene hielo.",
+    "guidedPractice": "Observa un vaso con agua y di en qué estado está.",
+    "learned": "Ahora reconozco los estados del agua: líquida, sólida y vapor.",
+    "id": "g1.science.es.explanation.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "El agua del río está en estado…",
+        "options": [
+          "líquido",
+          "sólido",
+          "vapor",
+          "ninguno"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es líquida."
+      },
+      {
+        "prompt": "El hielo es agua en estado…",
+        "options": [
+          "sólido",
+          "líquido",
+          "vapor",
+          "gaseoso tibio"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sólido."
+      },
+      {
+        "prompt": "Al hervir el agua sale…",
+        "options": [
+          "vapor",
+          "hielo",
+          "piedra",
+          "tierra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sale vapor."
+      },
+      {
+        "prompt": "El agua se congela cuando…",
+        "options": [
+          "hace mucho frío",
+          "hace mucho calor",
+          "hay viento tibio",
+          "llueve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con mucho frío."
+      },
+      {
+        "prompt": "Cuando el agua cambia de estado…",
+        "options": [
+          "sigue siendo agua",
+          "se convierte en otra cosa",
+          "desaparece para siempre",
+          "se vuelve tierra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sigue siendo agua."
+      },
+      {
+        "prompt": "En una madrugada de helada, el charco…",
+        "options": [
+          "puede tener hielo",
+          "hierve",
+          "se evapora todo",
+          "no cambia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Puede congelarse."
+      },
+      {
+        "prompt": "El vapor se forma con…",
+        "options": [
+          "calor",
+          "frío",
+          "viento frío",
+          "oscuridad"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con calor."
+      },
+      {
+        "prompt": "Si dejo hielo al sol…",
+        "options": [
+          "se derrite y vuelve a ser líquido",
+          "se queda igual",
+          "se vuelve piedra",
+          "se evapora sin derretirse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se derrite."
+      },
+      {
+        "prompt": "La ropa mojada se seca porque el agua…",
+        "options": [
+          "se evapora",
+          "se congela",
+          "se vuelve hielo",
+          "se la toma el sol en forma de piedra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se evapora."
+      },
+      {
+        "prompt": "Para hervir agua necesito…",
+        "options": [
+          "ayuda de un adulto",
+          "hacerlo solo",
+          "nada",
+          "agua del charco"
+        ],
+        "correctIndex": 0,
+        "explanation": "Siempre con un adulto."
+      }
+    ]
+  },
+  {
+    "title": "Mi cuerpo y mis huesos",
+    "objective": "Reconocer partes del cuerpo y la función de huesos y músculos.",
+    "explanation": "Nuestro cuerpo tiene cabeza, tronco y extremidades. Dentro están los huesos, que lo sostienen, y los músculos, que nos permiten movernos. Comer bien y moverse mantiene el cuerpo fuerte.",
+    "example": "Al caminar, los huesos de las piernas sostienen el cuerpo y los músculos los mueven.",
+    "guidedPractice": "Toca tu brazo y siente el hueso duro y el músculo blando.",
+    "learned": "Ahora reconozco partes de mi cuerpo y qué hacen huesos y músculos.",
+    "id": "g1.science.es.explanation.l06",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Los huesos sirven para…",
+        "options": [
+          "sostener el cuerpo",
+          "ver",
+          "oír",
+          "comer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sostienen el cuerpo."
+      },
+      {
+        "prompt": "Los músculos nos permiten…",
+        "options": [
+          "movernos",
+          "crecer el pelo",
+          "oler",
+          "ver colores"
+        ],
+        "correctIndex": 0,
+        "explanation": "Movernos."
+      },
+      {
+        "prompt": "Las partes principales del cuerpo son…",
+        "options": [
+          "cabeza, tronco y extremidades",
+          "solo manos y pies",
+          "solo cabeza",
+          "huesos y nada más"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cabeza, tronco y extremidades."
+      },
+      {
+        "prompt": "Al tocar tu brazo, lo duro es…",
+        "options": [
+          "el hueso",
+          "el músculo",
+          "la piel sola",
+          "el pelo"
+        ],
+        "correctIndex": 0,
+        "explanation": "El hueso es lo duro."
+      },
+      {
+        "prompt": "Para tener huesos fuertes conviene…",
+        "options": [
+          "comer bien y moverse",
+          "no comer",
+          "dormir todo el día",
+          "no caminar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Buena alimentación y movimiento."
+      },
+      {
+        "prompt": "Si me duele un hueso después de un golpe…",
+        "options": [
+          "aviso a un adulto",
+          "sigo jugando igual",
+          "lo escondo",
+          "no digo nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avisar a un adulto."
+      },
+      {
+        "prompt": "La cabeza protege…",
+        "options": [
+          "el cerebro",
+          "el estómago",
+          "los pulmones",
+          "las piernas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Protege el cerebro."
+      },
+      {
+        "prompt": "Las extremidades son…",
+        "options": [
+          "brazos y piernas",
+          "ojos y orejas",
+          "huesos del pecho",
+          "dientes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Brazos y piernas."
+      },
+      {
+        "prompt": "El movimiento del cuerpo es posible por…",
+        "options": [
+          "huesos y músculos trabajando juntos",
+          "solo los huesos",
+          "solo la piel",
+          "el pelo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huesos y músculos juntos."
+      },
+      {
+        "prompt": "Jugar y correr ayuda a…",
+        "options": [
+          "fortalecer el cuerpo",
+          "debilitarlo",
+          "nada",
+          "crecer menos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fortalece el cuerpo."
+      }
+    ]
+  },
+  {
+    "title": "Alimentos que me nutren",
+    "objective": "Reconocer alimentos locales y agruparlos por su aporte.",
+    "explanation": "Para crecer necesitamos comer variado: alimentos que dan energía (papa, maíz, trigo), que ayudan a crecer (huevo, carne, queso, habas) y que protegen (frutas y verduras). Beber agua segura también es parte de alimentarse bien.",
+    "example": "Un plato completo puede llevar papa, un huevo y verduras de la chacra.",
+    "guidedPractice": "Nombra un alimento de energía, uno de crecimiento y una verdura de tu zona.",
+    "learned": "Ahora reconozco para qué sirve cada grupo de alimentos.",
+    "id": "g1.science.es.explanation.l07",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "La papa y el maíz nos dan sobre todo…",
+        "options": [
+          "energía",
+          "solo agua",
+          "nada",
+          "frío"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aportan energía."
+      },
+      {
+        "prompt": "El huevo y el queso ayudan a…",
+        "options": [
+          "crecer",
+          "dar sed",
+          "enfriarnos",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayudan a crecer."
+      },
+      {
+        "prompt": "Las frutas y verduras…",
+        "options": [
+          "protegen nuestra salud",
+          "no sirven",
+          "solo adornan",
+          "quitan energía"
+        ],
+        "correctIndex": 0,
+        "explanation": "Protegen la salud."
+      },
+      {
+        "prompt": "Un plato variado es mejor porque…",
+        "options": [
+          "aporta distintos nutrientes",
+          "es más bonito solamente",
+          "cuesta más",
+          "llena menos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aporta nutrientes variados."
+      },
+      {
+        "prompt": "El agua segura es…",
+        "options": [
+          "hervida o tratada",
+          "del charco",
+          "con tierra",
+          "con basura"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hervida o tratada."
+      },
+      {
+        "prompt": "Las habas y la carne aportan…",
+        "options": [
+          "lo que ayuda a crecer",
+          "solo azúcar",
+          "nada",
+          "frío"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayudan al crecimiento."
+      },
+      {
+        "prompt": "Comer solo golosinas…",
+        "options": [
+          "no nutre bien",
+          "es lo mejor",
+          "da más fuerza",
+          "reemplaza la comida"
+        ],
+        "correctIndex": 0,
+        "explanation": "No aporta lo necesario."
+      },
+      {
+        "prompt": "Antes de comer frutas hay que…",
+        "options": [
+          "lavarlas",
+          "soplarlas",
+          "frotarlas en la ropa",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lavarlas con agua limpia."
+      },
+      {
+        "prompt": "La quinua es un alimento…",
+        "options": [
+          "de nuestra zona, muy nutritivo",
+          "importado y sin valor",
+          "solo para animales",
+          "dañino"
+        ],
+        "correctIndex": 0,
+        "explanation": "Alimento local nutritivo."
+      },
+      {
+        "prompt": "Desayunar antes de la escuela ayuda a…",
+        "options": [
+          "atender mejor en clase",
+          "dormir en clase",
+          "nada",
+          "crecer menos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mejora la atención."
+      }
+    ]
+  },
+  {
+    "title": "Cuido mi salud",
+    "objective": "Reconocer prácticas que previenen enfermedades comunes.",
+    "explanation": "Para no enfermarnos: lavarse las manos, tomar agua hervida, cubrirse la boca al toser, abrigarse en el frío, dormir lo suficiente y acudir a la posta cuando hay fiebre o dolor fuerte.",
+    "example": "Teo tose y se cubre la boca con el codo para no contagiar a sus compañeros.",
+    "guidedPractice": "Nombra dos cosas que harás esta semana para cuidar tu salud.",
+    "learned": "Ahora conozco prácticas que cuidan mi salud y la de los demás.",
+    "id": "g1.science.es.explanation.l08",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Al toser conviene…",
+        "options": [
+          "cubrirse con el codo",
+          "toser al aire",
+          "no hacer nada",
+          "toser sobre la comida"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cubrirse con el codo."
+      },
+      {
+        "prompt": "Para evitar el dolor de estómago…",
+        "options": [
+          "tomar agua hervida y lavarse las manos",
+          "beber del charco",
+          "comer sin lavarse",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Agua segura e higiene."
+      },
+      {
+        "prompt": "Si tengo fiebre alta…",
+        "options": [
+          "debo ir a la posta",
+          "debo jugar afuera",
+          "no digo nada",
+          "me baño en el río"
+        ],
+        "correctIndex": 0,
+        "explanation": "Acudir a la posta."
+      },
+      {
+        "prompt": "En el frío conviene…",
+        "options": [
+          "abrigarse bien",
+          "andar sin ropa",
+          "mojarse",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Abrigarse."
+      },
+      {
+        "prompt": "Dormir lo suficiente ayuda a…",
+        "options": [
+          "defender el cuerpo",
+          "enfermarse más",
+          "nada",
+          "crecer menos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fortalece las defensas."
+      },
+      {
+        "prompt": "Si un compañero está enfermo…",
+        "options": [
+          "evito compartir su vaso y aviso a un adulto",
+          "tomo de su vaso",
+          "me burlo",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Evitar contagio y avisar."
+      },
+      {
+        "prompt": "Las vacunas sirven para…",
+        "options": [
+          "prevenir enfermedades",
+          "causar enfermedades",
+          "nada",
+          "crecer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Previenen enfermedades."
+      },
+      {
+        "prompt": "Lavarse las manos después del baño es…",
+        "options": [
+          "necesario",
+          "opcional",
+          "inútil",
+          "exagerado"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es necesario."
+      },
+      {
+        "prompt": "Si me duele mucho algo y no avisa nadie…",
+        "options": [
+          "debo contarlo a un adulto",
+          "aguantarlo callado",
+          "esconderme",
+          "jugar más"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contarlo a un adulto."
+      },
+      {
+        "prompt": "Cuidar mi salud también cuida…",
+        "options": [
+          "la de mis compañeros",
+          "nada más",
+          "solo a los grandes",
+          "al perro"
+        ],
+        "correctIndex": 0,
+        "explanation": "También a los demás."
+      }
+    ]
+  },
+  {
+    "title": "Kawsaqkuna, mana kawsaqkuna",
+    "objective": "Kawsaqkunata mana kawsaq imakunamanta rikunakuchiy.",
+    "explanation": "Kawsaqkunaqa paqarinku, wiñanku, mikhunku, samanku, wawayuqpas kanku: runakuna, uywakuna, yurakuna. Mana kawsaq imakunaqa chaykunata mana ruwankuchu: rumi, mesa, yaku.",
+    "example": "Quwiqa mikhun, wiñan, wawayuq kan: kawsaqmi. Mankaqa mana wiñanchu, mana mikhunchu: mana kawsaqchu.",
+    "guidedPractice": "Wasiykimanta kimsa kawsaqta, kimsa mana kawsaqta sutichay.",
+    "learned": "Kunanqa kawsaqkunata mana kawsaqkunamanta rikunakuchini.",
+    "id": "g1.science.qu.explanation.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "¿Mayqintaq kawsaq?",
+        "options": [
+          "quwi",
+          "manka",
+          "rumi",
+          "mesa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quwiqa paqarin, wiñan, mikhun."
+      },
+      {
+        "prompt": "¿Mayqintaq manam kawsaqchu?",
+        "options": [
+          "rumi",
+          "yura",
+          "allqu",
+          "runa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rumiqa mana kawsanchu."
+      },
+      {
+        "prompt": "Kawsaqkunaqa…",
+        "options": [
+          "paqarinku, wiñanku, mikhunku",
+          "k'anchallanku",
+          "mana tikrankuchu",
+          "ruwakunku"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paqarinku, wiñanku, mikhunku."
+      },
+      {
+        "prompt": "Yuraqa…",
+        "options": [
+          "kawsaqmi",
+          "mana kawsaq imam",
+          "llamk'ana ruwanam",
+          "mineralmi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kawsaqmi."
+      },
+      {
+        "prompt": "Yarqapi yakuqa…",
+        "options": [
+          "mana kawsaqmi",
+          "kawsaqmi",
+          "uywam",
+          "yuram"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mana kawsanchu."
+      },
+      {
+        "prompt": "Kawsaqkunaqa munanku…",
+        "options": [
+          "mikhunata, yakuta",
+          "pilakunata",
+          "llimphita",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mikhunata, yakuta."
+      },
+      {
+        "prompt": "Sach'aqa wiñan, imaraykuchus…",
+        "options": [
+          "kawsaqmi",
+          "pipas aysan",
+          "k'ullumanta",
+          "mana wiñanchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kawsasqanrayku."
+      },
+      {
+        "prompt": "K'ullumanta tiyanaqa…",
+        "options": [
+          "manaña kawsaqchu",
+          "kawsachkanmi",
+          "wiñan",
+          "saman"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llamk'achisqa k'ulluqa manaña kawsanchu."
+      },
+      {
+        "prompt": "Runakunaqa…",
+        "options": [
+          "kawsaqkunam",
+          "imakunam",
+          "mineralkunam",
+          "maquinakunam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kawsaqkunam."
+      },
+      {
+        "prompt": "¿Imataq allquwan papawan kikin?",
+        "options": [
+          "iskaynin kawsaqmi",
+          "iskaynin anyan",
+          "iskaynin purin",
+          "manam mayqinpas wiñanchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Iskaynin kawsaqmi."
+      }
+    ]
+  },
+  {
+    "title": "Yurapa ñiqinkuna",
+    "objective": "Saphita, tullunta, raphinkunata, t'ikanta, rurunta hinaspa ruwayninta riqsiy.",
+    "explanation": "Yuraqa saphiyuq (hap'in, yakuta chichin), tulluyuq (sayachin, yakuta apan), raphiyuq (k'anchayta chaskin), t'ikayuq, ruruyuq (musuq muhuta qun).",
+    "example": "Papa yurapiqa saphin allpa ukhupim; raphinkuna hanaqpi intita chaskin.",
+    "guidedPractice": "Wasiykipi huk yurata qhaway, saphinta, tullunta, raphinkunata rikuchiy.",
+    "learned": "Kunanqa yurapa ñiqinkunata, imapaq kasqantapas riqsini.",
+    "id": "g1.science.qu.explanation.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Allpamanta yakuta chichiq ñiqinqa…",
+        "options": [
+          "saphi",
+          "raphi",
+          "t'ika",
+          "ruru"
+        ],
+        "correctIndex": 0,
+        "explanation": "Saphim yakuta chichin."
+      },
+      {
+        "prompt": "Yurata sayachiq ñiqinqa…",
+        "options": [
+          "tullu",
+          "saphi",
+          "t'ika",
+          "muhu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tullum sayachin."
+      },
+      {
+        "prompt": "Raphikunaqa chaskinku…",
+        "options": [
+          "intipa k'anchayninta",
+          "parallata",
+          "wayrallata",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "K'anchayta chaskinku."
+      },
+      {
+        "prompt": "Rurumanta hap'inchik…",
+        "options": [
+          "muhukunata",
+          "rumikunata",
+          "saphikunata",
+          "ch'aki raphikunata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Musuq yurapaq muhukunata."
+      },
+      {
+        "prompt": "¿Maypim saphi?",
+        "options": [
+          "allpa ukhupi",
+          "wayrapi",
+          "t'ikapi",
+          "raphipi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allpa ukhupim."
+      },
+      {
+        "prompt": "Saphita kuchuptinchikqa, yuraqa…",
+        "options": [
+          "mana yakuta chichiyta atinchu",
+          "aswan wiñan",
+          "t'ikan",
+          "mana tikranchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mana yakuta chichiyta atinchu."
+      },
+      {
+        "prompt": "T'ikaqa imapaqmi?",
+        "options": [
+          "ruruta, muhuta ruwanapaq",
+          "sayachinapaq",
+          "yakuta chichinapaq",
+          "llanthuta qunapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruruta, muhuta ruwanapaq."
+      },
+      {
+        "prompt": "Tulluqa ruwanpas…",
+        "options": [
+          "yakuta raphikunaman apay",
+          "mikhuy",
+          "anyay",
+          "puriy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yakuta apan."
+      },
+      {
+        "prompt": "Yura k'anchayta mana chaskiptinqa…",
+        "options": [
+          "pisi kallpawan wiñan",
+          "aswan allin wiñan",
+          "mana imapas",
+          "aswan rurunta qun"
+        ],
+        "correctIndex": 0,
+        "explanation": "K'anchayqa necesariomi."
+      },
+      {
+        "prompt": "Yurapa ñiqinkunaqa llamk'anku…",
+        "options": [
+          "kuska kawsananpaq",
+          "sapanka sapaq",
+          "kontranpi",
+          "mana haykappas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kuska llamk'anku."
+      }
+    ]
+  },
+  {
+    "title": "Uywakuna, mikhunankuna",
+    "objective": "Uywakunata mikhunanwan, llaqtapi yanapayninwan tinkichiy.",
+    "explanation": "Wakin uywaqa qurata, yurakunata mikhun (uwiha, waka, quwi); wakintaq aychata mikhun (atuq, michi), wakintaq tukuyta (khuchi, wallpa). Llaqtapiqa millwata, lecheta, aychata, runtuta utaq llamk'aypi yanapayta quwanchik.",
+    "example": "Uwihaqa qurata mikhun, millwata quwanchik. Wallpaqa sarata, kurukunata mikhun, runtuta quwanchik.",
+    "guidedPractice": "Wasiykipi huk uywata sutichay, imata mikhusqanta, imata quwasqanta niy.",
+    "learned": "Kunanqa sapa uywata mikhunanwan, yanapayninwan tinkichini.",
+    "id": "g1.science.qu.explanation.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Uwihaqa mikhun…",
+        "options": [
+          "qurata",
+          "aychata",
+          "rumikunata",
+          "millwata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qurata mikhun."
+      },
+      {
+        "prompt": "Uwihaqa quwanchik…",
+        "options": [
+          "millwata",
+          "runtuta",
+          "miskita",
+          "k'ulluta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Millwata quwanchik."
+      },
+      {
+        "prompt": "Wallpaqa quwanchik…",
+        "options": [
+          "runtuta",
+          "millwata",
+          "lecheta",
+          "qarata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Runtuta."
+      },
+      {
+        "prompt": "Wakaqa quwanchik…",
+        "options": [
+          "lecheta",
+          "runtuta",
+          "millwata",
+          "miskita"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lecheta."
+      },
+      {
+        "prompt": "Quwiqa mikhun…",
+        "options": [
+          "alfalfata, qurata",
+          "aychata",
+          "rumikunata",
+          "plasticota"
+        ],
+        "correctIndex": 0,
+        "explanation": "Alfalfata, qurata."
+      },
+      {
+        "prompt": "Aychata mikhuq uywaqa…",
+        "options": [
+          "atuq",
+          "uwiha",
+          "waka",
+          "quwi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Atuqqa aycha mikhuqmi."
+      },
+      {
+        "prompt": "Llamaqa yanapan…",
+        "options": [
+          "q'ipiypi, millwatapas qun",
+          "runtu churaypi",
+          "waka leche quypi",
+          "mana imapi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Q'ipin, millwata qun."
+      },
+      {
+        "prompt": "Uywa yakuta mana chaskiptinqa…",
+        "options": [
+          "unqun",
+          "aswan wiñan",
+          "mana imapas",
+          "aswanta mikhun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yakuqa necesariomi."
+      },
+      {
+        "prompt": "Wasipi uywakunaqa munanku…",
+        "options": [
+          "mikhunata, yakuta, ch'uya kayta",
+          "qaparillata",
+          "mana imatapas",
+          "maqayta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mikhunata, yakuta, ch'uya kayta."
+      },
+      {
+        "prompt": "Uruqa ruwan…",
+        "options": [
+          "miskita",
+          "lecheta",
+          "millwata",
+          "runtuta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Miskita."
+      }
+    ]
+  },
+  {
+    "title": "Punchaw, tuta, pacha imayna kay",
+    "objective": "Punchawmanta, tutamanta willay, llaqtapa pachanta rikuchiy.",
+    "explanation": "Punchawpiqa Intita rikunchik, k'anchaymi kan; tutapiqa Killata, quyllurkunata rikunchik. Pachaqa tikrakun: inti, para, wayra, chiri utaq qasa kanman. Pachaman hina p'achakunchik.",
+    "example": "Paqarin intim, chisitaq paran: qhataranata, phullutapas apananchik.",
+    "guidedPractice": "Hanaq pachata qhaway, kunan ima pacha kasqanta niy.",
+    "learned": "Kunanqa punchawmanta, tutamanta willani, pachatapas rikuchini.",
+    "id": "g1.science.qu.explanation.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Punchawpi k'anchay kan, imaraykuchus…",
+        "options": [
+          "Intim kachkan",
+          "Killam kachkan",
+          "quyllurkunam kan",
+          "focokunam kan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Intim k'anchan."
+      },
+      {
+        "prompt": "Tutapi rikunchik…",
+        "options": [
+          "Killata, quyllurkunata",
+          "Intita",
+          "k'uychita",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Killata, quyllurkunata."
+      },
+      {
+        "prompt": "Parachkaptin allinmi apay…",
+        "options": [
+          "parapaq imatapas",
+          "ruphay pachapaq p'achallata",
+          "llanqhi usutata",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paramanta waqaychakuy."
+      },
+      {
+        "prompt": "Qasaqa kan…",
+        "options": [
+          "tutapi ancha chiri kaptin",
+          "ancha ruphay kaptin",
+          "hatun para kaptin",
+          "q'uñi wayra kaptin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tutapi ancha chiriwan."
+      },
+      {
+        "prompt": "Ancha inti kaptin allinmi…",
+        "options": [
+          "umata qhatay, yakuta upyay",
+          "mana yakuyuq phaway",
+          "mana haykappas chukuta churay",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qhatakuy, yakuta upyay."
+      },
+      {
+        "prompt": "Pachaqa…",
+        "options": [
+          "watapi tikrakun",
+          "mana haykappas tikranchu",
+          "llapa Perupi kikinmi",
+          "p'achapa llimphinmanta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mit'akunawan tikrakun."
+      },
+      {
+        "prompt": "Qasaqa waqllichinman…",
+        "options": [
+          "tarpusqakunata",
+          "rumikunata",
+          "mankakunata",
+          "cuadernokunata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tarpusqakunata waqllichin."
+      },
+      {
+        "prompt": "Punchawmanta qhipaman hamun…",
+        "options": [
+          "tuta",
+          "huk kikin punchaw mana tutayuq",
+          "wiñaypaq para",
+          "chiraw"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tutam hamun."
+      },
+      {
+        "prompt": "Kunan pacha imayna kasqanta yachanaypaq…",
+        "options": [
+          "hanaq pachata qhawani utaq willakuyta uyarini",
+          "watuni",
+          "allquta tapuni",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qhawanchik utaq tapunchik."
+      },
+      {
+        "prompt": "Para pachapi ñankunaqa…",
+        "options": [
+          "llusk'a kanman",
+          "wiñaypaq aswan ch'uya",
+          "mana tikranchu",
+          "ch'akin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llusk'a kanman."
+      }
+    ]
+  },
+  {
+    "title": "Yakuqa tikrakun",
+    "objective": "Yaku yaku kaynin, rit'i kaynin, wapsi kaynin kasqanta riqsiy.",
+    "explanation": "Mayupi yakuqa yaku kaypim. Ancha chiriwan qasan, chullunkum tukun, chayqa rumi hinam. Ancha q'uñiwan t'impun, wapsi lluqsin. Yakuqa yakullam, kayninllam tikrakun.",
+    "example": "Mankapi yaku t'impuptin wapsi lluqsin; qasa paqarinpiqa ch'arapapi chullunku kan.",
+    "guidedPractice": "Yakuyuq vasota qhaway, ima kaypi kasqanta niy.",
+    "learned": "Kunanqa yakupa kayninkunata riqsini: yaku, chullunku, wapsi.",
+    "id": "g1.science.qu.explanation.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Mayupi yakuqa kachkan…",
+        "options": [
+          "yaku kaypi",
+          "chullunku kaypi",
+          "wapsi kaypi",
+          "mana mayqinpipas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yaku kaypim."
+      },
+      {
+        "prompt": "Chullunkuqa yakum…",
+        "options": [
+          "rumi hina kaypi",
+          "yaku kaypi",
+          "wapsi kaypi",
+          "q'uñi wapsipi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rumi hina kaypi."
+      },
+      {
+        "prompt": "Yaku t'impuptin lluqsin…",
+        "options": [
+          "wapsi",
+          "chullunku",
+          "rumi",
+          "allpa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wapsim lluqsin."
+      },
+      {
+        "prompt": "Yakuqa qasan…",
+        "options": [
+          "ancha chiri kaptin",
+          "ancha q'uñi kaptin",
+          "q'uñi wayra kaptin",
+          "paraptin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ancha chiriwan."
+      },
+      {
+        "prompt": "Yaku kayninta tikraspa…",
+        "options": [
+          "yakullam kachkan",
+          "huk imaman tukun",
+          "wiñaypaq chinkan",
+          "allpaman tukun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yakullam kachkan."
+      },
+      {
+        "prompt": "Qasa paqarinpi ch'arapaqa…",
+        "options": [
+          "chullunkuyuq kanman",
+          "t'impun",
+          "llapan wapsiyan",
+          "mana tikranchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qasayta atin."
+      },
+      {
+        "prompt": "Wapsiqa ruwakun…",
+        "options": [
+          "q'uñiwan",
+          "chiriwan",
+          "chiri wayrawan",
+          "tutayaqwan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Q'uñiwan."
+      },
+      {
+        "prompt": "Chullunkuta intipi saqiptiyqa…",
+        "options": [
+          "chullun, yakuman kutin",
+          "kikinllam",
+          "rumiman tukun",
+          "mana chullunchu wapsiyan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chullunmi."
+      },
+      {
+        "prompt": "Huq'u p'acha ch'akin, yaku…",
+        "options": [
+          "wapsiyasqanrayku",
+          "qasasqanrayku",
+          "chullunkuman tukusqanrayku",
+          "intipa rumi hina upyasqanrayku"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wapsiyanmi."
+      },
+      {
+        "prompt": "Yakuta t'impuchinaypaq munani…",
+        "options": [
+          "hatun runapa yanapayninta",
+          "sapallay ruwayta",
+          "mana imatapas",
+          "ch'arapamanta yakuta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wiñaypaq hatun runawan."
+      }
+    ]
+  },
+  {
+    "title": "Kurkuy, tulluykuna",
+    "objective": "Kurkupa ñiqinkunata, tullukunapa, aychakunapa ruwayninta riqsiy.",
+    "explanation": "Kurkunchikqa umayuq, kurkuyuq, chaki makiyuqmi. Ukhupiqa tullukuna kan, chaykunam sayachin; aychakunapas kan, chaykunam kuyuchiwanchik. Allin mikhuy, kuyuriyqa kurkuta kallpanchan.",
+    "example": "Purispaqa chakipa tullunkuna kurkuta sayachin, aychakunataq kuyuchin.",
+    "guidedPractice": "Rikraykita llapchay, sinchi tulluta, llampu aychata musyay.",
+    "learned": "Kunanqa kurkuypa ñiqinkunata, tullukunapa, aychakunapa ruwayninta riqsini.",
+    "id": "g1.science.qu.explanation.l06",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Tullukunaqa imapaqmi?",
+        "options": [
+          "kurkuta sayachinapaq",
+          "rikunapaq",
+          "uyarinapaq",
+          "mikhunapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kurkuta sayachinku."
+      },
+      {
+        "prompt": "Aychakunaqa saqinku…",
+        "options": [
+          "kuyurinanchikta",
+          "chukcha wiñananta",
+          "muskiyta",
+          "llimphi rikuyta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kuyurinanchikta."
+      },
+      {
+        "prompt": "Kurkupa hatun ñiqinkunaqa…",
+        "options": [
+          "uma, kurku, chaki maki",
+          "makillawan chakilla",
+          "umalla",
+          "tullullawan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uma, kurku, chaki maki."
+      },
+      {
+        "prompt": "Rikraykita llapchaspa, sinchiqa…",
+        "options": [
+          "tullu",
+          "aycha",
+          "qarallan",
+          "chukcha"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tullum sinchi."
+      },
+      {
+        "prompt": "Sinchi tulluyuq kanaypaq allinmi…",
+        "options": [
+          "allin mikhuy, kuyuriy",
+          "mana mikhuy",
+          "tukuy punchaw puñuy",
+          "mana puriy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allin mikhuy, kuyuriy."
+      },
+      {
+        "prompt": "Takasqamanta qhipaman tulluy nanaptin…",
+        "options": [
+          "hatun runaman willani",
+          "kaqllata pukllani",
+          "pakani",
+          "mana imata nini"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hatun runaman willay."
+      },
+      {
+        "prompt": "Umaqa waqaychan…",
+        "options": [
+          "ñutqunta",
+          "wiksanta",
+          "surq'anninta",
+          "chakinta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ñutqunta waqaychan."
+      },
+      {
+        "prompt": "Chaki makikunaqa…",
+        "options": [
+          "rikrakunawan chakikuna",
+          "ñawiwan ninri",
+          "qhasqupa tullunkuna",
+          "kirukuna"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rikrakunawan chakikuna."
+      },
+      {
+        "prompt": "Kurkupa kuyuyninqa atikun…",
+        "options": [
+          "tullukuna, aychakuna kuska llamk'aptin",
+          "tullukunallawan",
+          "qarallawan",
+          "chukchawan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tullukunawan aychakunawan."
+      },
+      {
+        "prompt": "Pukllay, phawayqa yanapan…",
+        "options": [
+          "kurkuta kallpanchayta",
+          "pisiyachiyta",
+          "mana imapaq",
+          "pisi wiñayta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kurkuta kallpanchan."
+      }
+    ]
+  },
+  {
+    "title": "Kallpanchawaq mikhunakuna",
+    "objective": "Llaqtapa mikhunankunata riqsiy, imata quwasqanman hina huñuy.",
+    "explanation": "Wiñanapaqqa hukniray mikhunakunata mikhunanchik: kallpata quq mikhunakuna (papa, sara, trigo), wiñachiq mikhunakuna (runtu, aycha, queso, hawas), waqaychaq mikhunakuna (rurukuna, verdurakuna). Ch'uya yakuta upyaypas allin mikhuypa ñiqinmi.",
+    "example": "Hunt'asqa platoqa papayuq, huk runtuyuq, chakramanta verdurayuq kanman.",
+    "guidedPractice": "Kallpa quq mikhunata, wiñachiq mikhunata, llaqtaykipa verduranta sutichay.",
+    "learned": "Kunanqa sapa mikhuna huñupa imapaq kasqanta riqsini.",
+    "id": "g1.science.qu.explanation.l07",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Papawan saraqa astawan quwanchik…",
+        "options": [
+          "kallpata",
+          "yakullata",
+          "mana imatapas",
+          "chirita"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kallpata quwanchik."
+      },
+      {
+        "prompt": "Runtuwan quesoqa yanapan…",
+        "options": [
+          "wiñayta",
+          "ch'akichiyta",
+          "chirichiyta",
+          "mana imapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wiñayta yanapanku."
+      },
+      {
+        "prompt": "Rurukunawan verdurakunaqa…",
+        "options": [
+          "qhaliyninchikta waqaychanku",
+          "mana valenchu",
+          "sumaqchallankum",
+          "kallpata qichunku"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qhaliyta waqaychanku."
+      },
+      {
+        "prompt": "Hukniray mikhunayuq platoqa aswan allin, imaraykuchus…",
+        "options": [
+          "hukniray kallpakunata quwanchik",
+          "aswan sumaqllam",
+          "aswan chaniyuqmi",
+          "pisita hunt'an"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hukniray kallpakunata quwanchik."
+      },
+      {
+        "prompt": "Ch'uya yakuqa…",
+        "options": [
+          "t'impusqa utaq hampisqa",
+          "ch'arapamanta",
+          "allpayuq",
+          "qupayuq"
+        ],
+        "correctIndex": 0,
+        "explanation": "T'impusqa utaq hampisqa."
+      },
+      {
+        "prompt": "Hawaswan aychaqa quwanchik…",
+        "options": [
+          "wiñachiq kaqta",
+          "misk'illata",
+          "mana imatapas",
+          "chirita"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wiñayta yanapanku."
+      },
+      {
+        "prompt": "Misk'ikunallata mikhuyqa…",
+        "options": [
+          "mana allinta kallpanchanchu",
+          "aswan allinmi",
+          "aswan kallpata quwan",
+          "mikhuyta chaninchan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mana necesitasqanchikta quwanchu."
+      },
+      {
+        "prompt": "Rurukunata mikhunamanta ñawpaqta…",
+        "options": [
+          "maqchinanchik",
+          "phukunanchik",
+          "p'achapi qhaqunanchik",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ch'uya yakuwan maqchiy."
+      },
+      {
+        "prompt": "Quinuaqa huk mikhunam…",
+        "options": [
+          "llaqtanchikmanta, ancha kallpayuq",
+          "hawamanta, mana chaniyuq",
+          "uywakunapaqlla",
+          "waqllichiq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llaqtanchikmanta, kallpayuq."
+      },
+      {
+        "prompt": "Yachay wasiman rinaymanta ñawpaqta mikhuyqa yanapan…",
+        "options": [
+          "yachaypi aswan allin uyariyta",
+          "yachaypi puñuyta",
+          "mana imapaq",
+          "pisi wiñayta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uyariyta allinyachin."
+      }
+    ]
+  },
+  {
+    "title": "Qhaliyniyta waqaychani",
+    "objective": "Unquykunata hark'aq ruwaykunata riqsiy.",
+    "explanation": "Ama unqunapaq: makita maqchikuy, t'impusqa yakuta upyay, uhuspa simita qhatay, chiripi qhatakuy, allinta puñuy, ruphapakuy utaq hatun nanay kaptin hampina wasiman riy.",
+    "example": "Teoqa uhun, k'uchunwan simita qhatan, masikikunaman ama chayachinanpaq.",
+    "guidedPractice": "Kay semanapi qhaliyniykita waqaychanaykipaq iskay ruwayta sutichay.",
+    "learned": "Kunanqa qhaliyniyta, hukkunapatapas waqaychaq ruwaykunata riqsini.",
+    "id": "g1.science.qu.explanation.l08",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, explica el mundo físico basándose en conocimientos científicos, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Uhuspa allinmi…",
+        "options": [
+          "k'uchunwan qhatakuy",
+          "wayraman uhuy",
+          "mana imata ruway",
+          "mikhuna hawanpi uhuy"
+        ],
+        "correctIndex": 0,
+        "explanation": "K'uchunwan qhatakuy."
+      },
+      {
+        "prompt": "Wiksa nanayta hark'anapaq…",
+        "options": [
+          "t'impusqa yakuta upyay, makita maqchikuy",
+          "ch'arapamanta upyay",
+          "mana maqchikuspa mikhuy",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ch'uya yaku, ch'uya maki."
+      },
+      {
+        "prompt": "Ancha ruphapakuy kaptin…",
+        "options": [
+          "hampina wasiman riy",
+          "hawapi pukllay",
+          "mana imata niy",
+          "mayupi armakuy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hampina wasiman riy."
+      },
+      {
+        "prompt": "Chiripi allinmi…",
+        "options": [
+          "allinta qhatakuy",
+          "mana p'achayuq puriy",
+          "huq'uchakuy",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qhatakuy."
+      },
+      {
+        "prompt": "Allinta puñuyqa yanapan…",
+        "options": [
+          "kurkuta amachayta",
+          "aswan unquyta",
+          "mana imapaq",
+          "pisi wiñayta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amachayninchikta kallpanchan."
+      },
+      {
+        "prompt": "Masiy unqusqa kaptin…",
+        "options": [
+          "vasonmanta mana upyanichu, hatun runaman willani",
+          "vasonmanta upyani",
+          "asipayani",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ama chayachikuy, willay."
+      },
+      {
+        "prompt": "Vacunakunaqa imapaqmi?",
+        "options": [
+          "unquykunata hark'anapaq",
+          "unquchinapaq",
+          "mana imapaq",
+          "wiñanapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Unquykunata hark'anku."
+      },
+      {
+        "prompt": "Hisp'anamanta qhipaman makita maqchikuyqa…",
+        "options": [
+          "necesariomi",
+          "munayniypim",
+          "mana valeqmi",
+          "yallisqam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Necesariomi."
+      },
+      {
+        "prompt": "Imapas ancha nanawaptin, mana pipas willaptin…",
+        "options": [
+          "hatun runaman willanay",
+          "upallalla muchunay",
+          "pakakunay",
+          "aswan pukllanay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hatun runaman willay."
+      },
+      {
+        "prompt": "Qhaliyniyta waqaychayqa waqaychanpas…",
+        "options": [
+          "masikikunapa qhaliyninta",
+          "mana imatapas",
+          "hatunkunapallata",
+          "allquta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hukkunapatapas."
+      }
+    ]
+  },
+  {
+    "title": "Las cosas sirven para algo",
+    "objective": "Relacionar objetos tecnológicos con el problema que resuelven.",
+    "explanation": "Las personas crean objetos para resolver problemas: el balde para llevar agua, la lampa para mover tierra, el poncho para el frío. Cada objeto tiene una función.",
+    "example": "La lampa resuelve el problema de mover mucha tierra sin usar las manos.",
+    "guidedPractice": "Elige un objeto de tu casa y di qué problema resuelve.",
+    "learned": "Ahora relaciono cada objeto con el problema que resuelve.",
+    "id": "g1.science.es.technology.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "El balde sirve para resolver…",
+        "options": [
+          "cómo llevar agua",
+          "cómo cocinar carne",
+          "cómo abrigarse",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Permite transportar agua."
+      },
+      {
+        "prompt": "La lampa sirve para…",
+        "options": [
+          "mover tierra",
+          "cargar agua",
+          "tejer",
+          "alumbrar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mover tierra."
+      },
+      {
+        "prompt": "El poncho resuelve el problema de…",
+        "options": [
+          "el frío",
+          "la sed",
+          "el hambre",
+          "la oscuridad"
+        ],
+        "correctIndex": 0,
+        "explanation": "Protege del frío."
+      },
+      {
+        "prompt": "La olla sirve para…",
+        "options": [
+          "cocinar alimentos",
+          "sembrar",
+          "cargar leña",
+          "alumbrar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cocinar."
+      },
+      {
+        "prompt": "La linterna resuelve…",
+        "options": [
+          "la falta de luz",
+          "el frío",
+          "el hambre",
+          "la lluvia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Da luz."
+      },
+      {
+        "prompt": "Si un objeto no cumple su función…",
+        "options": [
+          "hay que arreglarlo o cambiarlo",
+          "sirve igual",
+          "se bota al río",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se arregla o se mejora."
+      },
+      {
+        "prompt": "Antes de crear un objeto hay que saber…",
+        "options": [
+          "qué problema resolverá",
+          "su color",
+          "su precio solamente",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "El problema que resolverá."
+      },
+      {
+        "prompt": "El batán resolvía el problema de…",
+        "options": [
+          "moler granos",
+          "llevar agua",
+          "abrigarse",
+          "alumbrar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moler granos."
+      },
+      {
+        "prompt": "La escoba resuelve…",
+        "options": [
+          "cómo limpiar el piso",
+          "cómo cocinar",
+          "cómo medir",
+          "cómo contar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Permite limpiar."
+      },
+      {
+        "prompt": "Los objetos tecnológicos son creados por…",
+        "options": [
+          "las personas",
+          "los animales",
+          "la lluvia",
+          "nadie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Por las personas."
+      }
+    ]
+  },
+  {
+    "title": "Identifico un problema de mi aula",
+    "objective": "Reconocer un problema cotidiano que pueda resolverse con un objeto.",
+    "explanation": "Para diseñar una solución primero hay que ver bien el problema: qué pasa, a quién afecta y cuándo ocurre. Un problema bien descrito es más fácil de resolver.",
+    "example": "Problema: los lápices se caen y se pierden porque no hay dónde guardarlos.",
+    "guidedPractice": "Nombra un problema real de tu aula y di a quién afecta.",
+    "learned": "Ahora identifico y describo un problema que puedo resolver.",
+    "id": "g1.science.es.technology.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Antes de diseñar una solución hay que…",
+        "options": [
+          "describir bien el problema",
+          "comprar materiales",
+          "dibujar bonito",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Primero describir el problema."
+      },
+      {
+        "prompt": "«Los lápices se pierden» es…",
+        "options": [
+          "un problema",
+          "una solución",
+          "un material",
+          "un dibujo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es el problema."
+      },
+      {
+        "prompt": "Un problema bien descrito dice…",
+        "options": [
+          "qué pasa y a quién afecta",
+          "solo el nombre",
+          "el precio",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qué pasa y a quién afecta."
+      },
+      {
+        "prompt": "¿Cuál es un problema del aula?",
+        "options": [
+          "la basura queda en el piso",
+          "la maestra enseña",
+          "hay cuadernos",
+          "el patio es grande"
+        ],
+        "correctIndex": 0,
+        "explanation": "La basura en el piso es un problema."
+      },
+      {
+        "prompt": "Si no sé a quién afecta el problema…",
+        "options": [
+          "conviene observar más",
+          "igual diseño",
+          "no importa",
+          "lo invento"
+        ],
+        "correctIndex": 0,
+        "explanation": "Observar más."
+      },
+      {
+        "prompt": "Un problema puede resolverse…",
+        "options": [
+          "con un objeto o un acuerdo",
+          "solo con dinero",
+          "nunca",
+          "solo por el profesor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con un objeto o un acuerdo."
+      },
+      {
+        "prompt": "«Quiero un juguete nuevo» es…",
+        "options": [
+          "un deseo, no un problema del aula",
+          "un problema grave",
+          "una solución",
+          "un material"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es un deseo."
+      },
+      {
+        "prompt": "Observar cuándo ocurre el problema sirve para…",
+        "options": [
+          "entenderlo mejor",
+          "nada",
+          "olvidarlo",
+          "copiar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayuda a entenderlo."
+      },
+      {
+        "prompt": "Si dos problemas aparecen a la vez…",
+        "options": [
+          "elijo uno para empezar",
+          "resuelvo los dos sin pensar",
+          "abandono",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se empieza por uno."
+      },
+      {
+        "prompt": "Describir el problema es parte de…",
+        "options": [
+          "diseñar una solución",
+          "jugar",
+          "medir",
+          "cantar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Del proceso de diseño."
+      }
+    ]
+  },
+  {
+    "title": "Diseño mi solución con un dibujo",
+    "objective": "Representar una solución tecnológica con un dibujo y sus partes.",
+    "explanation": "Antes de construir dibujamos la idea: cómo será, qué partes tendrá y de qué tamaño. El dibujo ayuda a ver si la idea funciona antes de gastar materiales.",
+    "example": "Para guardar los lápices dibujo un porta-lápices de botella cortada, con base ancha para que no se caiga.",
+    "guidedPractice": "Dibuja una solución para un problema de tu casa y señala sus partes.",
+    "learned": "Ahora dibujo mi solución con sus partes antes de construirla.",
+    "id": "g1.science.es.technology.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Antes de construir conviene…",
+        "options": [
+          "dibujar la idea",
+          "construir sin pensar",
+          "comprar todo",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dibujar primero."
+      },
+      {
+        "prompt": "El dibujo del diseño muestra…",
+        "options": [
+          "las partes y el tamaño",
+          "el precio",
+          "el nombre del autor solamente",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Partes y tamaño."
+      },
+      {
+        "prompt": "Un porta-lápices necesita base ancha para…",
+        "options": [
+          "no caerse",
+          "pesar más",
+          "ser bonito",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para ser estable."
+      },
+      {
+        "prompt": "Si dibujo mi idea y veo un error…",
+        "options": [
+          "lo corrijo antes de construir",
+          "construyo igual",
+          "lo oculto",
+          "abandono"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se corrige en el dibujo."
+      },
+      {
+        "prompt": "El dibujo ahorra…",
+        "options": [
+          "materiales y tiempo",
+          "nada",
+          "colores",
+          "espacio"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ahorra materiales y tiempo."
+      },
+      {
+        "prompt": "En el diseño debo señalar…",
+        "options": [
+          "los materiales que usaré",
+          "mi edad",
+          "la hora",
+          "mi color favorito"
+        ],
+        "correctIndex": 0,
+        "explanation": "Los materiales."
+      },
+      {
+        "prompt": "Si mi solución necesita cortar una botella…",
+        "options": [
+          "pido ayuda a un adulto",
+          "uso cuchillo solo",
+          "lo hago rápido",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pide ayuda a un adulto."
+      },
+      {
+        "prompt": "Un buen diseño responde…",
+        "options": [
+          "al problema que identifiqué",
+          "a otro problema",
+          "a nada",
+          "a lo que quiero tener"
+        ],
+        "correctIndex": 0,
+        "explanation": "Responde al problema identificado."
+      },
+      {
+        "prompt": "Las partes de mi objeto se dibujan…",
+        "options": [
+          "todas, aunque sean simples",
+          "solo una",
+          "ninguna",
+          "en secreto"
+        ],
+        "correctIndex": 0,
+        "explanation": "Todas sus partes."
+      },
+      {
+        "prompt": "Dibujar el diseño es…",
+        "options": [
+          "planificar",
+          "jugar",
+          "perder tiempo",
+          "copiar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es planificar."
+      }
+    ]
+  },
+  {
+    "title": "Elijo materiales",
+    "objective": "Seleccionar materiales adecuados y reusables para una solución.",
+    "explanation": "Los materiales se eligen según lo que necesita el objeto: si debe aguantar peso, se usa cartón grueso o madera; si debe mojarse, mejor plástico. Reusar materiales cuida el ambiente y cuesta menos.",
+    "example": "Para un porta-lápices uso una botella de plástico lavada, porque es firme y no se moja.",
+    "guidedPractice": "Elige dos materiales reusables de tu casa y di para qué servirían.",
+    "learned": "Ahora elijo materiales según su uso y aprovecho lo reusable.",
+    "id": "g1.science.es.technology.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Si el objeto va a mojarse, conviene…",
+        "options": [
+          "plástico",
+          "papel delgado",
+          "tela fina",
+          "cartón delgado"
+        ],
+        "correctIndex": 0,
+        "explanation": "El plástico resiste el agua."
+      },
+      {
+        "prompt": "Si debe aguantar peso, uso…",
+        "options": [
+          "cartón grueso o madera",
+          "papel de cuaderno",
+          "hilo",
+          "servilleta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Materiales firmes."
+      },
+      {
+        "prompt": "Reusar materiales…",
+        "options": [
+          "cuida el ambiente y cuesta menos",
+          "contamina más",
+          "es prohibido",
+          "es más caro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuida el ambiente y ahorra."
+      },
+      {
+        "prompt": "Una botella usada debe…",
+        "options": [
+          "lavarse antes de usar",
+          "usarse sucia",
+          "quemarse",
+          "botarse al río"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lavarse primero."
+      },
+      {
+        "prompt": "El papel mojado…",
+        "options": [
+          "se deshace",
+          "aguanta más",
+          "no cambia",
+          "se endurece"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se deshace con agua."
+      },
+      {
+        "prompt": "Para unir dos cartones puedo usar…",
+        "options": [
+          "goma o cinta",
+          "agua",
+          "tierra",
+          "arena"
+        ],
+        "correctIndex": 0,
+        "explanation": "Goma o cinta adhesiva."
+      },
+      {
+        "prompt": "Si no tengo el material ideal…",
+        "options": [
+          "busco otro parecido",
+          "abandono",
+          "lo invento",
+          "espero un año"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se busca un reemplazo."
+      },
+      {
+        "prompt": "Materiales con filo o vidrio roto…",
+        "options": [
+          "no se usan sin un adulto",
+          "se usan libremente",
+          "son los mejores",
+          "no son peligrosos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Requieren ayuda de un adulto."
+      },
+      {
+        "prompt": "Elegir el material correcto hace que el objeto…",
+        "options": [
+          "dure y funcione",
+          "se rompa",
+          "no sirva",
+          "pese más siempre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dure y funcione."
+      },
+      {
+        "prompt": "Antes de elegir materiales conviene…",
+        "options": [
+          "mirar mi dibujo del diseño",
+          "nada",
+          "comprar al azar",
+          "pedir dinero"
+        ],
+        "correctIndex": 0,
+        "explanation": "Revisar el diseño."
+      }
+    ]
+  },
+  {
+    "title": "Construyo mi solución",
+    "objective": "Construir el objeto diseñado siguiendo los pasos y con seguridad.",
+    "explanation": "Construir es armar lo que dibujamos, paso a paso: preparar materiales, cortar o unir con ayuda de un adulto, y revisar que quede firme. Hay que trabajar con orden y cuidado.",
+    "example": "Lavo la botella, pido a mi tía que la corte, lijo el borde y le pego una base de cartón.",
+    "guidedPractice": "Con ayuda de un adulto, arma el objeto que diseñaste.",
+    "learned": "Ahora construyo mi objeto paso a paso y con seguridad.",
+    "id": "g1.science.es.technology.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Al construir hay que seguir…",
+        "options": [
+          "los pasos del diseño",
+          "el azar",
+          "lo que diga otro grupo",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Los pasos planificados."
+      },
+      {
+        "prompt": "Para cortar necesito…",
+        "options": [
+          "ayuda de un adulto",
+          "hacerlo rápido solo",
+          "usar los dientes",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ayuda de un adulto."
+      },
+      {
+        "prompt": "Después de cortar un borde filoso…",
+        "options": [
+          "se lija o se cubre",
+          "se deja así",
+          "se esconde",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se lija o se protege."
+      },
+      {
+        "prompt": "Si una parte queda floja…",
+        "options": [
+          "la refuerzo",
+          "la dejo",
+          "la rompo",
+          "no importa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se refuerza."
+      },
+      {
+        "prompt": "Trabajar con orden en la mesa…",
+        "options": [
+          "evita perder piezas y accidentes",
+          "da igual",
+          "quita tiempo",
+          "no sirve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Evita pérdidas y accidentes."
+      },
+      {
+        "prompt": "Si el pegamento aún está fresco…",
+        "options": [
+          "espero a que seque",
+          "uso el objeto igual",
+          "lo mojo",
+          "lo corto"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hay que esperar que seque."
+      },
+      {
+        "prompt": "Si durante la construcción veo una mejora…",
+        "options": [
+          "puedo ajustar el diseño",
+          "no se puede cambiar nada",
+          "abandono",
+          "empiezo otro objeto"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se puede ajustar."
+      },
+      {
+        "prompt": "Al terminar, conviene…",
+        "options": [
+          "limpiar y guardar los materiales",
+          "dejar todo tirado",
+          "irse",
+          "botar los restos al río"
+        ],
+        "correctIndex": 0,
+        "explanation": "Limpiar y guardar."
+      },
+      {
+        "prompt": "La construcción se hace…",
+        "options": [
+          "con calma y cuidado",
+          "a la carrera",
+          "sin mirar",
+          "con los ojos cerrados"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con calma y cuidado."
+      },
+      {
+        "prompt": "Construir mi propio objeto me enseña…",
+        "options": [
+          "que puedo resolver problemas",
+          "que no sirvo",
+          "a copiar",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Que puedes resolver problemas."
+      }
+    ]
+  },
+  {
+    "title": "Pruebo si funciona",
+    "objective": "Probar la solución construida y observar si resuelve el problema.",
+    "explanation": "Después de construir hay que probar: usar el objeto como se usará de verdad y mirar si cumple su función. Si falla en algo, se anota qué falló.",
+    "example": "Pongo diez lápices en el porta-lápices: si se cae con el peso, la base necesita ser más ancha.",
+    "guidedPractice": "Prueba tu objeto y di qué funcionó y qué no.",
+    "learned": "Ahora pruebo mi solución y observo si resuelve el problema.",
+    "id": "g1.science.es.technology.l06",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Probar la solución significa…",
+        "options": [
+          "usarla y observar si funciona",
+          "guardarla",
+          "dibujarla otra vez",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Usarla y observar."
+      },
+      {
+        "prompt": "Si el porta-lápices se cae con diez lápices…",
+        "options": [
+          "la base debe ser más ancha",
+          "está perfecto",
+          "hay que usar menos lápices siempre",
+          "se bota"
+        ],
+        "correctIndex": 0,
+        "explanation": "Necesita más estabilidad."
+      },
+      {
+        "prompt": "Cuando algo falla en la prueba…",
+        "options": [
+          "anoto qué falló",
+          "lo oculto",
+          "digo que funcionó",
+          "abandono"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se registra la falla."
+      },
+      {
+        "prompt": "Probar sirve para…",
+        "options": [
+          "mejorar el objeto",
+          "perder tiempo",
+          "nada",
+          "presumir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para mejorarlo."
+      },
+      {
+        "prompt": "La prueba debe hacerse…",
+        "options": [
+          "como se usará de verdad",
+          "con cuidado exagerado para que no falle",
+          "sin tocarlo",
+          "una vez y nunca más"
+        ],
+        "correctIndex": 0,
+        "explanation": "En condiciones reales."
+      },
+      {
+        "prompt": "Si funciona bien…",
+        "options": [
+          "puedo compartirlo con otros",
+          "lo escondo",
+          "lo rompo",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se comparte y se usa."
+      },
+      {
+        "prompt": "Si mi objeto se rompe al probarlo…",
+        "options": [
+          "aprendo qué material reforzar",
+          "fallé para siempre",
+          "lo tiro sin pensar",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se aprende qué reforzar."
+      },
+      {
+        "prompt": "Pedir a un compañero que lo pruebe…",
+        "options": [
+          "da nuevas ideas",
+          "es inútil",
+          "está prohibido",
+          "molesta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aporta nuevas observaciones."
+      },
+      {
+        "prompt": "La prueba se hace…",
+        "options": [
+          "después de construir",
+          "antes de diseñar",
+          "nunca",
+          "solo si sobra tiempo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Después de construir."
+      },
+      {
+        "prompt": "Un objeto que no resuelve el problema…",
+        "options": [
+          "necesita cambios",
+          "igual sirve",
+          "es el mejor",
+          "no se puede mejorar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Necesita cambios."
+      }
+    ]
+  },
+  {
+    "title": "Mejoro mi solución",
+    "objective": "Introducir mejoras en la solución a partir de la prueba.",
+    "explanation": "Mejorar es cambiar lo que falló: reforzar una parte, cambiar un material o agregar algo. Las mejoras se prueban otra vez. Los objetos que usamos hoy se mejoraron muchas veces.",
+    "example": "Mi porta-lápices se caía: le pegué una base de cartón más ancha y ya no se cae.",
+    "guidedPractice": "Nombra una mejora que harás a tu objeto y por qué.",
+    "learned": "Ahora mejoro mi solución según lo que observé en la prueba.",
+    "id": "g1.science.es.technology.l07",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Mejorar es…",
+        "options": [
+          "cambiar lo que falló",
+          "empezar de cero siempre",
+          "abandonar",
+          "copiar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cambiar lo que falló."
+      },
+      {
+        "prompt": "Si el objeto se caía, una mejora es…",
+        "options": [
+          "base más ancha",
+          "pintarlo",
+          "ponerle nombre",
+          "esconderlo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mejorar la estabilidad."
+      },
+      {
+        "prompt": "Después de mejorar hay que…",
+        "options": [
+          "probar otra vez",
+          "guardar sin probar",
+          "nada",
+          "romperlo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Probar de nuevo."
+      },
+      {
+        "prompt": "Las mejoras se deciden…",
+        "options": [
+          "según lo observado en la prueba",
+          "al azar",
+          "por lo que diga la suerte",
+          "sin mirar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Según lo observado."
+      },
+      {
+        "prompt": "Si una mejora empeora el objeto…",
+        "options": [
+          "vuelvo a la versión anterior",
+          "insisto igual",
+          "boto todo",
+          "me rindo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se puede volver atrás."
+      },
+      {
+        "prompt": "Los objetos que usamos hoy…",
+        "options": [
+          "se mejoraron muchas veces",
+          "salieron perfectos la primera vez",
+          "nunca cambian",
+          "los hizo la naturaleza"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fueron mejorados muchas veces."
+      },
+      {
+        "prompt": "Pedir opiniones antes de mejorar…",
+        "options": [
+          "aporta ideas",
+          "es inútil",
+          "retrasa sin motivo",
+          "está prohibido"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aporta ideas."
+      },
+      {
+        "prompt": "Una mejora puede ser…",
+        "options": [
+          "cambiar un material",
+          "cambiar mi nombre",
+          "cambiar de aula",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cambiar un material, por ejemplo."
+      },
+      {
+        "prompt": "Mejorar varias veces es…",
+        "options": [
+          "normal en el diseño",
+          "señal de fracaso",
+          "prohibido",
+          "pérdida de tiempo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Es parte del diseño."
+      },
+      {
+        "prompt": "Cuando mi objeto ya resuelve el problema…",
+        "options": [
+          "puedo compartir cómo lo hice",
+          "lo oculto",
+          "lo olvido",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Se comparte el proceso."
+      }
+    ]
+  },
+  {
+    "title": "Cuento cómo lo hice",
+    "objective": "Explicar el proceso seguido para construir la solución.",
+    "explanation": "Al final contamos todo el proceso: qué problema había, cómo lo diseñamos, qué materiales usamos, qué pasó en la prueba y qué mejoramos. Así otros pueden aprender y hacerlo también.",
+    "example": "«El problema era que los lápices se perdían. Diseñé un porta-lápices de botella, lo probé, se caía y le puse una base más ancha.»",
+    "guidedPractice": "Cuenta a tu familia el proceso completo de tu objeto.",
+    "learned": "Ahora explico todo el proceso que seguí para construir mi solución.",
+    "id": "g1.science.es.technology.l08",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia.",
+    "questions": [
+      {
+        "prompt": "Al contar el proceso empiezo por…",
+        "options": [
+          "el problema",
+          "la mejora",
+          "el final",
+          "los materiales"
+        ],
+        "correctIndex": 0,
+        "explanation": "Por el problema."
+      },
+      {
+        "prompt": "También debo contar…",
+        "options": [
+          "los materiales que usé",
+          "mi edad",
+          "la hora",
+          "mi color favorito"
+        ],
+        "correctIndex": 0,
+        "explanation": "Los materiales."
+      },
+      {
+        "prompt": "Explicar el proceso sirve para…",
+        "options": [
+          "que otros aprendan y lo hagan",
+          "presumir",
+          "nada",
+          "esconder"
+        ],
+        "correctIndex": 0,
+        "explanation": "Para que otros aprendan."
+      },
+      {
+        "prompt": "Si en la prueba algo falló, lo cuento…",
+        "options": [
+          "tal como pasó",
+          "mejor de lo que fue",
+          "no lo cuento",
+          "culpando a otro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tal como pasó."
+      },
+      {
+        "prompt": "El orden del relato es…",
+        "options": [
+          "problema, diseño, construcción, prueba, mejora",
+          "mejora, problema, nada",
+          "sin orden",
+          "solo la prueba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ese es el orden del proceso."
+      },
+      {
+        "prompt": "Puedo apoyar mi explicación con…",
+        "options": [
+          "el dibujo del diseño y el objeto",
+          "nada",
+          "solo palabras largas",
+          "números al azar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Con el dibujo y el objeto."
+      },
+      {
+        "prompt": "Si alguien quiere copiar mi idea para su casa…",
+        "options": [
+          "puedo enseñarle cómo",
+          "debo negarme",
+          "lo escondo",
+          "me enojo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Compartir soluciones es útil."
+      },
+      {
+        "prompt": "Contar lo que mejoré muestra…",
+        "options": [
+          "que aprendí de la prueba",
+          "que fracasé",
+          "que copié",
+          "nada"
+        ],
+        "correctIndex": 0,
+        "explanation": "Que aprendiste de la prueba."
+      },
+      {
+        "prompt": "Un buen relato del proceso es…",
+        "options": [
+          "claro y ordenado",
+          "largo y confuso",
+          "secreto",
+          "inventado"
+        ],
+        "correctIndex": 0,
+        "explanation": "Claro y ordenado."
+      },
+      {
+        "prompt": "Al final puedo decir…",
+        "options": [
+          "si el objeto resolvió el problema",
+          "nada",
+          "solo el nombre",
+          "una adivinanza"
+        ],
+        "correctIndex": 0,
+        "explanation": "Si resolvió el problema."
+      }
+    ]
+  },
+  {
+    "title": "Imakunaqa imapaqpas kanmi",
+    "objective": "Ruwasqa imakunata allichasqan sasachakuywan tinkichiy.",
+    "explanation": "Runakunaqa sasachakuykunata allichanapaq imakunata ruwanku: baldeta yakuta apanapaq, lampata allpata kuyuchinapaq, punchuta chiripaq. Sapa imapa ruwaynin kan.",
+    "example": "Lampaqa achka allpata mana makiwan kuyuchiy sasachakuyta allichan.",
+    "guidedPractice": "Wasiykimanta huk imata akllay, ima sasachakuyta allichasqanta niy.",
+    "learned": "Kunanqa sapa imata allichasqan sasachakuywan tinkichini.",
+    "id": "g1.science.qu.technology.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Baldeqa allichan…",
+        "options": [
+          "yakuta imayna apayta",
+          "aychata imayna wayk'uyta",
+          "imayna qhatakuyta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yakuta apayta saqin."
+      },
+      {
+        "prompt": "Lampaqa imapaqmi?",
+        "options": [
+          "allpata kuyuchinapaq",
+          "yakuta apanapaq",
+          "awanapaq",
+          "k'ancharinapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allpata kuyuchinapaq."
+      },
+      {
+        "prompt": "Punchuqa allichan…",
+        "options": [
+          "chirita",
+          "ch'akiyta",
+          "yarqayta",
+          "tutayaqta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chirimanta waqaychan."
+      },
+      {
+        "prompt": "Mankaqa imapaqmi?",
+        "options": [
+          "mikhunata wayk'unapaq",
+          "tarpunapaq",
+          "llamt'ata apanapaq",
+          "k'ancharinapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wayk'unapaq."
+      },
+      {
+        "prompt": "Linternaqa allichan…",
+        "options": [
+          "k'anchay pisisqanta",
+          "chirita",
+          "yarqayta",
+          "parata"
+        ],
+        "correctIndex": 0,
+        "explanation": "K'anchayta qun."
+      },
+      {
+        "prompt": "Huk ima ruwayninta mana hunt'aptinqa…",
+        "options": [
+          "allichanam utaq tikranam",
+          "kaqllam valen",
+          "mayuman wikch'unam",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allichanchik utaq allinyachinchik."
+      },
+      {
+        "prompt": "Huk imata ruwanamanta ñawpaqta yachananchik…",
+        "options": [
+          "ima sasachakuyta allichananta",
+          "llimphinta",
+          "chaninllanta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allichananta sasachakuyta."
+      },
+      {
+        "prompt": "Batanqa allichaq…",
+        "options": [
+          "ruru kutayta",
+          "yaku apayta",
+          "qhatakuyta",
+          "k'ancharinata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruru kutayta."
+      },
+      {
+        "prompt": "Pichanaqa allichan…",
+        "options": [
+          "pampata imayna pichayta",
+          "imayna wayk'uyta",
+          "imayna tupuyta",
+          "imayna yupayta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pichayta saqin."
+      },
+      {
+        "prompt": "Ruwasqa imakunaqa ruwasqam…",
+        "options": [
+          "runakunawan",
+          "uywakunawan",
+          "parawan",
+          "mana pipas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Runakunawanmi."
+      }
+    ]
+  },
+  {
+    "title": "Yachay wasiypa sasachakuyninta riqsini",
+    "objective": "Huk imawan allichana sapa punchaw sasachakuyta riqsiy.",
+    "explanation": "Allichayta ruwanapaqqa ñawpaqta sasachakuyta allinta qhawananchik: imataq pasan, pita waqllichin, haykap kan. Allinta willasqa sasachakuyqa aswan facil allichakun.",
+    "example": "Sasachakuy: lapizkuna urmanku, chinkanku, maypi waqaychana mana kasqanrayku.",
+    "guidedPractice": "Yachay wasiykipi cheqaq sasachakuyta sutichay, pita waqllichisqanta niy.",
+    "learned": "Kunanqa allichanay sasachakuyta riqsini, willanipas.",
+    "id": "g1.science.qu.technology.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Allichayta ruwanamanta ñawpaqta…",
+        "options": [
+          "sasachakuyta allinta willanam",
+          "ruwanakunata rantinam",
+          "sumaqta dibujanam",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ñawpaqta sasachakuyta willay."
+      },
+      {
+        "prompt": "«Lapizkuna chinkanku» chayqa…",
+        "options": [
+          "sasachakuymi",
+          "allichaymi",
+          "ruwanam",
+          "dibujom"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sasachakuymi."
+      },
+      {
+        "prompt": "Allinta willasqa sasachakuyqa nin…",
+        "options": [
+          "imataq pasan, pita waqllichin",
+          "sutillanta",
+          "chaninta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Imataq pasan, pita waqllichin."
+      },
+      {
+        "prompt": "¿Mayqintaq yachay wasipa sasachakuynin?",
+        "options": [
+          "qupa pampapi qhipan",
+          "yachachiq yachachin",
+          "cuadernokuna kan",
+          "kancha hatunmi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pampapi qupaqa sasachakuymi."
+      },
+      {
+        "prompt": "Pita waqllichisqanta mana yachaspa…",
+        "options": [
+          "aswan qhawanam",
+          "chaynapas ruwani",
+          "mana chaniyuqchu",
+          "yanqa ruwani"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aswan qhaway."
+      },
+      {
+        "prompt": "Sasachakuyqa allichakun…",
+        "options": [
+          "huk imawan utaq huk kamachikuywan",
+          "qullqillawan",
+          "mana haykappas",
+          "yachachiqllawan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Imawan utaq kamachikuywan."
+      },
+      {
+        "prompt": "«Musuq pukllanata munani» chayqa…",
+        "options": [
+          "munasqam, manam yachay wasipa sasachakuyninchu",
+          "hatun sasachakuymi",
+          "allichaymi",
+          "ruwanam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Munasqam."
+      },
+      {
+        "prompt": "Haykap sasachakuy kasqanta qhawayqa imapaqmi?",
+        "options": [
+          "aswan allin hamutanapaq",
+          "mana imapaq",
+          "qunqanapaq",
+          "qupyanapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hamutayta yanapan."
+      },
+      {
+        "prompt": "Iskay sasachakuy kuska rikhuriptin…",
+        "options": [
+          "hukta akllani qallarinaypaq",
+          "mana yuyaspa iskayninta allichani",
+          "saqini",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hukmanta qallarinchik."
+      },
+      {
+        "prompt": "Sasachakuyta willayqa ñiqinmi…",
+        "options": [
+          "allichayta ruwaypa",
+          "pukllaypa",
+          "tupuypa",
+          "takiypa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allichay ruwaypa ñiqinmi."
+      }
+    ]
+  },
+  {
+    "title": "Allichayniyta dibujowan ruwani",
+    "objective": "Huk allichayta dibujowan, ñiqinkunawan rikuchiy.",
+    "explanation": "Ruwanamanta ñawpaqta yuyayninchikta dibujanchik: imayna kananta, ima ñiqiyuq kananta, ima sayay kananta. Dibujoqa ruwanakunata mana usuchispa yuyay allinchu kasqanta rikuchiwanchik.",
+    "example": "Lapizkunata waqaychanapaq kuchusqa botellamanta lapiz churanata dibujani, hatun sikinwan ama urmananpaq.",
+    "guidedPractice": "Wasiykipa huk sasachakuyninpaq allichayta dibujay, ñiqinkunata rikuchiy.",
+    "learned": "Kunanqa ruwanaymanta ñawpaqta allichayniyta ñiqinkunantin dibujani.",
+    "id": "g1.science.qu.technology.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Ruwanamanta ñawpaqta allinmi…",
+        "options": [
+          "yuyayninchikta dibujay",
+          "mana yuyaspa ruway",
+          "llapanta rantiy",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ñawpaqta dibujay."
+      },
+      {
+        "prompt": "Diseñopa dibujonqa rikuchin…",
+        "options": [
+          "ñiqinkunata, sayayninta",
+          "chaninta",
+          "ruwaqpa sutillanta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ñiqinkunata, sayayninta."
+      },
+      {
+        "prompt": "Lapiz churanaqa hatun sikiyuq kanan…",
+        "options": [
+          "ama urmananpaq",
+          "aswan llasananpaq",
+          "sumaq kananpaq",
+          "mana imapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allin sayananpaq."
+      },
+      {
+        "prompt": "Yuyayniyta dibujaspa huk pantayta rikuspa…",
+        "options": [
+          "ruwanaymanta ñawpaqta allichani",
+          "chaynapas ruwani",
+          "pakani",
+          "saqini"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dibujopi allichanchik."
+      },
+      {
+        "prompt": "Dibujoqa waqaychan…",
+        "options": [
+          "ruwanakunata, pachata",
+          "mana imatapas",
+          "llimphikunata",
+          "pachata hina"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwanakunata, pachata waqaychan."
+      },
+      {
+        "prompt": "Diseñopi rikuchinay…",
+        "options": [
+          "llamk'achinay ruwanakunata",
+          "watayta",
+          "horata",
+          "munasqa llimphiyta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwanakunata."
+      },
+      {
+        "prompt": "Allichayniy botellata kuchuyta munaptin…",
+        "options": [
+          "hatun runamanta yanapayta mañakuni",
+          "sapallay kuchunawan ruwani",
+          "utqaylla ruwani",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hatun runamanta yanapayta mañakuy."
+      },
+      {
+        "prompt": "Allin diseñoqa kutichin…",
+        "options": [
+          "riqsisqay sasachakuyman",
+          "huk sasachakuyman",
+          "mana imamanpas",
+          "munasqayman"
+        ],
+        "correctIndex": 0,
+        "explanation": "Riqsisqa sasachakuyman."
+      },
+      {
+        "prompt": "Imaypa ñiqinkunaqa dibujakun…",
+        "options": [
+          "llapanmi, pisi kaptinpas",
+          "hukllam",
+          "manam",
+          "pakasqapi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llapa ñiqinkunan."
+      },
+      {
+        "prompt": "Diseñota dibujayqa…",
+        "options": [
+          "wakichiymi",
+          "pukllaymi",
+          "pacha usuchiymi",
+          "qupyaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wakichiymi."
+      }
+    ]
+  },
+  {
+    "title": "Ruwanakunata akllani",
+    "objective": "Allichanaypaq tupaq, kutimanta llamk'achina ruwanakunata akllay.",
+    "explanation": "Ruwanakunaqa imapa munasqanman hina akllakun: llasayta hark'ananpaq rakhu cartonwan utaq k'ulluwan; huq'uchakunanpaq aswan allin plastico. Kutimanta llamk'achiyqa pachamamata waqaychan, pisitapas gastan.",
+    "example": "Lapiz churanapaq maqchisqa plastico botellata llamk'achini, sinchi kasqanrayku, mana huq'uchakusqanrayku.",
+    "guidedPractice": "Wasiykimanta iskay kutimanta llamk'achina ruwanata akllay, imapaq kananta niy.",
+    "learned": "Kunanqa ruwanakunata llamk'ayninman hina akllani, kutimanta llamk'achinitapas.",
+    "id": "g1.science.qu.technology.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Imaqa huq'uchakunan kaptin, allinmi…",
+        "options": [
+          "plastico",
+          "ñañu papel",
+          "ñañu p'acha",
+          "ñañu carton"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plasticoqa yakuta hark'an."
+      },
+      {
+        "prompt": "Llasayta hark'ananpaq llamk'achini…",
+        "options": [
+          "rakhu cartonta utaq k'ulluta",
+          "cuaderno papelta",
+          "q'aytuta",
+          "servilletata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sinchi ruwanakunata."
+      },
+      {
+        "prompt": "Kutimanta llamk'achiyqa…",
+        "options": [
+          "pachamamata waqaychan, pisita gastan",
+          "aswan qhillichan",
+          "harkasqam",
+          "aswan chaniyuqmi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Waqaychan, gastota pisiyachin."
+      },
+      {
+        "prompt": "Llamk'achisqaña botellaqa…",
+        "options": [
+          "llamk'achinamanta ñawpaqta maqchikunan",
+          "qhillilla llamk'achikunan",
+          "ruphachikunan",
+          "mayuman wikch'ukunan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ñawpaqta maqchiy."
+      },
+      {
+        "prompt": "Huq'u papelqa…",
+        "options": [
+          "t'aqakun",
+          "aswan hark'an",
+          "mana tikranchu",
+          "sinchiyan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yakuwan t'aqakun."
+      },
+      {
+        "prompt": "Iskay cartonta huñunaypaq llamk'achiyta atini…",
+        "options": [
+          "gomata utaq cintata",
+          "yakuta",
+          "allpata",
+          "aqutata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gomata utaq cintata."
+      },
+      {
+        "prompt": "Tupaq ruwana mana kaptin…",
+        "options": [
+          "huk rikchaqta maskani",
+          "saqini",
+          "yanqa ruwani",
+          "huk watata suyani"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huk rantinta maskanchik."
+      },
+      {
+        "prompt": "Khuchuq ruwanakuna, p'akisqa vidrioqa…",
+        "options": [
+          "hatun runa mana kaptin mana llamk'achikunchu",
+          "munayninchikpi llamk'achikun",
+          "aswan allinmi",
+          "mana manchakuypaqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hatun runapa yanapaynin necesariomi."
+      },
+      {
+        "prompt": "Chanin ruwanata akllayqa ruwan imata…",
+        "options": [
+          "durunanta, llamk'ananta",
+          "p'akikunanta",
+          "mana valenanta",
+          "wiñaypaq llasananta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Durun, llamk'an."
+      },
+      {
+        "prompt": "Ruwanakunata akllanaymanta ñawpaqta allinmi…",
+        "options": [
+          "diseñoypa dibujonta qhaway",
+          "mana imapas",
+          "yanqa rantiy",
+          "qullqita mañakuy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Diseñota qhaway."
+      }
+    ]
+  },
+  {
+    "title": "Allichayniyta ruwani",
+    "objective": "Diseñasqa imata ñiqinman hina, hawkalla ruway.",
+    "explanation": "Ruwayqa dibujasqanchikta huñuymi, ñiqinmanta ñiqinman: ruwanakunata wakichiy, hatun runapa yanapayninwan kuchuy utaq huñuy, sinchi kasqanta qhaway. Allin churasqa, allinta llamk'ananchik.",
+    "example": "Botellata maqchini, tiayman kuchunanta mañakuni, siminta llanqhichini, cartonmanta sikita k'askachini.",
+    "guidedPractice": "Hatun runapa yanapayninwan diseñasqaykita ruway.",
+    "learned": "Kunanqa imayta ñiqinmanta ñiqinman, hawkalla ruwani.",
+    "id": "g1.science.qu.technology.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Ruwaspa qatinanchik…",
+        "options": [
+          "diseñopa ñiqinkunata",
+          "suerteta",
+          "huk huñupa nisqanta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wakichisqa ñiqikunata."
+      },
+      {
+        "prompt": "Kuchunaypaq munani…",
+        "options": [
+          "hatun runapa yanapayninta",
+          "sapallay utqaylla ruwayta",
+          "kiruywan ruwayta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hatun runapa yanapaynin."
+      },
+      {
+        "prompt": "Khuchuq simita kuchusqaymanta qhipaman…",
+        "options": [
+          "llanqhichikun utaq qhatakun",
+          "chaynalla saqikun",
+          "pakakun",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llanqhichiy utaq qhatay."
+      },
+      {
+        "prompt": "Huk ñiqin tiqti kaptin…",
+        "options": [
+          "kallpanchani",
+          "saqini",
+          "p'akini",
+          "mana chaniyuqchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kallpanchanchik."
+      },
+      {
+        "prompt": "Mesapi allin churasqa llamk'ayqa…",
+        "options": [
+          "ñiqinkunata chinkachiyta, urmayta hark'an",
+          "kikinllam",
+          "pachata qichun",
+          "mana valenchu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chinkayta, urmayta hark'an."
+      },
+      {
+        "prompt": "Goma manaraq ch'akiptin…",
+        "options": [
+          "ch'akinanta suyani",
+          "chaynapas llamk'achini",
+          "huq'uchani",
+          "kuchuni"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ch'akinanta suyananchik."
+      },
+      {
+        "prompt": "Ruwachkaspa huk allinyachiyta rikuspa…",
+        "options": [
+          "diseñota allichayta atini",
+          "mana imapas tikranachu",
+          "saqini",
+          "huk imata qallarini"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allichayta atinki."
+      },
+      {
+        "prompt": "Tukuspa allinmi…",
+        "options": [
+          "pichay, ruwanakunata waqaychay",
+          "llapanta wikch'usqa saqiy",
+          "ripuy",
+          "puchuqta mayuman wikch'uy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pichay, waqaychay."
+      },
+      {
+        "prompt": "Ruwayqa ruwakun…",
+        "options": [
+          "hawkalla, allinta",
+          "utqaylla",
+          "mana qhawaspa",
+          "ñawi wichq'asqa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hawkalla, allinta."
+      },
+      {
+        "prompt": "Kikiy imata ruwayqa yachachiwan…",
+        "options": [
+          "sasachakuykunata allichayta atisqayta",
+          "mana valesqayta",
+          "qupyayta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sasachakuyta allichayta atisqaykita."
+      }
+    ]
+  },
+  {
+    "title": "Llamk'anchu qhawani",
+    "objective": "Ruwasqa allichayta ruwachiy, sasachakuyta allichasqanta qhaway.",
+    "explanation": "Ruwasqamanta qhipaman ruwachinanchik: imata cheqaqpi llamk'achisqanchik hina llamk'achiy, ruwayninta hunt'asqanta qhaway. Imapi pantaptin, imataq pantasqanta qillqanchik.",
+    "example": "Chunka lapizta lapiz churanaman churani: llasaywan urmaptin, sikinqa aswan hatun kananmi.",
+    "guidedPractice": "Imaykita ruwachiy, imataq allin karqa, imataq mana, chayta niy.",
+    "learned": "Kunanqa allichayniyta ruwachini, sasachakuyta allichasqanta qhawanipas.",
+    "id": "g1.science.qu.technology.l06",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Allichayta ruwachiy niyta munan…",
+        "options": [
+          "llamk'achiy, llamk'asqanta qhaway",
+          "waqaychay",
+          "kutimanta dibujay",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Llamk'achiy, qhaway."
+      },
+      {
+        "prompt": "Lapiz churana chunka lapizwan urmaptinqa…",
+        "options": [
+          "sikin aswan hatun kanan",
+          "hunt'asqa allinmi",
+          "wiñaypaq pisi lapizwan llamk'achina",
+          "wikch'una"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aswan allin sayay munan."
+      },
+      {
+        "prompt": "Ruwachiypi imapas pantaptin…",
+        "options": [
+          "imataq pantasqanta qillqani",
+          "pakani",
+          "llamk'asqanta nini",
+          "saqini"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pantayta qillqanchik."
+      },
+      {
+        "prompt": "Ruwachiyqa imapaqmi?",
+        "options": [
+          "imata allinyachinapaq",
+          "pacha usuchinapaq",
+          "mana imapaq",
+          "hatunchakunapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allinyachinapaq."
+      },
+      {
+        "prompt": "Ruwachiyqa ruwakunan…",
+        "options": [
+          "cheqaqpi llamk'achisqa hina",
+          "ama pantananpaq ancha allinta",
+          "mana llapchaspa",
+          "hukllata, manaña"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cheqaq kawsaypi hina."
+      },
+      {
+        "prompt": "Allinta llamk'aptin…",
+        "options": [
+          "hukkunawan rakiyta atini",
+          "pakani",
+          "p'akini",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rakikun, llamk'achikun."
+      },
+      {
+        "prompt": "Ruwachiypi imay p'akikuptin…",
+        "options": [
+          "ima ruwanata kallpanchayta yachani",
+          "wiñaypaq urmarqani",
+          "mana yuyaspa wikch'uni",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Imata kallpanchayta yachanchik."
+      },
+      {
+        "prompt": "Masiyman ruwachinanta mañakuyqa…",
+        "options": [
+          "musuq yuyaykunata quwan",
+          "mana valeqmi",
+          "harkasqam",
+          "phiñachiymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Musuq qhawaykunata quwan."
+      },
+      {
+        "prompt": "Ruwachiyqa ruwakun…",
+        "options": [
+          "ruwasqamanta qhipaman",
+          "diseñanamanta ñawpaqta",
+          "mana haykappas",
+          "pacha puchuptinlla"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwasqamanta qhipaman."
+      },
+      {
+        "prompt": "Sasachakuyta mana allichaq imaqa…",
+        "options": [
+          "tikraykunata munan",
+          "chaynapas valen",
+          "aswan allinmi",
+          "mana allinyachiy atinachu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tikraykunata munan."
+      }
+    ]
+  },
+  {
+    "title": "Allichayniyta allinyachini",
+    "objective": "Ruwachiymanta hina allichaypi allinyachiykunata churay.",
+    "explanation": "Allinyachiyqa pantasqanta tikraymi: huk ñiqinta kallpanchay, huk ruwanata tikray, imatapas yapay. Allinyachiykunaqa kutimanta ruwachikun. Kunan llamk'achisqanchik imakunaqa achka kuti allinyachisqam.",
+    "example": "Lapiz churanay urmaq: aswan hatun carton sikita k'askachirqani, manaña urmanchu.",
+    "guidedPractice": "Imaykipaq huk allinyachiyta niy, imaraykutapas niy.",
+    "learned": "Kunanqa ruwachiypi qhawasqayman hina allichayniyta allinyachini.",
+    "id": "g1.science.qu.technology.l07",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Allinyachiyqa…",
+        "options": [
+          "pantasqanta tikraymi",
+          "wiñaypaq ch'usaqmanta qallariymi",
+          "saqiymi",
+          "qupyaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pantasqanta tikray."
+      },
+      {
+        "prompt": "Ima urmaq kaptin, huk allinyachiyqa…",
+        "options": [
+          "aswan hatun siki",
+          "llimphiwan llusiy",
+          "sutita churay",
+          "pakay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allin sayayta allinyachiy."
+      },
+      {
+        "prompt": "Allinyachisqamanta qhipaman ruwanaqa…",
+        "options": [
+          "kutimanta ruwachiy",
+          "mana ruwachispa waqaychay",
+          "mana imapas",
+          "p'akiy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kutimanta ruwachiy."
+      },
+      {
+        "prompt": "Allinyachiykunaqa akllakun…",
+        "options": [
+          "ruwachiypi qhawasqaman hina",
+          "mana yuyaspa",
+          "suertewan",
+          "mana qhawaspa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qhawasqaman hina."
+      },
+      {
+        "prompt": "Huk allinyachiy imata aswan waqllichiptin…",
+        "options": [
+          "ñawpaq ruwasqayman kutini",
+          "chaynapas takyani",
+          "llapanta wikch'uni",
+          "saqini"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kutiyta atinki."
+      },
+      {
+        "prompt": "Kunan llamk'achisqanchik imakunaqa…",
+        "options": [
+          "achka kuti allinyachisqam",
+          "ñawpaq kutipi hunt'asqa lluqsirqa",
+          "mana haykappas tikranchu",
+          "pachamama ruwarqa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Achka kuti allinyachisqa."
+      },
+      {
+        "prompt": "Allinyachinamanta ñawpaqta yuyaykunata mañakuyqa…",
+        "options": [
+          "yuyaykunata quwan",
+          "mana valeqmi",
+          "yanqa qhipachin",
+          "harkasqam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yuyaykunata quwan."
+      },
+      {
+        "prompt": "Huk allinyachiyqa kanman…",
+        "options": [
+          "huk ruwanata tikray",
+          "sutiyta tikray",
+          "yachay wasiyta tikray",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huk ruwanata tikray, ejemplopaq."
+      },
+      {
+        "prompt": "Achka kuti allinyachiyqa…",
+        "options": [
+          "diseñopi normalmi",
+          "urmaypa unanchanmi",
+          "harkasqam",
+          "pacha usuchiymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Diseñopa ñiqinmi."
+      },
+      {
+        "prompt": "Imay sasachakuyta allichaptinñaqa…",
+        "options": [
+          "imayna ruwasqayta rakiyta atini",
+          "pakani",
+          "qunqani",
+          "mana imapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwasqayta rakinchik."
+      }
+    ]
+  },
+  {
+    "title": "Imayna ruwasqayta willani",
+    "objective": "Allichayta ruwanaypaq qatisqay ñanta willay.",
+    "explanation": "Tukuypiqa llapa ñanta willanchik: ima sasachakuy karqa, imayna diseñasqanchikta, ima ruwanakunata llamk'achisqanchikta, ruwachiypi imataq pasasqanta, imataq allinyachisqanchikta. Chaynapi hukkuna yachaspa ruwayta atinku.",
+    "example": "«Sasachakuyqa lapizkuna chinkasqanmi karqa. Botellamanta lapiz churanata diseñarqani, ruwachirqani, urmaq, chaymanta aswan hatun sikita churarqani.»",
+    "guidedPractice": "Imaykipa hinantin ñanninta aylluykiman willay.",
+    "learned": "Kunanqa allichayniyta ruwanaypaq qatisqay ñanta willani.",
+    "id": "g1.science.qu.technology.l08",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=160 — Ciencia y Tecnología, diseña y construye soluciones tecnológicas, primer grado. Actividad original de WasiTutor. Página de inicio del área según el índice; falta verificar la página exacta de la competencia. Redacción quechua pendiente de revisión.",
+    "questions": [
+      {
+        "prompt": "Ñanta willaspa qallarini…",
+        "options": [
+          "sasachakuymanta",
+          "allinyachiymanta",
+          "tukuyninmanta",
+          "ruwanakunamanta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sasachakuymanta."
+      },
+      {
+        "prompt": "Willanaypas…",
+        "options": [
+          "llamk'achisqay ruwanakunamanta",
+          "watayniymanta",
+          "horamanta",
+          "munasqa llimphiymanta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwanakunamanta."
+      },
+      {
+        "prompt": "Ñanta willayqa imapaqmi?",
+        "options": [
+          "hukkuna yachaspa ruwananpaq",
+          "hatunchakunapaq",
+          "mana imapaq",
+          "pakanapaq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hukkuna yachanankupaq."
+      },
+      {
+        "prompt": "Ruwachiypi imapas pantaptin, willani…",
+        "options": [
+          "imayna pasasqan hina",
+          "aswan allin hina",
+          "mana willanichu",
+          "hukta huchachaspa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Imayna pasasqan hina."
+      },
+      {
+        "prompt": "Willakuypa churaynin…",
+        "options": [
+          "sasachakuy, diseño, ruway, ruwachiy, allinyachiy",
+          "allinyachiy, sasachakuy, mana imapas",
+          "mana churasqa",
+          "ruwachiyllam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaymi ñanpa churaynin."
+      },
+      {
+        "prompt": "Willasqayta kallpanchayta atini…",
+        "options": [
+          "diseñopa dibujonwan, imawan",
+          "mana imawanpas",
+          "suni simikunallawan",
+          "yanqa yupaykunawan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dibujowan, imawan."
+      },
+      {
+        "prompt": "Pipas yuyayniyta wasinpaq qupyayta munaptin…",
+        "options": [
+          "imayna ruwanata yachachiyta atini",
+          "mana niymanmi",
+          "pakanaymi",
+          "phiñakunaymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Allichaykunata rakiyqa allinmi."
+      },
+      {
+        "prompt": "Allinyachisqayta willayqa rikuchin…",
+        "options": [
+          "ruwachiymanta yachasqayta",
+          "urmasqayta",
+          "qupyasqayta",
+          "mana imatapas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ruwachiymanta yachasqaykita."
+      },
+      {
+        "prompt": "Ñanpa allin willakuyninqa…",
+        "options": [
+          "ch'uya, churasqa",
+          "suni, pantachiq",
+          "pakasqa",
+          "yanqa ruwasqa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ch'uya, churasqa."
+      },
+      {
+        "prompt": "Tukuypi niyta atini…",
+        "options": [
+          "imay sasachakuyta allichasqanta",
+          "mana imatapas",
+          "sutillanta",
+          "huk watuchita"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sasachakuyta allichasqanta."
+      }
+    ]
+  }
+]
