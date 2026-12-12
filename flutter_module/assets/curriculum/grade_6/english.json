@@ -1,1 +1,1832 @@
-[]
+[
+  {
+    "title": "Listening for details and purpose",
+    "objective": "Identify explicit information and communicative purpose in short spoken English messages.",
+    "explanation": "When you listen to a message in English, focus first on key words: who is speaking, what the event is, when it happens, and where to go.",
+    "example": "Example in English: «Good morning, students! Our science fair starts at 9:30 a.m. in the school yard. Bring your water bottle!»",
+    "guidedPractice": "Read this sentence aloud and pick the time and place: «The reading club meets at 3:00 p.m. in the library».",
+    "learned": "Now I can find key details and purpose in short spoken English messages.",
+    "id": "g6.english.en.oral.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=124 — Inglés como lengua extranjera, Se comunica oralmente en inglés, sexto grado: información explícita, inferencias, vida saludable, eventos presentes y pasados, planes, comparaciones, conectores y opiniones sencillas. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Listen/Read: «Welcome to our community radio! Today at 10:00 a.m., Doctor Quispe will talk about clean water». What is the purpose of this message?",
+        "options": [
+          "To inform listeners about a health talk",
+          "To sell shoes",
+          "To teach a dance",
+          "To ask for homework"
+        ],
+        "correctIndex": 0,
+        "explanation": "The announcement shares the time, speaker, and topic of an upcoming talk."
+      },
+      {
+        "prompt": "In «Please meet at the school gate at 8:15 a.m. with your hat and notebook», where should students go?",
+        "options": [
+          "To the school gate",
+          "To the river",
+          "To the market",
+          "To the bus terminal"
+        ],
+        "correctIndex": 0,
+        "explanation": "«At the school gate» explicitly states the meeting place."
+      },
+      {
+        "prompt": "What time does the event start in «The math quiz begins at quarter past nine»?",
+        "options": [
+          "8:15",
+          "9:45",
+          "9:30",
+          "9:15"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Quarter past nine» means 9:15."
+      },
+      {
+        "prompt": "«Hi Ana, this is Carlos. Can you bring two rulers to class tomorrow?» Who is calling?",
+        "options": [
+          "Rosa",
+          "Ana",
+          "The teacher",
+          "Carlos"
+        ],
+        "correctIndex": 3,
+        "explanation": "The speaker introduces himself: «this is Carlos»."
+      },
+      {
+        "prompt": "In «Don't forget! Wash your hands with soap before eating lunch», what is the speaker's intention?",
+        "options": [
+          "To remind students of a hygiene habit",
+          "To start a soccer game",
+          "To describe the weather",
+          "To tell a joke"
+        ],
+        "correctIndex": 0,
+        "explanation": "The speaker reminds listeners to wash their hands before lunch."
+      },
+      {
+        "prompt": "Which question asks about the TIME of an event?",
+        "options": [
+          "Who is your friend?",
+          "Where is the library?",
+          "When does the fair start?",
+          "What color is your bag?"
+        ],
+        "correctIndex": 2,
+        "explanation": "«When» asks about time or schedule."
+      },
+      {
+        "prompt": "Which question asks about the PLACE?",
+        "options": [
+          "How many books?",
+          "When is your birthday?",
+          "Why are you happy?",
+          "Where is the soccer field?"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Where» asks about location."
+      },
+      {
+        "prompt": "«Attention! Today is rainy and cold, so bring your warm poncho». What should students bring?",
+        "options": [
+          "A warm poncho",
+          "Sunglasses",
+          "A swimsuit",
+          "Ice cream"
+        ],
+        "correctIndex": 0,
+        "explanation": "The message explicitly asks to bring a warm poncho."
+      },
+      {
+        "prompt": "When listening to an English dialogue, what helps you understand unfamiliar words?",
+        "options": [
+          "The situation, tone of voice, gestures, and nearby familiar words",
+          "Closing your ears",
+          "Translating only the first letter",
+          "Guessing without listening"
+        ],
+        "correctIndex": 0,
+        "explanation": "Context and gestures give strong clues to meaning."
+      },
+      {
+        "prompt": "In «Our school garden has tomatoes, lettuce, and carrots», how many vegetables are named?",
+        "options": [
+          "Three",
+          "Two",
+          "Four",
+          "Five"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tomatoes, lettuce, and carrots are three vegetables."
+      }
+    ]
+  },
+  {
+    "title": "Healthy habits, preferences and future plans",
+    "objective": "Express ideas about healthy habits, preferences, and simple plans in English.",
+    "explanation": "Use simple present for daily healthy habits («I drink clean water every day»), «like / prefer» for preferences, and «be going to» for future plans («We are going to plant trees on Saturday»).",
+    "example": "Example in English: «I like fresh fruit and I drink water after playing. Next week, I am going to visit my grandparents».",
+    "guidedPractice": "Say aloud one healthy habit you do daily and one plan for this weekend using «I am going to…».",
+    "learned": "Now I can talk in English about healthy living, preferences, and future plans.",
+    "id": "g6.english.en.oral.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=124 — Inglés como lengua extranjera, Se comunica oralmente en inglés, sexto grado: información explícita, inferencias, vida saludable, eventos presentes y pasados, planes, comparaciones, conectores y opiniones sencillas. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Which sentence describes a healthy daily habit?",
+        "options": [
+          "I sleep eight hours and eat vegetables every day.",
+          "I never drink water.",
+          "I eat candy for breakfast and dinner.",
+          "I stay awake until midnight."
+        ],
+        "correctIndex": 0,
+        "explanation": "Sleeping well and eating vegetables are healthy habits."
+      },
+      {
+        "prompt": "Complete the preference sentence: «María ___ reading science books more than watching TV».",
+        "options": [
+          "preferring",
+          "prefers",
+          "is prefer",
+          "to prefer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Third-person singular (María) takes -s in simple present: «prefers»."
+      },
+      {
+        "prompt": "Which sentence expresses a future plan?",
+        "options": [
+          "Park clean every day.",
+          "We cleaned the park yesterday.",
+          "We are cleaning now.",
+          "We are going to clean the park tomorrow."
+        ],
+        "correctIndex": 3,
+        "explanation": "«Are going to + verb» expresses a planned future action."
+      },
+      {
+        "prompt": "Complete: «___ you like playing volleyball after school?»",
+        "options": [
+          "Do",
+          "Does",
+          "Is",
+          "Are"
+        ],
+        "correctIndex": 0,
+        "explanation": "Questions with «you» in simple present start with «Do»."
+      },
+      {
+        "prompt": "Which response correctly answers «What are you going to do on Sunday?»",
+        "options": [
+          "Yes, I do.",
+          "I helped yesterday.",
+          "I am going to help in the garden.",
+          "It is blue."
+        ],
+        "correctIndex": 2,
+        "explanation": "Matches the «going to» question about a Sunday plan."
+      },
+      {
+        "prompt": "In «Lucas doesn't like soda; he always chooses natural orange juice», what does Lucas prefer?",
+        "options": [
+          "Cold milk",
+          "Soda",
+          "Coffee",
+          "Natural orange juice"
+        ],
+        "correctIndex": 3,
+        "explanation": "He dislikes soda and chooses natural juice."
+      },
+      {
+        "prompt": "Which phrase gives polite advice for a healthy life?",
+        "options": [
+          "Sleep one hour.",
+          "Never wash your hands.",
+          "Run without water.",
+          "You should brush your teeth three times a day."
+        ],
+        "correctIndex": 3,
+        "explanation": "«You should…» gives friendly health advice."
+      },
+      {
+        "prompt": "Complete: «My sister and I ___ going to study English together».",
+        "options": [
+          "does",
+          "is",
+          "am",
+          "are"
+        ],
+        "correctIndex": 3,
+        "explanation": "Plural subject «My sister and I» takes «are»."
+      },
+      {
+        "prompt": "How do you ask a classmate politely about their favorite sport?",
+        "options": [
+          "Give me your ball!",
+          "What sport do you like best?",
+          "You play no sport.",
+          "Why sport?"
+        ],
+        "correctIndex": 1,
+        "explanation": "«What sport do you like best?» is clear and polite."
+      },
+      {
+        "prompt": "Choose the natural English sentence about breakfast:",
+        "options": [
+          "I usually eat quinoa porridge and bread for breakfast.",
+          "I eat breakfast usually quinoa bread.",
+          "Breakfast me eats quinoa.",
+          "Quinoa eating I breakfast."
+        ],
+        "correctIndex": 0,
+        "explanation": "Follows subject + adverb + verb + object word order."
+      }
+    ]
+  },
+  {
+    "title": "Past events and comparing places and weather",
+    "objective": "Talk about past events and compare people, places, objects, and weather in English.",
+    "explanation": "For past events use past tense verbs («visited», «played», «went», «was/were»). For comparisons use «-er than» for short adjectives («colder than», «taller than») or «more … than» for long adjectives.",
+    "example": "Example in English: «Yesterday we visited the river. Today is warmer than yesterday, and the mountain road is longer than the town street».",
+    "guidedPractice": "Compare two places you know using one English comparative sentence, such as «Cusco is colder than Lima».",
+    "learned": "Now I can talk about past events and compare places and weather in English.",
+    "id": "g6.english.en.oral.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=124 — Inglés como lengua extranjera, Se comunica oralmente en inglés, sexto grado: información explícita, inferencias, vida saludable, eventos presentes y pasados, planes, comparaciones, conectores y opiniones sencillas. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Choose the correct past tense sentence:",
+        "options": [
+          "Ana walking yesterday.",
+          "Yesterday, Ana walks to school tomorrow.",
+          "Yesterday, Ana walk to school now.",
+          "Yesterday, Ana walked to school with her brother."
+        ],
+        "correctIndex": 3,
+        "explanation": "«Walked» is the past tense matching «Yesterday»."
+      },
+      {
+        "prompt": "Complete the weather comparison: «July in the Andes is ___ than January».",
+        "options": [
+          "colder",
+          "more cold",
+          "coldest",
+          "cold"
+        ],
+        "correctIndex": 0,
+        "explanation": "Short adjective «cold» takes «-er» before «than»: «colder than»."
+      },
+      {
+        "prompt": "What is the past form of «go» in «Last month we ___ to the museum»?",
+        "options": [
+          "went",
+          "goed",
+          "going",
+          "goes"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Go» is an irregular verb; its past form is «went»."
+      },
+      {
+        "prompt": "Complete: «The Amazon River is ___ than the stream near our school».",
+        "options": [
+          "wider",
+          "more wide",
+          "widely",
+          "widest"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Wide» forms the comparative «wider than»."
+      },
+      {
+        "prompt": "Which sentence uses «more … than» correctly?",
+        "options": [
+          "This story is more interesting than the last one.",
+          "This story is interestinger than the last one.",
+          "This story more interesting is.",
+          "Interesting more than this."
+        ],
+        "correctIndex": 0,
+        "explanation": "Long adjectives like «interesting» use «more + adjective + than»."
+      },
+      {
+        "prompt": "«Last weekend it rained a lot, so we stayed indoors». What was the weather like last weekend?",
+        "options": [
+          "Windless",
+          "Dry and hot",
+          "Sunny all day",
+          "Rainy"
+        ],
+        "correctIndex": 3,
+        "explanation": "«It rained a lot» means rainy weather."
+      },
+      {
+        "prompt": "How do you ask about yesterday's weather?",
+        "options": [
+          "Where is yesterday?",
+          "What weather tomorrow?",
+          "How old is rain?",
+          "What was the weather like yesterday?"
+        ],
+        "correctIndex": 3,
+        "explanation": "«What was the weather like…?» asks about past weather."
+      },
+      {
+        "prompt": "Complete: «My grandfather ___ a teacher thirty years ago».",
+        "options": [
+          "was",
+          "were",
+          "is",
+          "are"
+        ],
+        "correctIndex": 0,
+        "explanation": "Singular past of «be» for «my grandfather» is «was»."
+      },
+      {
+        "prompt": "Which sentence compares two objects accurately?",
+        "options": [
+          "Walking is faster a bus.",
+          "A bicycle is fast than walking.",
+          "A bicycle is faster than walking, but slower than a bus.",
+          "Bus slower bicycle than."
+        ],
+        "correctIndex": 2,
+        "explanation": "Uses both «faster than» and «slower than» accurately."
+      },
+      {
+        "prompt": "Complete: «Did you ___ the community festival last Saturday?»",
+        "options": [
+          "enjoying",
+          "enjoyed",
+          "enjoy",
+          "enjoys"
+        ],
+        "correctIndex": 2,
+        "explanation": "After «Did», the main verb returns to base form: «enjoy»."
+      }
+    ]
+  },
+  {
+    "title": "Linking spoken ideas with connectors",
+    "objective": "Organize spoken English ideas logically using addition, contrast, sequence, and cause connectors.",
+    "explanation": "Good speakers link ideas smoothly: «and» adds information, «but» shows contrast, «first / then / finally» show sequence, and «because» explains a reason or cause.",
+    "example": "Example in English: «First, I pack my books, then I walk to school. I take my jacket because mornings are chilly, but afternoons are sunny».",
+    "guidedPractice": "Combine these two sentences aloud using «because»: «We water the plants early. The sun is not strong yet».",
+    "learned": "Now I can connect spoken English ideas clearly with addition, contrast, sequence, and cause.",
+    "id": "g6.english.en.oral.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=124 — Inglés como lengua extranjera, Se comunica oralmente en inglés, sexto grado: información explícita, inferencias, vida saludable, eventos presentes y pasados, planes, comparaciones, conectores y opiniones sencillas. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Which connector explains a REASON or cause?",
+        "options": [
+          "then",
+          "but",
+          "because",
+          "and"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Because» introduces the reason why something happens."
+      },
+      {
+        "prompt": "Complete: «I wanted to play outside, ___ it started to rain».",
+        "options": [
+          "but",
+          "because",
+          "and",
+          "first"
+        ],
+        "correctIndex": 0,
+        "explanation": "«But» shows contrast between wanting to play and the rain."
+      },
+      {
+        "prompt": "Complete: «She speaks Spanish, Quechua, ___ a little English».",
+        "options": [
+          "because",
+          "but",
+          "and",
+          "so"
+        ],
+        "correctIndex": 2,
+        "explanation": "«And» adds an item to a list."
+      },
+      {
+        "prompt": "Which set of words shows the ORDER of steps when explaining a recipe?",
+        "options": [
+          "Always, never, maybe",
+          "Because, but, or, if",
+          "Hot, cold, big, small",
+          "First, next, then, finally"
+        ],
+        "correctIndex": 3,
+        "explanation": "These sequence connectors organize steps from start to end."
+      },
+      {
+        "prompt": "Complete: «We protect trees ___ they keep the soil safe and give clean air».",
+        "options": [
+          "first",
+          "but",
+          "because",
+          "finally"
+        ],
+        "correctIndex": 2,
+        "explanation": "Gives the cause why we protect trees."
+      },
+      {
+        "prompt": "Choose the sentence that uses «so» (result) correctly:",
+        "options": [
+          "I drank water, so I was not thirsty yesterday before.",
+          "I was very thirsty, so I drank a glass of water.",
+          "So I was thirsty, I no drink.",
+          "Water so drank I."
+        ],
+        "correctIndex": 1,
+        "explanation": "«So» introduces the result of being thirsty."
+      },
+      {
+        "prompt": "«My backpack is small, but it holds all my notebooks». What relationship does «but» show?",
+        "options": [
+          "Contrast",
+          "Time sequence",
+          "Addition of the same idea",
+          "Cause"
+        ],
+        "correctIndex": 0,
+        "explanation": "Although small, it still holds everything (contrast)."
+      },
+      {
+        "prompt": "Put these steps in logical order: (1) Finally, enjoy your fruit salad. (2) First, wash the apples and bananas. (3) Then, cut them carefully.",
+        "options": [
+          "2 → 1 → 3",
+          "1 → 2 → 3",
+          "3 → 1 → 2",
+          "2 → 3 → 1"
+        ],
+        "correctIndex": 3,
+        "explanation": "First (wash) → Then (cut) → Finally (enjoy)."
+      },
+      {
+        "prompt": "Complete: «He didn't go to soccer practice ___ he hurt his ankle».",
+        "options": [
+          "and",
+          "because",
+          "but",
+          "then"
+        ],
+        "correctIndex": 1,
+        "explanation": "Explains the cause for missing practice."
+      },
+      {
+        "prompt": "Why do connectors help listeners when you speak English?",
+        "options": [
+          "They show how ideas fit together clearly",
+          "They erase all verbs",
+          "They make sentences harder to hear",
+          "They replace nouns"
+        ],
+        "correctIndex": 0,
+        "explanation": "Connectors guide the listener through your logic."
+      }
+    ]
+  },
+  {
+    "title": "Interactive dialogues and simple opinions",
+    "objective": "Ask and answer questions in English dialogues and express opinions with simple reasons.",
+    "explanation": "In a conversation, respond to your partner, take turns politely, and express your point of view using «In my opinion…», «I think… because…», or «I agree / I disagree».",
+    "example": "Example in English: «A: What do you think about our school garden? B: I think it is great because we learn science and grow fresh lettuce!»",
+    "guidedPractice": "Practice answering aloud: «Do you prefer morning or afternoon classes? Why?» using «I prefer… because…».",
+    "learned": "Now I can participate in English exchanges and express simple opinions with reasons.",
+    "id": "g6.english.en.oral.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=124 — Inglés como lengua extranjera, Se comunica oralmente en inglés, sexto grado: información explícita, inferencias, vida saludable, eventos presentes y pasados, planes, comparaciones, conectores y opiniones sencillas. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Which phrase expresses a personal opinion politely?",
+        "options": [
+          "Shut up now!",
+          "In my opinion, reading every day helps us learn.",
+          "Only my idea matters.",
+          "Opinion no good."
+        ],
+        "correctIndex": 1,
+        "explanation": "«In my opinion,…» is clear and polite."
+      },
+      {
+        "prompt": "How do you politely agree with a classmate?",
+        "options": [
+          "Stop talking.",
+          "You are always wrong.",
+          "I agree with you, and I also think…",
+          "No way!"
+        ],
+        "correctIndex": 2,
+        "explanation": "«I agree with you» shows agreement respectfully."
+      },
+      {
+        "prompt": "How do you ask a partner for their opinion?",
+        "options": [
+          "You have no idea.",
+          "Tell me right now!",
+          "What do you think about this idea?",
+          "Who cares?"
+        ],
+        "correctIndex": 2,
+        "explanation": "«What do you think about…? » invites your partner to share."
+      },
+      {
+        "prompt": "Complete the opinion: «I like our science fair ___ we work together and learn new things».",
+        "options": [
+          "because",
+          "but",
+          "when",
+          "where"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Because» supports the opinion with a reason."
+      },
+      {
+        "prompt": "If you did not hear clearly in an English conversation, what is polite to say?",
+        "options": [
+          "Bye forever.",
+          "Speak louder, silly!",
+          "I won't listen.",
+          "Could you repeat that, please?"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Could you repeat that, please?» is courteous and helpful."
+      },
+      {
+        "prompt": "«A: Excuse me, where is the town clinic? B: Go straight two blocks and turn left». What is Speaker A doing?",
+        "options": [
+          "Asking politely for directions",
+          "Buying fruit",
+          "Talking about yesterday's game",
+          "Describing an animal"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Excuse me, where is…?» asks politely for location."
+      },
+      {
+        "prompt": "Choose the best reply to «Thank you for helping me carry the books!»",
+        "options": [
+          "Give me money.",
+          "I don't care.",
+          "You're welcome!",
+          "Why books?"
+        ],
+        "correctIndex": 2,
+        "explanation": "«You're welcome!» is the standard polite response to thanks."
+      },
+      {
+        "prompt": "Which opinion compares two school activities clearly?",
+        "options": [
+          "I prefer storytelling to copying lists because stories use imagination.",
+          "Stories list copying good.",
+          "Prefer I stories.",
+          "Imagination no stories."
+        ],
+        "correctIndex": 0,
+        "explanation": "Expresses preference and gives a clear reason."
+      },
+      {
+        "prompt": "When two friends talk about a trip, what keeps the dialogue interactive?",
+        "options": [
+          "Repeating your name ten times",
+          "Looking away silently",
+          "Listening and asking follow-up questions like «Really? What did you see?»",
+          "Interrupting every second"
+        ],
+        "correctIndex": 2,
+        "explanation": "Follow-up questions show active listening."
+      },
+      {
+        "prompt": "Choose the polite way to disagree in class:",
+        "options": [
+          "I see your point, but I think differently because…",
+          "That idea is terrible!",
+          "Don't speak!",
+          "Never say that!"
+        ],
+        "correctIndex": 0,
+        "explanation": "Respects the speaker while stating a different reason."
+      }
+    ]
+  },
+  {
+    "title": "Finding explicit details in English texts",
+    "objective": "Locate explicit and relevant details across different parts of short English texts.",
+    "explanation": "Before answering a reading question, scan the text for names, numbers, places, and key verbs. Sometimes one fact is in the title and another in the last sentence.",
+    "example": "Example in English: «School Library Rules: Open Monday to Friday, 8:00 a.m. to 4:00 p.m. Students may borrow two books for seven days».",
+    "guidedPractice": "Read the example again and check: how many books can a student borrow, and for how many days?",
+    "learned": "Now I can find explicit facts accurately in short English texts.",
+    "id": "g6.english.en.reading.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=129 — Inglés como lengua extranjera, Lee diversos tipos de texto en inglés, sexto grado: información explícita y relevante, inferencias, sentido global y reflexión sobre textos breves. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Read: «Rosa lives in Puno near Lake Titicaca. Every morning she feeds three alpacas before walking twenty minutes to school». How does Rosa go to school?",
+        "options": [
+          "She rides a boat for an hour",
+          "She walks for twenty minutes",
+          "She takes a train",
+          "She stays home"
+        ],
+        "correctIndex": 1,
+        "explanation": "The text states «walking twenty minutes to school»."
+      },
+      {
+        "prompt": "Read: «Eco-Club Poster: Bring clean plastic bottles this Friday at 2:00 p.m. Room 6. We will build planters!» When is the Eco-Club meeting?",
+        "options": [
+          "Saturday at noon",
+          "Monday at 8:00 a.m.",
+          "Friday at 2:00 p.m.",
+          "Friday at 6:00 p.m."
+        ],
+        "correctIndex": 2,
+        "explanation": "Explicitly listed on the poster: «this Friday at 2:00 p.m.»."
+      },
+      {
+        "prompt": "In the Eco-Club Poster above, what will students build?",
+        "options": [
+          "Bikes",
+          "Planters",
+          "Kites",
+          "Bridges"
+        ],
+        "correctIndex": 1,
+        "explanation": "The last sentence says «We will build planters!»."
+      },
+      {
+        "prompt": "Read: «Peru's mountains hold over 3,000 varieties of potatoes in purple, yellow, red, and white». How many varieties are mentioned?",
+        "options": [
+          "Over 3,000",
+          "300",
+          "30",
+          "30,000"
+        ],
+        "correctIndex": 0,
+        "explanation": "The text directly states «over 3,000 varieties»."
+      },
+      {
+        "prompt": "Read: «Recipe for Fruit Water: Wash 4 oranges, squeeze the juice into 1 liter of boiled cold water, and stir gently». What is the first step?",
+        "options": [
+          "Drink the water",
+          "Wash 4 oranges",
+          "Boil the oranges",
+          "Add salt"
+        ],
+        "correctIndex": 1,
+        "explanation": "The recipe begins with «Wash 4 oranges»."
+      },
+      {
+        "prompt": "Read: «Pedro has two sisters, Elena and Luz. Elena plays flute and Luz paints landscapes». Who plays a musical instrument?",
+        "options": [
+          "Pedro",
+          "Luz",
+          "Elena",
+          "No one"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Elena plays flute» explicitly answers who."
+      },
+      {
+        "prompt": "Read: «Weather Note: Morning 4 °C, Noon 17 °C, Night 2 °C». At which time is it warmest?",
+        "options": [
+          "In the morning",
+          "At noon",
+          "At night",
+          "All equal"
+        ],
+        "correctIndex": 1,
+        "explanation": "17 °C at noon is the highest temperature."
+      },
+      {
+        "prompt": "Read: «School Bus Notice: Route B stops at Plaza Mayor (7:10) and Green Bridge (7:25)». Where does Route B stop second?",
+        "options": [
+          "Market",
+          "Plaza Mayor",
+          "School Gate",
+          "Green Bridge"
+        ],
+        "correctIndex": 3,
+        "explanation": "7:25 is the second stop at Green Bridge."
+      },
+      {
+        "prompt": "What does «explicit information» mean when reading?",
+        "options": [
+          "Information directly written in the text",
+          "A guess with no text clues",
+          "The reader's favorite color",
+          "Only the page number"
+        ],
+        "correctIndex": 0,
+        "explanation": "Explicit details are stated clearly in the reading."
+      },
+      {
+        "prompt": "Read: «Camila's favorite subject is Science because she loves experiments, though she also enjoys Art». What is Camila's favorite subject?",
+        "options": [
+          "Art",
+          "Science",
+          "History",
+          "Music"
+        ],
+        "correctIndex": 1,
+        "explanation": "The sentence clearly says «favorite subject is Science»."
+      }
+    ]
+  },
+  {
+    "title": "Deducing meaning and traits from context",
+    "objective": "Infer character traits, places, and unfamiliar English word meanings from context clues.",
+    "explanation": "When you don't know a word in English, look at the words around it. Actions and descriptions also reveal what a person or place is like even if the text doesn't name the adjective.",
+    "example": "Example in English: «Mateo shared his jacket with a shivering friend and waited until he felt warm». Even without the word «kind», Mateo's actions show he is caring and kind.",
+    "guidedPractice": "Guess the meaning of «chilly» in: «Put on your sweater because the morning air is chilly and frosty».",
+    "learned": "Now I can infer word meanings and character traits from context clues in English.",
+    "id": "g6.english.en.reading.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=129 — Inglés como lengua extranjera, Lee diversos tipos de texto en inglés, sexto grado: información explícita y relevante, inferencias, sentido global y reflexión sobre textos breves. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Read: «When the tiny puppy looked hungry, Lucía gave it half of her bread and fresh water». What trait describes Lucía?",
+        "options": [
+          "Selfish",
+          "Kind and caring",
+          "Angry",
+          "Lazy"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sharing her food with a hungry animal shows kindness."
+      },
+      {
+        "prompt": "Read: «The mountain trail was very steep, so hikers used walking sticks and rested often». What does «steep» mean?",
+        "options": [
+          "Very short",
+          "Completely flat like a floor",
+          "Under water",
+          "Sloping sharply up or down"
+        ],
+        "correctIndex": 3,
+        "explanation": "Needing sticks and rests on a mountain trail signals a sharp slope."
+      },
+      {
+        "prompt": "Read: «Dark clouds covered the sky, thunder roared, and people hurried inside closing windows». What is about to happen?",
+        "options": [
+          "Midday calm",
+          "A dry heat wave",
+          "A sunny picnic",
+          "A heavy storm"
+        ],
+        "correctIndex": 3,
+        "explanation": "Dark clouds, thunder, and closing windows point to an approaching storm."
+      },
+      {
+        "prompt": "Read: «Tomás practiced his speech five times and checked his notes carefully before the assembly». How did Tomás prepare?",
+        "options": [
+          "Carefully and responsibly",
+          "Carelessly",
+          "Without reading anything",
+          "In five seconds"
+        ],
+        "correctIndex": 0,
+        "explanation": "Practicing five times and checking notes shows thorough preparation."
+      },
+      {
+        "prompt": "In «Don't waste clean water; turn off the tap while brushing your teeth», what does «turn off» mean?",
+        "options": [
+          "Drink faster",
+          "Open wider",
+          "Paint blue",
+          "Close or stop the flow"
+        ],
+        "correctIndex": 3,
+        "explanation": "To avoid wasting water while brushing, you close the tap."
+      },
+      {
+        "prompt": "Read: «The ancient stone bridge has stood over the rushing river for more than four hundred years». What does «ancient» mean?",
+        "options": [
+          "Broken yesterday",
+          "Brand new",
+          "Plastic",
+          "Very old"
+        ],
+        "correctIndex": 3,
+        "explanation": "«More than four hundred years» explains «ancient»."
+      },
+      {
+        "prompt": "Read: «After running three kilometers up the hill, Diego drank water quickly and wiped sweat from his face». How did Diego feel?",
+        "options": [
+          "Bored sitting down",
+          "Freezing cold",
+          "Sleepy before waking",
+          "Tired and thirsty"
+        ],
+        "correctIndex": 3,
+        "explanation": "Running uphill, sweating, and drinking quickly indicate thirst and effort."
+      },
+      {
+        "prompt": "Read: «In this arid valley, cactus plants store water inside thick stems because rain rarely falls». What does «arid» mean?",
+        "options": [
+          "Snowy",
+          "Flooded every day",
+          "Very dry",
+          "Full of lakes"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Rain rarely falls» gives the clue that «arid» means very dry."
+      },
+      {
+        "prompt": "Read: «Sonia listened quietly while her classmate explained and asked helpful questions at the end». Sonia is…",
+        "options": [
+          "Distracted",
+          "Rude",
+          "Respectful and attentive",
+          "Noisy"
+        ],
+        "correctIndex": 2,
+        "explanation": "Listening quietly and asking helpful questions shows respect."
+      },
+      {
+        "prompt": "Why should you check nearby sentences before skipping a new English word?",
+        "options": [
+          "Only dictionaries have sentences",
+          "It deletes the word",
+          "All English words mean the same",
+          "Nearby examples or contrasts often explain the word's meaning"
+        ],
+        "correctIndex": 3,
+        "explanation": "Context clues unlock meaning during reading."
+      }
+    ]
+  },
+  {
+    "title": "Stories, past events and future plans",
+    "objective": "Understand sequences of present, past, and future events in short English readings.",
+    "explanation": "Pay attention to time markers when reading: «yesterday / last year» signal past actions, «now / every day» signal present routines, and «tomorrow / next month» signal future plans.",
+    "example": "Example in English: «Last year our school built a small greenhouse. Now we grow spinach there, and next month we are going to harvest it for lunch».",
+    "guidedPractice": "Find the three time stages (past, present, future) in the example sentence above.",
+    "learned": "Now I can follow past, present, and future events in short English texts.",
+    "id": "g6.english.en.reading.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=129 — Inglés como lengua extranjera, Lee diversos tipos de texto en inglés, sexto grado: información explícita y relevante, inferencias, sentido global y reflexión sobre textos breves. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Read: «First, Elena planted corn seeds in October. Later, in April, her family harvested yellow cobs». What happened FIRST?",
+        "options": [
+          "They harvested yellow cobs",
+          "Elena planted corn seeds",
+          "They cooked soup in July",
+          "They sold the farm"
+        ],
+        "correctIndex": 1,
+        "explanation": "«First» and October come before April."
+      },
+      {
+        "prompt": "Read: «Last Saturday we cleaned the community library. Next Saturday we are going to paint the wooden shelves». What will they do NEXT Saturday?",
+        "options": [
+          "Paint the wooden shelves",
+          "Clean the library again",
+          "Buy new computers",
+          "Close the town"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Next Saturday we are going to paint the wooden shelves»."
+      },
+      {
+        "prompt": "In «Two years ago, Mateo couldn't ride a bike, but now he rides to school every morning», what can Mateo do now?",
+        "options": [
+          "Drive a truck",
+          "Ride a bike to school",
+          "Fly a plane",
+          "Only walk slowly"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Now he rides to school every morning» describes his present ability."
+      },
+      {
+        "prompt": "Which time expression refers to the PAST?",
+        "options": [
+          "Last week",
+          "Tomorrow morning",
+          "Next year",
+          "Every Friday"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Last week» refers to past time."
+      },
+      {
+        "prompt": "Read: «Yesterday the wind blew hard, so today the yard is full of dry leaves». Why are there leaves in the yard today?",
+        "options": [
+          "Because the wind blew hard yesterday",
+          "Because someone painted the floor",
+          "Because it snowed inside",
+          "Because there are no trees"
+        ],
+        "correctIndex": 0,
+        "explanation": "Connects yesterday's wind (cause) with today's leaves (result)."
+      },
+      {
+        "prompt": "Read: «Before crossing the road, look left and right. Then cross safely». What should you do BEFORE crossing?",
+        "options": [
+          "Look left and right",
+          "Run fast with closed eyes",
+          "Jump backward",
+          "Close your ears"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Before» indicates looking both ways first."
+      },
+      {
+        "prompt": "Read: «In 2024 the village installed solar panels. Since then, students have bright light to read at night». What changed after 2024?",
+        "options": [
+          "Students gained bright light at night",
+          "The village lost all light",
+          "Students stopped reading",
+          "The panels were removed"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Since then» describes the ongoing positive result."
+      },
+      {
+        "prompt": "Which verb shows a future plan in «They are going to visit Cusco in July»?",
+        "options": [
+          "visiting last week",
+          "visited",
+          "visit yesterday",
+          "are going to visit"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Are going to + verb» signals future plans."
+      },
+      {
+        "prompt": "Read: «Normally, Luis wakes up at 6:00 a.m., but on Sunday he slept until 8:00 a.m.». Why did he sleep later?",
+        "options": [
+          "Because he went to school at 5:00",
+          "Because his clock broke forever",
+          "Because it was Sunday, not a normal weekday",
+          "Because he never wakes up"
+        ],
+        "correctIndex": 2,
+        "explanation": "Contrasts his normal routine with Sunday."
+      },
+      {
+        "prompt": "Tracking words like «first, then, yesterday, now, tomorrow» helps you…",
+        "options": [
+          "Count letters faster",
+          "Follow the exact order and timeline of events",
+          "Skip the ending",
+          "Ignore the characters"
+        ],
+        "correctIndex": 1,
+        "explanation": "Time markers organize past, present, and future."
+      }
+    ]
+  },
+  {
+    "title": "Main idea, global meaning and purpose",
+    "objective": "Interpret the global meaning, main topic, and communicative purpose of short English texts.",
+    "explanation": "Every text has a main idea—what the whole passage is mostly about—and a purpose: to inform, teach steps, tell a story, or persuade readers to take action.",
+    "example": "Example in English: «Save Water Every Day! Take short showers, fix dripping taps, and reuse rinse water for plants. Every drop counts!» Main idea: practical ways to save water; purpose: encourage conservation.",
+    "guidedPractice": "Read a short paragraph and summarize its main message in one simple sentence in English.",
+    "learned": "Now I can identify the main idea and communicative purpose of short English texts.",
+    "id": "g6.english.en.reading.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=129 — Inglés como lengua extranjera, Lee diversos tipos de texto en inglés, sexto grado: información explícita y relevante, inferencias, sentido global y reflexión sobre textos breves. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Read: «Solar energy comes from sunlight. Panels turn sunlight into electricity without smoke. Many rural schools use solar panels for computers and lamps». What is the main idea?",
+        "options": [
+          "Sunlight only heats oceans",
+          "Computers cannot work without coal",
+          "Solar panels provide clean electricity from sunlight for places like rural schools",
+          "Lamps make smoke"
+        ],
+        "correctIndex": 2,
+        "explanation": "Summarizes the central topic across all three sentences."
+      },
+      {
+        "prompt": "Read: «Step 1: Put compost soil in a pot. Step 2: Plant two bean seeds. Step 3: Water lightly». What is the purpose of this text?",
+        "options": [
+          "To advertise shoes",
+          "To tell a scary ghost story",
+          "To instruct how to plant bean seeds",
+          "To compare mountain heights"
+        ],
+        "correctIndex": 2,
+        "explanation": "Numbered steps give instructions for doing something."
+      },
+      {
+        "prompt": "Read: «Once upon a time, a tiny hummingbird carried drops of water to put out a forest fire while bigger animals watched. Little actions matter!» What is the lesson?",
+        "options": [
+          "Even small efforts help when everyone does their part",
+          "Only big animals should help",
+          "Fire needs more wood",
+          "Never help others"
+        ],
+        "correctIndex": 0,
+        "explanation": "The moral highlights the value of every small positive action."
+      },
+      {
+        "prompt": "Read: «Please keep our classroom clean! Put paper in the blue bin and fruit peels in the green compost bucket». Who wrote this sign and why?",
+        "options": [
+          "A bakery selling bread",
+          "Someone at school encouraging students to separate waste properly",
+          "A bus driver announcing stops",
+          "A weather reporter"
+        ],
+        "correctIndex": 1,
+        "explanation": "The sign guides classroom waste separation."
+      },
+      {
+        "prompt": "What is the BEST title for a text explaining how llamas carry loads, give wool, and thrive in high Andes cold?",
+        "options": [
+          "How to Bake Bread",
+          "The Useful Andean Llama",
+          "Oceans of the World",
+          "Summer Surfing"
+        ],
+        "correctIndex": 1,
+        "explanation": "A good title reflects the global topic of the passage."
+      },
+      {
+        "prompt": "Read: «Reading fifteen minutes daily grows your vocabulary, sparks ideas, and improves writing. Open a book today!» What is the author's purpose?",
+        "options": [
+          "To teach multiplication tables",
+          "To forbid books",
+          "To persuade readers to read every day",
+          "To complain about homework"
+        ],
+        "correctIndex": 2,
+        "explanation": "Gives reasons and ends with a call to action («Open a book today!»)."
+      },
+      {
+        "prompt": "Read: «Notice: School vaccine campaign on Tuesday morning. Bring your health card». What kind of text is this?",
+        "options": [
+          "A recipe",
+          "A poem",
+          "A fairy tale",
+          "An informative notice"
+        ],
+        "correctIndex": 3,
+        "explanation": "It briefly informs families about a date and requirement."
+      },
+      {
+        "prompt": "Which detail is LESS central in a paragraph about the benefits of quinoa?",
+        "options": [
+          "Families cook it in soups",
+          "Quinoa has protein and iron",
+          "It grows in cold highlands",
+          "Quinoa has protein and iron; it grows in cold highlands; my cousin wears a blue hat; families cook it in soups"
+        ],
+        "correctIndex": 3,
+        "explanation": "«My cousin wears a blue hat» does not belong to the main topic of quinoa."
+      },
+      {
+        "prompt": "How do pictures and headings help you understand an English text faster?",
+        "options": [
+          "They change the grammar",
+          "They hide the main idea",
+          "They remove verbs",
+          "They preview the topic and organize sections clearly"
+        ],
+        "correctIndex": 3,
+        "explanation": "Visual and textual cues support global comprehension."
+      },
+      {
+        "prompt": "Read: «A balanced lunch gives energy for afternoon learning: include grains, vegetables, protein, and clean water». What is the core message?",
+        "options": [
+          "Skip lunch every day",
+          "Eating varied healthy foods supports learning energy",
+          "Eat only sugar at noon",
+          "Water has no benefit"
+        ],
+        "correctIndex": 1,
+        "explanation": "Captures the main health message of the sentence."
+      }
+    ]
+  },
+  {
+    "title": "Reflecting and sharing preferences on readings",
+    "objective": "Express simple opinions and preferences about English texts read based on personal experience.",
+    "explanation": "Good readers think beyond the page: Did I enjoy the story? Which character or idea did I like best? How does this connect with my community or life?",
+    "example": "Example in English: «I liked the story about the school garden because we also grow vegetables in our town and work together».",
+    "guidedPractice": "Think of an English text you enjoyed: say «I liked it because…» or «My favorite part was…».",
+    "learned": "Now I can reflect on what I read in English and share my opinion with reasons.",
+    "id": "g6.english.en.reading.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=129 — Inglés como lengua extranjera, Lee diversos tipos de texto en inglés, sexto grado: información explícita y relevante, inferencias, sentido global y reflexión sobre textos breves. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Which sentence expresses a reasoned reflection about a story?",
+        "options": [
+          "I liked the ending because the neighbors helped each other rebuild the bridge.",
+          "Story book paper.",
+          "Pages ten twelve.",
+          "I no read never."
+        ],
+        "correctIndex": 0,
+        "explanation": "Connects a preference with a specific reason from the story."
+      },
+      {
+        "prompt": "If a classmate asks «Why did you choose that poster about protecting rivers?», which answer is best?",
+        "options": [
+          "No reason at all.",
+          "Because blue paper.",
+          "Because it uses clear pictures and simple steps we can follow at school.",
+          "I closed my eyes."
+        ],
+        "correctIndex": 2,
+        "explanation": "Explains the textual and visual features that make the poster effective."
+      },
+      {
+        "prompt": "Read: «In the fable, the fox tricked the crow by praising his voice so the crow dropped the cheese». What reflection connects to real life?",
+        "options": [
+          "All birds lose food.",
+          "Never eat cheese outside.",
+          "Be careful with false flattery when someone wants something from you.",
+          "Foxes always sing opera."
+        ],
+        "correctIndex": 2,
+        "explanation": "Applies the moral to everyday critical thinking."
+      },
+      {
+        "prompt": "When comparing two short English texts—one comic and one news report—what might a reader notice?",
+        "options": [
+          "The comic uses speech bubbles and drawings for fun, while the news report shares real facts",
+          "Both are identical formats",
+          "The news report has superheroes only",
+          "Comics have no characters"
+        ],
+        "correctIndex": 0,
+        "explanation": "Reflects on form and purpose of different text types."
+      },
+      {
+        "prompt": "Which phrase expresses a reading preference?",
+        "options": [
+          "Magazine paper red.",
+          "Animals sports magazine.",
+          "No prefer read.",
+          "I prefer animal stories to sports magazines because I love nature."
+        ],
+        "correctIndex": 3,
+        "explanation": "Uses «prefer … to … because …» cleanly."
+      },
+      {
+        "prompt": "Read: «In our village, grandmothers weave colorful belts just like the character in the story». What reading skill is this student using?",
+        "options": [
+          "Counting commas",
+          "Connecting the reading to personal life and local culture",
+          "Changing the ending",
+          "Copying without understanding"
+        ],
+        "correctIndex": 1,
+        "explanation": "Personal connections deepen comprehension and meaning."
+      },
+      {
+        "prompt": "How do exclamation marks (!) and bold words affect a poster you read?",
+        "options": [
+          "They make text invisible",
+          "They emphasize urgent messages and draw attention to key words",
+          "They turn facts into lies",
+          "They replace nouns"
+        ],
+        "correctIndex": 1,
+        "explanation": "Evaluates how textual features impact the reader."
+      },
+      {
+        "prompt": "If you disagree with a character's action in a story, how can you express it in English?",
+        "options": [
+          "Book wrong.",
+          "Boy bad nothing.",
+          "No like no why.",
+          "I don't agree with the boy because taking things without asking is unfair."
+        ],
+        "correctIndex": 3,
+        "explanation": "Gives a respectful evaluation grounded in fairness."
+      },
+      {
+        "prompt": "What makes a book recommendation helpful for your classmates?",
+        "options": [
+          "Spoiling only the very last secret line",
+          "Telling briefly what it is about and one reason why they might enjoy or learn from it",
+          "Saying «just read it» with zero details",
+          "Throwing the book"
+        ],
+        "correctIndex": 1,
+        "explanation": "Guides peers thoughtfully without spoiling everything."
+      },
+      {
+        "prompt": "«This text taught me three new words about weather and reminded me to wear warm clothes in July». This reflection shows…",
+        "options": [
+          "That the reader understood nothing",
+          "Personal learning and practical connection to daily life",
+          "Dislike for reading",
+          "Confusion about numbers"
+        ],
+        "correctIndex": 1,
+        "explanation": "Shows vocabulary growth and real-life relevance."
+      }
+    ]
+  },
+  {
+    "title": "Writing messages for a clear reader and purpose",
+    "objective": "Adapt short English messages, notes, and postcards to the reader, purpose, and register.",
+    "explanation": "Before writing in English, decide who will read your text (a friend vs a teacher) and why you write (inviting, thanking, informing). Greetings and closings change with register.",
+    "example": "Informal note to a friend: «Hi Luis! Come to soccer practice at 4 p.m. See you!» Formal note to a teacher: «Dear Teacher Ana, thank you for helping our team. Sincerely, Mateo».",
+    "guidedPractice": "Write a two-line thank-you note in English to a friend who lent you a dictionary.",
+    "learned": "Now I can adapt short English messages to the reader, purpose, and tone.",
+    "id": "g6.english.en.writing.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=133 — Inglés como lengua extranjera, Escribe en inglés diversos tipos de textos, sexto grado: textos breves de 50 a 90 palabras, adecuación, conectores de adición, contraste, secuencia y causa, ortografía básica y revisión. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Which greeting is best for an informal note to your classmate?",
+        "options": [
+          "Sir/Madam Executive:",
+          "To Whom It May Concern Officially:",
+          "Dear Honorable Mayor:",
+          "Hi Rosa!"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Hi + name!» is warm and appropriate for peers."
+      },
+      {
+        "prompt": "Which greeting fits a formal thank-you card to your school principal?",
+        "options": [
+          "Dear Principal Flores,",
+          "Hey buddy!",
+          "Yo!",
+          "What's up!"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Dear + Title + Name,» is polite and formal."
+      },
+      {
+        "prompt": "What should you include when writing an invitation card for a school event?",
+        "options": [
+          "Only a smiley face",
+          "Only your favorite food",
+          "Event name, date, time, place, and who is invited",
+          "No date or place"
+        ],
+        "correctIndex": 2,
+        "explanation": "Readers need complete practical details to attend."
+      },
+      {
+        "prompt": "Which closing fits a postcard to your cousin?",
+        "options": [
+          "No closing",
+          "Yours legally bound,",
+          "Official signature pending,",
+          "Best wishes, / Love,"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Best wishes» or «Love» suits family postcards."
+      },
+      {
+        "prompt": "If your purpose is to ask a classmate to bring colored pencils tomorrow, which message is clearest?",
+        "options": [
+          "Pedro pencils colors red blue.",
+          "Hi Pedro! Please bring your colored pencils tomorrow for our poster. Thanks!",
+          "Bring tomorrow nothing.",
+          "Hello sky is blue."
+        ],
+        "correctIndex": 1,
+        "explanation": "States the request politely, clearly, and completely."
+      },
+      {
+        "prompt": "What does «register» mean when writing?",
+        "options": [
+          "Counting every page",
+          "Choosing informal friendly tone vs polite formal tone based on your reader",
+          "Writing only in red ink",
+          "Never using periods"
+        ],
+        "correctIndex": 1,
+        "explanation": "Register matches tone to relationship and context."
+      },
+      {
+        "prompt": "Which sign-off is appropriate for a polite note to a teacher?",
+        "options": [
+          "Bye forever!",
+          "See ya later, dude",
+          "Thank you very much, Sincerely, Camila",
+          "Yo Camila"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Sincerely,» is polite for formal school notes."
+      },
+      {
+        "prompt": "If you write a short English poster about keeping the yard clean, who is your audience?",
+        "options": [
+          "Astronauts on Mars",
+          "Only deep-sea divers",
+          "All students and teachers at school",
+          "Nobody"
+        ],
+        "correctIndex": 2,
+        "explanation": "The school community is the intended reader."
+      },
+      {
+        "prompt": "Why should a short invitation avoid confusing slang?",
+        "options": [
+          "To make the card heavier",
+          "Because slang has no letters",
+          "So every invited reader understands easily",
+          "To hide the time"
+        ],
+        "correctIndex": 2,
+        "explanation": "Clarity ensures your message achieves its purpose."
+      },
+      {
+        "prompt": "Which message clearly thanks a friend for help?",
+        "options": [
+          "Why you write?",
+          "Diego notes share!",
+          "Yesterday me no notes.",
+          "Dear Diego, thank you for sharing your notes with me yesterday!"
+        ],
+        "correctIndex": 3,
+        "explanation": "Expresses gratitude clearly with polite phrasing."
+      }
+    ]
+  },
+  {
+    "title": "Organizing a 50-to-90-word paragraph",
+    "objective": "Develop a clear central topic in a short English paragraph (50–90 words) with connected sentences.",
+    "explanation": "A good 6th-grade English paragraph sticks to ONE main topic: start with a topic sentence, add 3–5 supporting details or examples, and finish with a closing thought.",
+    "example": "Example (62 words): «My hometown is in the Peruvian Andes. In the morning the air is cool, and green hills surround our school. Most families grow potatoes, corn, and quinoa in small fields. After classes, my friends and I play volleyball or read stories in the library. On weekends, we help at home and visit our grandparents. I love my town because people help each other.»",
+    "guidedPractice": "Plan four short sentences about your favorite school activity before joining them into one paragraph.",
+    "learned": "Now I can organize a short English paragraph around one clear central topic.",
+    "id": "g6.english.en.writing.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=133 — Inglés como lengua extranjera, Escribe en inglés diversos tipos de textos, sexto grado: textos breves de 50 a 90 palabras, adecuación, conectores de adición, contraste, secuencia y causa, ortografía básica y revisión. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "What is the job of the first (topic) sentence in a paragraph?",
+        "options": [
+          "To list unrelated random words",
+          "To say goodbye at the end",
+          "To introduce the central topic of the whole paragraph",
+          "To repeat the last sentence"
+        ],
+        "correctIndex": 2,
+        "explanation": "A clear topic sentence tells the reader what follows."
+      },
+      {
+        "prompt": "Which sentence does NOT belong in a paragraph about «My Favorite Animal: The Alpaca»?",
+        "options": [
+          "Alpacas live in high cold mountains.",
+          "Their soft wool keeps people warm.",
+          "Yesterday I bought a wooden pencil.",
+          "They eat mountain grass every day."
+        ],
+        "correctIndex": 2,
+        "explanation": "Buying a wooden pencil breaks paragraph unity."
+      },
+      {
+        "prompt": "How long should a 6th-grade short English composition typically be according to the curriculum?",
+        "options": [
+          "About 50 to 90 words",
+          "Exactly 1 word",
+          "At least 5,000 words",
+          "Only 3 letters"
+        ],
+        "correctIndex": 0,
+        "explanation": "MINEDU 6th-grade writing targets short 50–90 word texts."
+      },
+      {
+        "prompt": "Which order organizes a paragraph about «My Daily Routine» best?",
+        "options": [
+          "Sleeping at night → Waking up → Lunch → Yesterday's birthday",
+          "Morning wake-up → School hours → Afternoon homework/play → Evening rest",
+          "Random hours mixed up",
+          "Only evening"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chronological order makes daily routines easy to follow."
+      },
+      {
+        "prompt": "What makes supporting sentences effective?",
+        "options": [
+          "They give specific details, examples, or reasons explaining the topic sentence",
+          "They change the subject completely",
+          "They repeat the exact same five words",
+          "They leave out all verbs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Details bring the central topic to life."
+      },
+      {
+        "prompt": "Choose the best closing sentence for a paragraph describing your school garden:",
+        "options": [
+          "Working in our garden teaches us teamwork and gives fresh vegetables for lunch.",
+          "Cars have four wheels.",
+          "Winter is always blue.",
+          "Goodbye Tuesday."
+        ],
+        "correctIndex": 0,
+        "explanation": "Summarizes the value and feeling of the main topic."
+      },
+      {
+        "prompt": "If your paragraph jumps from describing your family, to soccer rules, to planets in four lines, what is missing?",
+        "options": [
+          "Longer margins",
+          "More colors",
+          "Unity around one central topic",
+          "Capital letters only"
+        ],
+        "correctIndex": 2,
+        "explanation": "Every sentence should support one shared focus."
+      },
+      {
+        "prompt": "How can you expand a tiny 15-word note into a rich 55-word paragraph?",
+        "options": [
+          "Add specific details about who, where, when, what you do, and why you like it",
+          "Write the same sentence four times",
+          "Add random numbers",
+          "Delete periods"
+        ],
+        "correctIndex": 0,
+        "explanation": "Meaningful details expand content naturally without filler."
+      },
+      {
+        "prompt": "Which topic sentence fits a paragraph comparing two seasons in your town?",
+        "options": [
+          "Dogs bark loudly.",
+          "I lost my eraser.",
+          "Seven plus five equals twelve.",
+          "Our town has two very different seasons: the rainy summer and the dry, sunny winter."
+        ],
+        "correctIndex": 3,
+        "explanation": "Sets up the comparison clearly."
+      },
+      {
+        "prompt": "Why should we outline 3 or 4 ideas before writing an English paragraph?",
+        "options": [
+          "To waste paper",
+          "To never write sentences",
+          "To copy someone else's name",
+          "To stay organized and avoid forgetting key details"
+        ],
+        "correctIndex": 3,
+        "explanation": "Planning saves time and improves coherence."
+      }
+    ]
+  },
+  {
+    "title": "Connecting ideas: and, but, first, because",
+    "objective": "Link English sentences logically using addition, contrast, sequence, and cause connectors.",
+    "explanation": "Connectors glue short sentences into natural English: addition («and», «also»), contrast («but»), sequence («first», «then», «after that», «finally»), and cause/result («because», «so»).",
+    "example": "Example in English: «First we wash the potatoes, and then we boil them. We wear sweaters because it is chilly, but we still enjoy playing outside».",
+    "guidedPractice": "Join «I like science.» and «It helps me understand nature.» into one English sentence using «because».",
+    "learned": "Now I can use English connectors of addition, contrast, sequence, and cause in writing.",
+    "id": "g6.english.en.writing.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=133 — Inglés como lengua extranjera, Escribe en inglés diversos tipos de textos, sexto grado: textos breves de 50 a 90 palabras, adecuación, conectores de adición, contraste, secuencia y causa, ortografía básica y revisión. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Complete: «Ana loves drawing ___ painting landscapes in Art class».",
+        "options": [
+          "finally",
+          "but",
+          "because",
+          "and"
+        ],
+        "correctIndex": 3,
+        "explanation": "«And» joins two related activities."
+      },
+      {
+        "prompt": "Complete: «Pedro tried to fix the kite, ___ the wind was too strong».",
+        "options": [
+          "but",
+          "and",
+          "because",
+          "first"
+        ],
+        "correctIndex": 0,
+        "explanation": "«But» introduces an obstacle contrasting with his effort."
+      },
+      {
+        "prompt": "Complete: «We took umbrellas ___ the sky was dark with rain clouds».",
+        "options": [
+          "because",
+          "but",
+          "then",
+          "also"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Because» explains the reason for taking umbrellas."
+      },
+      {
+        "prompt": "Complete: «The bus was late, ___ we arrived ten minutes after eight».",
+        "options": [
+          "because",
+          "but",
+          "so",
+          "first"
+        ],
+        "correctIndex": 2,
+        "explanation": "«So» introduces the result of the bus being late."
+      },
+      {
+        "prompt": "Which connector fits the LAST step of instructions: «First wash the fruit, then peel it, ___ cut it into small pieces»?",
+        "options": [
+          "however",
+          "because",
+          "but",
+          "finally"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Finally» marks the closing step in a sequence."
+      },
+      {
+        "prompt": "Choose the sentence with the BEST connector choice:",
+        "options": [
+          "I studied hard, yet because confident.",
+          "I studied hard for the quiz, but I didn't open any book.",
+          "Because I felt confident, so I studied tomorrow.",
+          "I studied hard for the quiz, so I felt confident."
+        ],
+        "correctIndex": 3,
+        "explanation": "«So» accurately expresses the result of studying hard."
+      },
+      {
+        "prompt": "What does «also» do in «Rosa plays volleyball. She also runs track»?",
+        "options": [
+          "Shows contrast",
+          "Adds a second related fact",
+          "Explains cause",
+          "Ends a letter"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Also» functions as an addition connector."
+      },
+      {
+        "prompt": "Complete: «First, write your ideas. ___, check your spelling and periods».",
+        "options": [
+          "Then",
+          "Because",
+          "But",
+          "So"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Then» introduces the next step in the writing sequence."
+      },
+      {
+        "prompt": "Which connector shows contrast in «Our town is small, ___ everyone knows and helps their neighbors»?",
+        "options": [
+          "but",
+          "and",
+          "because",
+          "then"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contrasts small size with strong community spirit."
+      },
+      {
+        "prompt": "Why shouldn't you start every single sentence with «And»?",
+        "options": [
+          "Periods disappear after «and»",
+          "«And» is never allowed in English",
+          "Using varied connectors (then, also, but, because) shows clear logical links and makes reading smoother",
+          "It turns nouns into verbs"
+        ],
+        "correctIndex": 2,
+        "explanation": "Variety of connectors clarifies cause, sequence, and contrast."
+      }
+    ]
+  },
+  {
+    "title": "Punctuation, capitals and grammar basics",
+    "objective": "Use periods, commas, capital letters, and simple grammatical structures accurately in English.",
+    "explanation": "In English, ALWAYS capitalize the pronoun «I», days of the week («Monday»), months («July»), and names of languages/places («Spanish», «Quechua», «Cusco»). End every sentence with a period (.) and use commas (,) in lists.",
+    "example": "Example in English: «On Monday, July 28th, I visited Cusco with Elena, Mateo, and Sofía».",
+    "guidedPractice": "Find the four capitals missing in: «every friday i practice english in lima».",
+    "learned": "Now I apply English capitalization, punctuation, and basic grammar conventions correctly.",
+    "id": "g6.english.en.writing.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=133 — Inglés como lengua extranjera, Escribe en inglés diversos tipos de textos, sexto grado: textos breves de 50 a 90 palabras, adecuación, conectores de adición, contraste, secuencia y causa, ortografía básica y revisión. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Which sentence uses English capitalization completely correctly?",
+        "options": [
+          "Every monday, our teacher ana visits lima.",
+          "Next friday, my sister lucy travels to cusco.",
+          "In july, peter and i read spanish books together.",
+          "On Tuesday, my friend Carlos and I study English."
+        ],
+        "correctIndex": 3,
+        "explanation": "Day of the week (Tuesday), name (Carlos), pronoun (I), and language (English) all take capitals."
+      },
+      {
+        "prompt": "Which word is ALWAYS capitalized in English even in the middle of a sentence?",
+        "options": [
+          "The word «and»",
+          "The pronoun «I»",
+          "The word «book»",
+          "The word «water»"
+        ],
+        "correctIndex": 1,
+        "explanation": "«I» referring to oneself is always written with a capital letter."
+      },
+      {
+        "prompt": "Choose the correctly punctuated list sentence:",
+        "options": [
+          "In our garden we grow potatoes, beans, and carrots.",
+          "In our garden we grow potatoes beans and carrots",
+          "In our garden, we grow, potatoes, beans.",
+          "Our garden grows potatoes; beans; carrots?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Starts with a capital letter, uses commas between list items, and ends with a period."
+      },
+      {
+        "prompt": "Which sentence uses «there is / there are» correctly?",
+        "options": [
+          "There are one library here.",
+          "There is twenty students in our classroom.",
+          "There are twenty students in our sixth-grade classroom.",
+          "There is many books on the table."
+        ],
+        "correctIndex": 2,
+        "explanation": "Plural «twenty students» takes «There are»."
+      },
+      {
+        "prompt": "Choose the correct negative sentence in simple present:",
+        "options": [
+          "Lucas no eat candy before dinner.",
+          "Lucas don't eats candy before dinner.",
+          "Lucas doesn't eat candy before dinner.",
+          "Lucas not eating candy."
+        ],
+        "correctIndex": 2,
+        "explanation": "Third-person singular uses «doesn't + base verb»."
+      },
+      {
+        "prompt": "Where should a period (.) go in «My sister cooks soup she also bakes bread»?",
+        "options": [
+          "After «my»",
+          "Before «cooks»",
+          "After «soup», followed by capital «She»",
+          "After «bread» only without separating the two complete sentences"
+        ],
+        "correctIndex": 2,
+        "explanation": "Two independent sentences must be separated by a period (or connector)."
+      },
+      {
+        "prompt": "Choose the correct apostrophe contraction for «it is»:",
+        "options": [
+          "It's sunny today.",
+          "Its' sunny today.",
+          "Its sunny today.",
+          "Is't sunny today."
+        ],
+        "correctIndex": 0,
+        "explanation": "«It's» stands for «It is»."
+      },
+      {
+        "prompt": "Which plural noun spelling is correct?",
+        "options": [
+          "Two librarys and three tomatos",
+          "Two libraries and three tomatoes",
+          "Two libraryes and three tomato",
+          "Two libraries and three tomatos"
+        ],
+        "correctIndex": 1,
+        "explanation": "Consonant + y changes to -ies («libraries»); «tomato» becomes «tomatoes»."
+      },
+      {
+        "prompt": "Choose the correct past sentence:",
+        "options": [
+          "We was very happy at the science fair.",
+          "We were very happy at the science fair.",
+          "We is very happy yesterday.",
+          "We are happy last week."
+        ],
+        "correctIndex": 1,
+        "explanation": "Pronoun «We» takes «were» in past tense."
+      },
+      {
+        "prompt": "Why does clear punctuation matter in your English paragraphs?",
+        "options": [
+          "Only teachers use periods",
+          "It makes the paper heavier",
+          "It removes all adjectives",
+          "Periods and commas separate ideas cleanly so readers understand without confusion"
+        ],
+        "correctIndex": 3,
+        "explanation": "Punctuation marks sentence boundaries and pauses."
+      }
+    ]
+  },
+  {
+    "title": "Reviewing and improving our English writing",
+    "objective": "Review short English drafts for reader fit, idea coherence, connectors, vocabulary, and spelling.",
+    "explanation": "After writing a first draft in English, read it carefully with a checklist: 1) Does it match the reader and goal? 2) Do all sentences stay on topic? 3) Are connectors, capitals, periods, and verb forms right?",
+    "example": "Draft: «i goes to market with mom and buy apple and cheese» → Revised: «Yesterday I went to the market with my mom, and we bought fresh apples and cheese».",
+    "guidedPractice": "Check this sentence for two errors: «she have two dog and live in puno».",
+    "learned": "Now I can review and edit my short English drafts to make them clearer and more accurate.",
+    "id": "g6.english.en.writing.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=133 — Inglés como lengua extranjera, Escribe en inglés diversos tipos de textos, sexto grado: textos breves de 50 a 90 palabras, adecuación, conectores de adición, contraste, secuencia y causa, ortografía básica y revisión. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Read the draft: «My friend Rosa live in Arequipa and she like music». What two verb corrections are needed?",
+        "options": [
+          "No changes needed",
+          "«living» and «liked»",
+          "«live» and «liking»",
+          "«lives» and «likes»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Third-person singular «Rosa / she» takes -s: «lives», «likes»."
+      },
+      {
+        "prompt": "What should you check FIRST when reviewing an English paragraph you wrote?",
+        "options": [
+          "Whether it answers the prompt clearly for your reader with connected ideas",
+          "Only whether you wrote your name in green ink",
+          "Whether every word starts with the same letter",
+          "Only how heavy your notebook is"
+        ],
+        "correctIndex": 0,
+        "explanation": "Check meaning, reader fit, and coherence before fine mechanics."
+      },
+      {
+        "prompt": "Which revision improves «I like summer. It warm. I swim river»?",
+        "options": [
+          "Summer like I because swim.",
+          "I like summer warm swim river.",
+          "I like summer because it is warm, and I swim in the river.",
+          "Warm river like summer it."
+        ],
+        "correctIndex": 2,
+        "explanation": "Adds missing verbs/prepositions («is», «in the») and clear connectors («because», «and»)."
+      },
+      {
+        "prompt": "Detect the spelling error in «Yesterday I writed a letter to my aunt in Cusco».",
+        "options": [
+          "«Cusco» should be lowercase",
+          "«letter» should be «leter»",
+          "«Yesterday» should be «Yesterdai»",
+          "«writed» should be «wrote»"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Write» is irregular in past tense: «wrote»."
+      },
+      {
+        "prompt": "Your draft says: «In my opinion, trees are important. I also eat bread». Which sentence breaks coherence and should be removed or replaced?",
+        "options": [
+          "Neither",
+          "«In my opinion, trees are important»",
+          "Both sentences",
+          "«I also eat bread»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Eating bread does not support why trees are important."
+      },
+      {
+        "prompt": "Spot the punctuation fix needed in: «First we clean the yard then we water the plants».",
+        "options": [
+          "Add a comma after «First», a period/semicolon after «yard», and capitalize «Then» + comma",
+          "Remove all spaces",
+          "Put a question mark at the end",
+          "Delete «we»"
+        ],
+        "correctIndex": 0,
+        "explanation": "Separates the two clauses cleanly: «First, we clean the yard. Then, we water the plants.»"
+      },
+      {
+        "prompt": "If a paragraph repeats «good» four times («good food, good book, good weather, good day»), how do you improve vocabulary?",
+        "options": [
+          "Leave blanks",
+          "Write «good» eight times",
+          "Erase every adjective",
+          "Use specific adjectives like «healthy food, interesting book, sunny weather, wonderful day»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Precise adjectives make English writing vivid and clear."
+      },
+      {
+        "prompt": "Why is reading your own English draft aloud helpful during editing?",
+        "options": [
+          "It translates into numbers",
+          "It makes your pencil sharper",
+          "You can hear missing words, awkward rhythm, or run-on sentences easily",
+          "It avoids checking spelling"
+        ],
+        "correctIndex": 2,
+        "explanation": "Hearing sentences reveals gaps and missing pauses."
+      },
+      {
+        "prompt": "Which corrected sentence is ready for final sharing?",
+        "options": [
+          "Last Sunday, my family visited Lake Umayo and saw.",
+          "last sunday my family visit lake umayo and we see flamingo.",
+          "Last Sunday family visit Lake Umayo and seen pink flamingos.",
+          "Last Sunday, my family visited Lake Umayo, and we saw pink flamingos."
+        ],
+        "correctIndex": 3,
+        "explanation": "All capitalization, past verbs, punctuation, and clarity are accurate."
+      },
+      {
+        "prompt": "What shows good writing habits in 6th grade?",
+        "options": [
+          "Ignoring feedback",
+          "Writing quickly without ever rereading",
+          "Planning ideas, writing a draft, checking meaning and grammar, and producing a neat final version",
+          "Skipping titles and periods"
+        ],
+        "correctIndex": 2,
+        "explanation": "Treating writing as a careful revision process builds mastery."
+      }
+    ]
+  }
+]
