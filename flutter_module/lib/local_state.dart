@@ -17,6 +17,7 @@ class StudentProfile {
     this.bonusWon = 0,
     this.quizPoints = 0,
     this.tutorMessages = const [],
+    this.lessonProgress = const {},
   });
 
   final String id;
@@ -32,6 +33,10 @@ class StudentProfile {
   final int bonusWon;
   final int quizPoints;
   final List<(String, String)> tutorMessages;
+
+  /// Avance dentro de una parada que el estudiante dejo a medias:
+  /// clave "grado:indice" (o "grado:bonus") con [preguntaActual, aciertos].
+  final Map<String, List<int>> lessonProgress;
 
   factory StudentProfile.fromJson(Map<String, dynamic> data) => StudentProfile(
     id: data['id'] as String,
@@ -63,6 +68,15 @@ class StudentProfile {
             message['text'] as String? ?? '',
           ),
     ],
+    lessonProgress: {
+      for (final entry
+          in (data['lessonProgress'] as Map<String, dynamic>? ?? {}).entries)
+        if (entry.value is List && (entry.value as List).length >= 2)
+          entry.key: [
+            ((entry.value as List)[0] as num).toInt().clamp(0, 100),
+            ((entry.value as List)[1] as num).toInt().clamp(0, 100),
+          ],
+    },
   );
 
   Map<String, dynamic> toJson() => {
@@ -84,6 +98,7 @@ class StudentProfile {
       for (final message in tutorMessages)
         {'role': message.$1, 'text': message.$2},
     ],
+    'lessonProgress': lessonProgress,
   };
 }
 
@@ -104,6 +119,7 @@ class LocalState {
     this.bonusWon = 0,
     this.quizPoints = 0,
     this.tutorMessages = const [],
+    this.lessonProgress = const {},
     this.activeProfileId,
     this.profiles = const [],
   });
@@ -124,6 +140,7 @@ class LocalState {
   final int bonusWon;
   final int quizPoints;
   final List<(String, String)> tutorMessages;
+  final Map<String, List<int>> lessonProgress;
   final String? activeProfileId;
   final List<StudentProfile> profiles;
 
@@ -154,6 +171,7 @@ class LocalState {
           bonusWon: active.bonusWon,
           quizPoints: active.quizPoints,
           tutorMessages: active.tutorMessages,
+          lessonProgress: active.lessonProgress,
           activeProfileId: active.id,
           profiles: profiles,
         );
@@ -179,6 +197,7 @@ class LocalState {
       lastStudyDate: legacy.lastStudyDate,
       bonusWon: legacy.bonusWon,
       quizPoints: legacy.quizPoints,
+      lessonProgress: legacy.lessonProgress,
       activeProfileId: legacy.id,
       profiles: [legacy],
     );
