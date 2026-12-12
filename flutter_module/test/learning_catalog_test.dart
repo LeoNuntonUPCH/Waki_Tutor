@@ -55,7 +55,7 @@ void main() {
     'both active grades have six courses, twenty competencies and 144 slots per language',
     () {
       final allIds = <String>{};
-      for (final grade in [1, 6]) {
+      for (final grade in [1, 4, 6]) {
         for (final language in HomeLanguage.values) {
           final catalog = GradeCatalog(grade, language);
           expect(catalog.courses.length, 6);
@@ -105,10 +105,12 @@ void main() {
             .every((l) => l.contentLanguage == 'qu'),
         isTrue,
       );
-      for (var grade = 2; grade <= 5; grade++) {
+      for (final grade in [2, 3, 5]) {
         expect(GradeCatalog(grade, HomeLanguage.spanish).inPreparation, isTrue);
         expect(GradeCatalog(grade, HomeLanguage.quechua).lessons, isEmpty);
       }
+      expect(GradeCatalog(4, HomeLanguage.spanish).inPreparation, isFalse);
+      expect(GradeCatalog(4, HomeLanguage.quechua).lessons.length, 144);
     },
   );
   test('practice thresholds, permanent checks and latest attempt', () {

@@ -3,13 +3,13 @@ import 'package:wasi_tutor_flutter/curriculum_pack.dart';
 import 'package:wasi_tutor_flutter/learning_catalog.dart';
 
 void main(List<String> args) {
-  if (args.any((a) => !['--complete', '1', '6'].contains(a))) {
-    stderr.writeln('Use [1|6] [--complete]');
+  if (args.any((a) => !['--complete', '1', '4', '6'].contains(a))) {
+    stderr.writeln('Use [1|4|6] [--complete]');
     exitCode = 2;
     return;
   }
   final pack = CurriculumPack();
-  for (final grade in [1, 6]) {
+  for (final grade in [1, 4, 6]) {
     if (args.any((s) => s != '--complete') && !args.contains('$grade')) {
       continue;
     }

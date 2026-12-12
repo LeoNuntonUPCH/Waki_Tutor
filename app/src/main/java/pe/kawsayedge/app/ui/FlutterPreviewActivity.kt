@@ -3,6 +3,7 @@ package pe.kawsayedge.app.ui
 import android.app.Activity
 import android.content.ClipData
 import android.content.Intent
+import android.content.res.ColorStateList
 import androidx.core.content.FileProvider
 import java.io.File
 import kotlinx.coroutines.withContext
@@ -43,6 +44,8 @@ class FlutterPreviewActivity : FlutterActivity() {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private val loadingHandler = Handler(Looper.getMainLooper())
     private var appLanguage = "es"
+    private var keepSplashOnScreen = true
+    private val releaseSplashFallback = Runnable { keepSplashOnScreen = false }
     private val resumeLoadingPolicy = ResumeLoadingPolicy()
     private var backgroundLoadingView: View? = null
     private val hideBackgroundLoading = Runnable {
@@ -55,11 +58,21 @@ class FlutterPreviewActivity : FlutterActivity() {
     private var pendingImport: MethodChannel.Result? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        installSplashScreen()
+        val splash = installSplashScreen()
+        splash.setKeepOnScreenCondition { keepSplashOnScreen }
         super.onCreate(savedInstanceState)
+        loadingHandler.postDelayed(releaseSplashFallback, 900L)
+        splash.setOnExitAnimationListener { splashView ->
+            splashView.view.animate()
+                .alpha(0f)
+                .setDuration(160L)
+                .withEndAction { splashView.remove() }
+                .start()
+        }
     }
 
     override fun onStop() {
+        loadingHandler.removeCallbacks(releaseSplashFallback)
         loadingHandler.removeCallbacks(hideBackgroundLoading)
         hideBackgroundLoading.run()
         if (!isFinishing) resumeLoadingPolicy.onBackground(SystemClock.elapsedRealtime())
@@ -81,31 +94,41 @@ class FlutterPreviewActivity : FlutterActivity() {
         val content = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
-            setBackgroundColor(Color.rgb(27, 67, 50))
+            setBackgroundColor(Color.rgb(22, 58, 43))
             addView(ImageView(context).apply {
                 setImageResource(R.drawable.splash_icon)
-            }, LinearLayout.LayoutParams((160 * density).toInt(), (160 * density).toInt()))
+            }, LinearLayout.LayoutParams((144 * density).toInt(), (144 * density).toInt()))
             addView(TextView(context).apply {
                 text = "WasiTutor"
                 setTextColor(Color.WHITE)
-                textSize = 32f
+                textSize = 34f
+                setTypeface(typeface, android.graphics.Typeface.BOLD)
                 gravity = Gravity.CENTER
+            }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
+                topMargin = (10 * density).toInt()
+            })
+            addView(TextView(context).apply {
+                text = if (appLanguage == "qu") "Wasiykipi yachachiq, mana internetniyuq" else "Tu tutor en casa, sin internet"
+                setTextColor(Color.rgb(183, 228, 199))
+                textSize = 14f
+                gravity = Gravity.CENTER
+            }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
+                topMargin = (4 * density).toInt()
             })
             addView(ProgressBar(context).apply {
                 isIndeterminate = true
-            }, LinearLayout.LayoutParams((48 * density).toInt(), (48 * density).toInt()).apply {
-                topMargin = (24 * density).toInt()
+                indeterminateTintList = ColorStateList.valueOf(Color.rgb(245, 158, 11))
+            }, LinearLayout.LayoutParams((44 * density).toInt(), (44 * density).toInt()).apply {
+                topMargin = (22 * density).toInt()
             })
-            if (appLanguage != "qu") {
-                addView(TextView(context).apply {
-                    text = "Volviendo a WasiTutor…"
-                    setTextColor(Color.WHITE)
-                    textSize = 16f
-                    gravity = Gravity.CENTER
-                }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
-                    topMargin = (16 * density).toInt()
-                })
-            }
+            addView(TextView(context).apply {
+                text = if (appLanguage == "qu") "WasiTutorman kutimuspa…" else "Volviendo a WasiTutor…"
+                setTextColor(Color.rgb(216, 243, 220))
+                textSize = 15f
+                gravity = Gravity.CENTER
+            }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
+                topMargin = (12 * density).toInt()
+            })
         }
         (window.decorView as ViewGroup).addView(content, FrameLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT,
@@ -125,6 +148,11 @@ class FlutterPreviewActivity : FlutterActivity() {
                     }
                     "setAppLanguage" -> {
                         appLanguage = if (call.arguments == "qu") "qu" else "es"
+                        result.success(null)
+                    }
+                    "firstScreenReady" -> {
+                        loadingHandler.removeCallbacks(releaseSplashFallback)
+                        keepSplashOnScreen = false
                         result.success(null)
                     }
                     "modelStatus" -> result.success(modelStatus())

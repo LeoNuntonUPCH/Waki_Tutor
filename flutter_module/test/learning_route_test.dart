@@ -199,11 +199,13 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.byIcon(Icons.map_outlined).last);
       await tester.pumpAndSettle();
-      for (var grade = 2; grade <= 5; grade++) {
+      for (final grade in [2, 3, 5]) {
         await tap(tester, find.byKey(ValueKey('grade-$grade')));
         expect(find.text('Wakichispa kachkan'), findsOneWidget);
         expect(find.byKey(const ValueKey('course-math')), findsNothing);
       }
+      await tap(tester, find.byKey(const ValueKey('grade-4')));
+      expect(find.byKey(const ValueKey('course-math')), findsOneWidget);
       await tap(tester, find.byKey(const ValueKey('grade-6')));
       await tap(tester, find.byKey(const ValueKey('course-math')));
       await tap(tester, find.byKey(const ValueKey('competency-quantity')));
@@ -349,6 +351,64 @@ void main() {
         store.value.profiles.firstWhere((p) => p.id == 'carlos').lessonProgress,
         isEmpty,
       );
+    },
+  );
+
+  testWidgets(
+    'displays distinct warm Kawsay feedback for AD and C levels and quick resume card on route',
+    (tester) async {
+      final slot = GradeCatalog(
+        1,
+        HomeLanguage.spanish,
+      ).lessons.firstWhere((s) => s.id.endsWith('.quantity.l02'));
+      final store = MemoryLocalStateStore()
+        ..value = LocalState.fromJson(
+          LocalState(
+            motherTongue: 'es',
+            activeProfileId: 'ana',
+            profiles: [
+              StudentProfile(
+                id: 'ana',
+                name: 'Ana',
+                lessonProgress: {
+                  slot.id: const [3, 2],
+                },
+              ),
+            ],
+          ).toJson(),
+        );
+      await tester.pumpWidget(
+        WasiTutor(stateStore: store, curriculumBank: Future.value(bank)),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.byIcon(Icons.map_outlined).last);
+      await tester.pumpAndSettle();
+
+      expect(find.text('Retomar clase en curso'), findsOneWidget);
+      await tap(tester, find.byKey(const ValueKey('quick-resume-lesson')));
+      expect(find.text('Continuar donde quedaste'), findsOneWidget);
+      await tap(tester, find.byKey(const ValueKey('resume-lesson')));
+      expect(find.text('Pregunta 4 de 10'), findsOneWidget);
+
+      // Finish answering remaining 7 questions wrongly (2/10 -> level C)
+      for (var i = 3; i < 10; i++) {
+        await tap(tester, find.byKey(ValueKey('answer-${(i + 1) % 4}')));
+        await tap(tester, find.byKey(const ValueKey('check-answer')));
+        await tap(tester, find.byKey(const ValueKey('next-question')));
+      }
+      expect(find.text('2/10 · C'), findsOneWidget);
+      expect(find.text('Sigamos paso a paso'), findsOneWidget);
+      expect(find.text('Consejo de Kawsay'), findsOneWidget);
+
+      await tap(tester, find.byKey(const ValueKey('retry-lesson')));
+      expect(find.text('Pregunta 1 de 10'), findsOneWidget);
+      for (var i = 0; i < 10; i++) {
+        await tap(tester, find.byKey(ValueKey('answer-${i % 4}')));
+        await tap(tester, find.byKey(const ValueKey('check-answer')));
+        await tap(tester, find.byKey(const ValueKey('next-question')));
+      }
+      expect(find.text('10/10 · AD'), findsOneWidget);
+      expect(find.text('¡Excelente logro!'), findsOneWidget);
     },
   );
 }

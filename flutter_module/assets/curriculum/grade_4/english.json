@@ -1,0 +1,1832 @@
+[
+  {
+    "title": "Greetings, farewells and polite words",
+    "objective": "Understand and respond to basic English greetings, farewells and courtesy phrases.",
+    "explanation": "In English, we greet people according to the time of day: «Good morning», «Good afternoon», «Good evening» and «Hello!». Polite magic words are «Please» (por favor), «Thank you» (gracias) and «Excuse me» (disculpa).",
+    "example": "Example: «Good morning, Miss Ana! How are you?» — «I am fine, thank you!»",
+    "guidedPractice": "Say hello to someone near you in English using «Good morning» or «Good afternoon» and «How are you?».",
+    "learned": "Now I greet and respond politely in English.",
+    "id": "g4.english.en.oral.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=123 — Inglés como lengua extranjera, Se comunica oralmente en inglés, cuarto grado: saludos, información explícita, vocabulario cotidiano, gustos y rutinas.",
+    "questions": [
+      {
+        "prompt": "Listen/Read: «Good morning, Lucas!» When do we normally say «Good morning»?",
+        "options": [
+          "Before going to bed at night",
+          "At midnight when sleeping",
+          "Only on Sundays",
+          "In the morning before noon"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Good morning» greets people in the morning hours."
+      },
+      {
+        "prompt": "Your friend gives you a pencil. What is the polite English phrase to say?",
+        "options": [
+          "Goodbye!",
+          "Thank you!",
+          "Good night!",
+          "Sit down!"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Thank you» expresses gratitude."
+      },
+      {
+        "prompt": "Ana asks: «How are you today?» Which reply makes sense?",
+        "options": [
+          "Tuesday is sunny",
+          "My book is green",
+          "I am fine, thank you!",
+          "At nine o'clock"
+        ],
+        "correctIndex": 2,
+        "explanation": "Answers the question about well-being."
+      },
+      {
+        "prompt": "You want a glass of water politely. Which word do you add at the end: «Water, _____»?",
+        "options": [
+          "hello",
+          "please",
+          "goodbye",
+          "tomorrow"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Please» softens a polite request."
+      },
+      {
+        "prompt": "At the end of school when going home, you wave and say:",
+        "options": [
+          "Good morning!",
+          "Goodbye! See you tomorrow!",
+          "Excuse me!",
+          "Thank you, pencil!"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Goodbye / See you tomorrow» is a friendly farewell."
+      },
+      {
+        "prompt": "You accidentally bump into a classmate in the hall. What polite phrase fits?",
+        "options": [
+          "Happy birthday!",
+          "Good afternoon!",
+          "Welcome!",
+          "Excuse me / I am sorry!"
+        ],
+        "correctIndex": 3,
+        "explanation": "Apologizes courteously for a small bump."
+      },
+      {
+        "prompt": "«Good afternoon, class!» What time of day is it?",
+        "options": [
+          "At 6:00 a.m. sunrise",
+          "In the afternoon after lunch",
+          "At midnight",
+          "At 2:00 a.m."
+        ],
+        "correctIndex": 1,
+        "explanation": "Afternoon covers midday until evening."
+      },
+      {
+        "prompt": "To ask a new student's name politely in English, you say:",
+        "options": [
+          "Thank you!",
+          "Where is the apple?",
+          "How old is the tree?",
+          "What is your name?"
+        ],
+        "correctIndex": 3,
+        "explanation": "Directly asks the person's name."
+      },
+      {
+        "prompt": "Tom says: «Nice to meet you!» How do you respond warmly?",
+        "options": [
+          "Open the door",
+          "Good night!",
+          "I like soup",
+          "Nice to meet you too!"
+        ],
+        "correctIndex": 3,
+        "explanation": "Polite reply when meeting someone new."
+      },
+      {
+        "prompt": "Why do «please» and «thank you» matter in English just like in Spanish and Quechua?",
+        "options": [
+          "They mean goodbye",
+          "They change numbers",
+          "They show kindness and respect when speaking to others",
+          "They are only for adults"
+        ],
+        "correctIndex": 2,
+        "explanation": "Politeness works across all languages."
+      }
+    ]
+  },
+  {
+    "title": "Family members and classroom objects",
+    "objective": "Identify names of close family members and everyday objects in the classroom.",
+    "explanation": "We can name people in our family (mother/mom, father/dad, sister, brother, grandmother, grandfather) and things we carry to school (book, notebook, pencil, eraser, ruler, backpack).",
+    "example": "Example: «This is my sister Elena. She has a blue notebook and two pencils».",
+    "guidedPractice": "Point to three objects on your desk and name them in English: «This is my pencil...».",
+    "learned": "Now I recognize family and classroom words in English.",
+    "id": "g4.english.en.oral.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=123 — Inglés como lengua extranjera, Se comunica oralmente en inglés, cuarto grado: saludos, información explícita, vocabulario cotidiano, gustos y rutinas.",
+    "questions": [
+      {
+        "prompt": "Listen/Read: «My mother cooks quinoa soup and my father washes the potatoes». Who are «mother» and «father»?",
+        "options": [
+          "Uncle and cousin",
+          "Sister and brother",
+          "Teacher and doctor",
+          "Mom and dad"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mother = mamá, father = papá."
+      },
+      {
+        "prompt": "What does «grandmother» mean in Spanish?",
+        "options": [
+          "Prima",
+          "Hermana",
+          "Tía",
+          "Abuela"
+        ],
+        "correctIndex": 3,
+        "explanation": "Grandmother means abuela; grandfather means abuelo."
+      },
+      {
+        "prompt": "In your backpack, you have a «book» and a «notebook». What is a «notebook»?",
+        "options": [
+          "A cuaderno where you write notes",
+          "An apple",
+          "A window",
+          "A chair"
+        ],
+        "correctIndex": 0,
+        "explanation": "Book = libro; notebook = cuaderno."
+      },
+      {
+        "prompt": "Mateo says: «I need an eraser for a mistake». What object does he want?",
+        "options": [
+          "Una regla",
+          "Un borrador (eraser)",
+          "Una tijera",
+          "Una pelota"
+        ],
+        "correctIndex": 1,
+        "explanation": "Eraser erases pencil marks."
+      },
+      {
+        "prompt": "«Look at the classroom: there is a chair, a desk and a chalkboard». Which word means «silla»?",
+        "options": [
+          "Chair",
+          "Desk",
+          "Chalkboard",
+          "Pencil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chair = silla; desk = escritorio/carpeta."
+      },
+      {
+        "prompt": "Paula asks: «Pass me the ruler, please! I want to draw a straight line». What does she need?",
+        "options": [
+          "A ruler (regla)",
+          "An eraser",
+          "A bag",
+          "A shoe"
+        ],
+        "correctIndex": 0,
+        "explanation": "A ruler draws straight lines and measures."
+      },
+      {
+        "prompt": "«Juan has one brother and two sisters». How many girls are siblings in this sentence?",
+        "options": [
+          "Three grandmothers",
+          "One brother",
+          "Two sisters",
+          "Zero"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Two sisters» means two female siblings."
+      },
+      {
+        "prompt": "You carry your school supplies inside a «backpack». What is a backpack?",
+        "options": [
+          "A spoon",
+          "A bed",
+          "A mochila",
+          "A tree"
+        ],
+        "correctIndex": 2,
+        "explanation": "Backpack carries books on your back."
+      },
+      {
+        "prompt": "Which group has ONLY classroom objects?",
+        "options": [
+          "mother, milk, bread, sky",
+          "brother, sister, dog, river",
+          "pencil, book, eraser, ruler",
+          "grandfather, house, apple"
+        ],
+        "correctIndex": 2,
+        "explanation": "All four belong inside a pencil case or desk."
+      },
+      {
+        "prompt": "When someone asks «Who is in your family?», which answer fits?",
+        "options": [
+          "Monday and Friday",
+          "My ruler and my desk",
+          "A chair and a window",
+          "My mother, my father, my brother and my grandmother"
+        ],
+        "correctIndex": 3,
+        "explanation": "Lists family members directly."
+      }
+    ]
+  },
+  {
+    "title": "Animals, colors and my community",
+    "objective": "Identify common animals, basic colors and nature words spoken in simple English.",
+    "explanation": "Around our community we see wonderful animals and colors: llama (llama), bird (pájaro), dog (perro), cat (gato), cow (vaca), sheep (oveja), fish (pez). Colors describe them: red, blue, yellow, green, white, black, brown.",
+    "example": "Example: «I see a white sheep and two brown llamas near the green mountain».",
+    "guidedPractice": "Name three animals near your home and add one English color word for each.",
+    "learned": "Now I understand simple animal and color words in English.",
+    "id": "g4.english.en.oral.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=123 — Inglés como lengua extranjera, Se comunica oralmente en inglés, cuarto grado: saludos, información explícita, vocabulario cotidiano, gustos y rutinas.",
+    "questions": [
+      {
+        "prompt": "Listen/Read: «Look! There is a small brown dog near the red door». What color is the dog?",
+        "options": [
+          "Red",
+          "Brown",
+          "Green",
+          "Blue"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Brown dog» directly states the dog's color."
+      },
+      {
+        "prompt": "In the high Andes, we see a «white sheep» and a «black alpaca». What does «white» mean?",
+        "options": [
+          "Verde",
+          "Negro",
+          "Blanco",
+          "Amarillo"
+        ],
+        "correctIndex": 2,
+        "explanation": "White = blanco; black = negro."
+      },
+      {
+        "prompt": "«The condor is a big bird. It has black wings and a white collar». What animal is a «bird»?",
+        "options": [
+          "Un ave / pájaro",
+          "Un pez",
+          "Un gato",
+          "Una vaca"
+        ],
+        "correctIndex": 0,
+        "explanation": "A condor is an ave/bird."
+      },
+      {
+        "prompt": "Which animal swims in clean mountain lakes and rivers: «fish», «cat» or «cow»?",
+        "options": [
+          "Cat",
+          "Fish",
+          "Cow",
+          "Sheep"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fish live in water."
+      },
+      {
+        "prompt": "«The leaves on the potato plant are green, and the sun in the sky is yellow». What color are the leaves?",
+        "options": [
+          "Orange",
+          "Yellow",
+          "Purple",
+          "Green"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Green» describes the leaves."
+      },
+      {
+        "prompt": "Which color matches ripe strawberries and Peruvian flags?",
+        "options": [
+          "Black",
+          "Blue",
+          "Red",
+          "Gray"
+        ],
+        "correctIndex": 2,
+        "explanation": "Strawberries and red flag bands are red."
+      },
+      {
+        "prompt": "Listen: «Uncle Pedro has three cows and ten sheep on the farm». Which animals produce milk on farms here?",
+        "options": [
+          "Fish",
+          "Cows (vacas)",
+          "Birds",
+          "Ants"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cows produce milk."
+      },
+      {
+        "prompt": "«The sky is blue and the clouds are white today». What is «sky»?",
+        "options": [
+          "El cielo",
+          "La piedra",
+          "La silla",
+          "La leche"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sky = el cielo; clouds = las nubes."
+      },
+      {
+        "prompt": "Choose the correct English order for «una casa blanca»:",
+        "options": [
+          "House white a",
+          "A house white",
+          "White a house",
+          "A white house"
+        ],
+        "correctIndex": 3,
+        "explanation": "In English, color adjectives go BEFORE the noun."
+      },
+      {
+        "prompt": "«Look at the river, the mountain and the tree». All three are words for:",
+        "options": [
+          "Nature around our community",
+          "Colors in a box",
+          "Days of the week",
+          "Classroom furniture"
+        ],
+        "correctIndex": 0,
+        "explanation": "River, mountain and tree describe natural surroundings."
+      }
+    ]
+  },
+  {
+    "title": "Numbers, days and daily routine",
+    "objective": "Recognize numbers 1–20, days of the week and simple daily actions when heard.",
+    "explanation": "Knowing numbers from one to twenty, days (Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday) and routine verbs (wake up, eat breakfast, go to school, read, play, sleep) lets us follow school announcements easily.",
+    "example": "Example: «I wake up at six o'clock, eat breakfast and go to school on Monday».",
+    "guidedPractice": "Say the seven days of the week aloud and name two actions you do before school.",
+    "learned": "Now I follow numbers, days and daily routines in English.",
+    "id": "g4.english.en.oral.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=123 — Inglés como lengua extranjera, Se comunica oralmente en inglés, cuarto grado: saludos, información explícita, vocabulario cotidiano, gustos y rutinas.",
+    "questions": [
+      {
+        "prompt": "Listen: «Please bring twelve notebooks and eight pencils». Which numbers did you hear?",
+        "options": [
+          "20 and 6",
+          "12 and 8",
+          "10 and 5",
+          "2 and 18"
+        ],
+        "correctIndex": 1,
+        "explanation": "Twelve = 12; eight = 8."
+      },
+      {
+        "prompt": "What number comes right after fourteen (14) and before sixteen (16)?",
+        "options": [
+          "Fifteen (15)",
+          "Thirteen (13)",
+          "Seventeen (17)",
+          "Eleven (11)"
+        ],
+        "correctIndex": 0,
+        "explanation": "Counting: 14, 15, 16."
+      },
+      {
+        "prompt": "«On Monday we have Math; on Wednesday we have Science». Which day is «Wednesday»?",
+        "options": [
+          "Viernes",
+          "Lunes",
+          "Miércoles",
+          "Domingo"
+        ],
+        "correctIndex": 2,
+        "explanation": "Monday=lunes, Tuesday=martes, Wednesday=miércoles."
+      },
+      {
+        "prompt": "On Saturday and Sunday there are no classes. What do we call those two days?",
+        "options": [
+          "Breakfast",
+          "The weekend",
+          "Morning",
+          "Classroom"
+        ],
+        "correctIndex": 1,
+        "explanation": "Saturday and Sunday form the weekend."
+      },
+      {
+        "prompt": "«Every morning I brush my teeth and eat breakfast». When does this happen?",
+        "options": [
+          "At midnight",
+          "In the morning before school",
+          "After going to sleep",
+          "Only on Friday night"
+        ],
+        "correctIndex": 1,
+        "explanation": "Morning routines occur before class."
+      },
+      {
+        "prompt": "What does «I go to sleep at nine o'clock at night» tell us?",
+        "options": [
+          "What color the house is",
+          "What food the student eats",
+          "What time the student goes to bed",
+          "Who is in the kitchen"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Go to sleep» refers to bedtime."
+      },
+      {
+        "prompt": "Count the fingers on two hands and two feet together. In English that total is:",
+        "options": [
+          "Ten (10)",
+          "Twenty (20)",
+          "Fifteen (15)",
+          "Twelve (12)"
+        ],
+        "correctIndex": 1,
+        "explanation": "10 + 10 = 20 (twenty)."
+      },
+      {
+        "prompt": "«Today is Thursday. Tomorrow is _____». Complete the next day of the week:",
+        "options": [
+          "Monday",
+          "Friday",
+          "Tuesday",
+          "Sunday"
+        ],
+        "correctIndex": 1,
+        "explanation": "Thursday is followed by Friday."
+      },
+      {
+        "prompt": "Which action happens FIRST on a normal school day?",
+        "options": [
+          "Eat dinner",
+          "Go to sleep",
+          "Wake up",
+          "Come home from school"
+        ],
+        "correctIndex": 2,
+        "explanation": "Waking up starts the daily routine."
+      },
+      {
+        "prompt": "«Reading club meets at three o'clock on Tuesday». Which two pieces of schedule information are given?",
+        "options": [
+          "Age and height",
+          "Time (3:00) and day (Tuesday)",
+          "Color and animal",
+          "Food and drink"
+        ],
+        "correctIndex": 1,
+        "explanation": "Schedule combines hour and weekday."
+      }
+    ]
+  },
+  {
+    "title": "Likes, dislikes and healthy food",
+    "objective": "Express and understand simple preferences («I like / I don't like») with everyday foods.",
+    "explanation": "To talk about foods and activities we love or avoid, we say «I like...» (me gusta) and «I don't like...» (no me gusta), or ask «Do you like...?». Healthy local foods in English include potato, corn, quinoa, apple, banana, orange, cheese, egg, milk and water.",
+    "example": "Example: «I like apples and warm milk, but I don't like salty soda».",
+    "guidedPractice": "Tell a family member two foods you like («I like...») and one you don't like («I don't like...»).",
+    "learned": "Now I understand and express food likes and dislikes in English.",
+    "id": "g4.english.en.oral.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=123 — Inglés como lengua extranjera, Se comunica oralmente en inglés, cuarto grado: saludos, información explícita, vocabulario cotidiano, gustos y rutinas.",
+    "questions": [
+      {
+        "prompt": "Listen/Read: «Hi! I'm Rosa. I like bananas and cheese, but I don't like coffee». What does Rosa dislike?",
+        "options": [
+          "Bananas",
+          "Coffee",
+          "Cheese",
+          "Apples"
+        ],
+        "correctIndex": 1,
+        "explanation": "«I don't like coffee» states what she dislikes."
+      },
+      {
+        "prompt": "You want to ask your friend if he likes oranges. How do you ask in English?",
+        "options": [
+          "What color is Monday?",
+          "I am fine thanks!",
+          "Do you like oranges?",
+          "Close the book!"
+        ],
+        "correctIndex": 2,
+        "explanation": "Questions with «you» start with «Do you like...?»."
+      },
+      {
+        "prompt": "Friend asks: «Do you like quinoa soup?» You love it! What is the correct short answer?",
+        "options": [
+          "I am a tree!",
+          "No, Tuesday!",
+          "Yes, please book!",
+          "Yes, I do!"
+        ],
+        "correctIndex": 3,
+        "explanation": "Standard affirmative short reply to «Do you...?»."
+      },
+      {
+        "prompt": "In «Potato, corn, cheese and water», which one is a healthy drink?",
+        "options": [
+          "Cheese",
+          "Potato",
+          "Corn",
+          "Water"
+        ],
+        "correctIndex": 3,
+        "explanation": "Water is a healthy drink."
+      },
+      {
+        "prompt": "Luis says: «I like playing soccer and drawing pictures». What two activities does Luis enjoy?",
+        "options": [
+          "Climbing roofs",
+          "Sleeping and crying",
+          "Washing plates only",
+          "Playing soccer and drawing"
+        ],
+        "correctIndex": 3,
+        "explanation": "Lists two liked hobbies."
+      },
+      {
+        "prompt": "Which food is a fruit: «apple», «bread» or «egg»?",
+        "options": [
+          "Apple",
+          "Bread",
+          "Egg",
+          "Cheese"
+        ],
+        "correctIndex": 0,
+        "explanation": "Apple (manzana) is a fruit."
+      },
+      {
+        "prompt": "«My sister likes apples, _____ she doesn't like lemons». Which word shows contrast?",
+        "options": [
+          "hello",
+          "but",
+          "goodbye",
+          "seven"
+        ],
+        "correctIndex": 1,
+        "explanation": "«But» connects a like and a dislike."
+      },
+      {
+        "prompt": "What does «milk» mean in Spanish?",
+        "options": [
+          "Leche",
+          "Pan",
+          "Agua",
+          "Queso"
+        ],
+        "correctIndex": 0,
+        "explanation": "Milk = leche; bread = pan; cheese = queso."
+      },
+      {
+        "prompt": "«I like fresh fruit because it is healthy and sweet». Why does the speaker like fruit?",
+        "options": [
+          "Because it is sour milk",
+          "Because it is healthy and sweet",
+          "Because it costs a lot",
+          "Because it is gray"
+        ],
+        "correctIndex": 1,
+        "explanation": "Explains health and taste reason."
+      },
+      {
+        "prompt": "Which sentence is grammatically clear and polite in English?",
+        "options": [
+          "I doesn't like apples.",
+          "Like I mango water day.",
+          "I like mangos and I drink clean water every day.",
+          "Water banana hello."
+        ],
+        "correctIndex": 2,
+        "explanation": "Correct subject + verb + object order."
+      }
+    ]
+  },
+  {
+    "title": "Titles, beginnings and endings in stories",
+    "objective": "Identify the title, main character, beginning and ending in very short English stories.",
+    "explanation": "Short English stories usually follow a clear map: a Title at the top telling the topic, a Beginning introducing who and where («One morning...»), and an Ending closing what happened («Finally, they shared the soup happily»). Looking at titles and pictures first helps us understand faster.",
+    "example": "Story: «The Little Fox and the Cheese» — Begins with a hungry fox by the road and ends with friends sharing bread and cheese.",
+    "guidedPractice": "Read a 4-line English story and underline its title, first event and final sentence.",
+    "learned": "Now I locate titles, beginnings and endings in short English stories.",
+    "id": "g4.english.en.reading.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=128 — Inglés como lengua extranjera, Lee diversos tipos de textos escritos en inglés, cuarto grado: títulos, inicio y final, vocabulario cotidiano y descripciones breves.",
+    "questions": [
+      {
+        "prompt": "Read:\nTitle: «A Rainy Day at School»\n«It rains on Monday morning. Ana brings her yellow umbrella. She shares it with Pedro at the gate. Finally, they arrive dry and happy!»\nWhat is the TITLE?",
+        "options": [
+          "Sunny Friday",
+          "Ana's Yellow Umbrella Only",
+          "Pedro Goes Home",
+          "A Rainy Day at School"
+        ],
+        "correctIndex": 3,
+        "explanation": "The title sits at the top naming the theme."
+      },
+      {
+        "prompt": "In «A Rainy Day at School», what happens at the BEGINNING?",
+        "options": [
+          "They eat bananas in the evening",
+          "It rains on Monday morning and Ana brings her umbrella",
+          "They sleep in class",
+          "The sun burns the yard"
+        ],
+        "correctIndex": 1,
+        "explanation": "Beginning introduces the rainy Monday morning."
+      },
+      {
+        "prompt": "How does «A Rainy Day at School» END?",
+        "options": [
+          "They lose the umbrella",
+          "Ana and Pedro arrive dry and happy",
+          "They stay outside crying",
+          "It snows in the classroom"
+        ],
+        "correctIndex": 1,
+        "explanation": "The ending word «Finally» announces the happy arrival."
+      },
+      {
+        "prompt": "Why do we read the title and look at pictures BEFORE reading the paragraph?",
+        "options": [
+          "To predict the topic and make understanding new words easier",
+          "To skip the ending",
+          "To change all characters",
+          "To read backwards"
+        ],
+        "correctIndex": 0,
+        "explanation": "Previewing title + visual cues guides comprehension."
+      },
+      {
+        "prompt": "Read:\nTitle: «Toby's Red Ball»\n«Toby loses his red ball behind a tree. His sister Maya helps look under the leaves. Soon Maya finds it! Toby smiles and says thank you.»\nWho helps Toby?",
+        "options": [
+          "His sister Maya",
+          "A brown cow",
+          "His grandfather",
+          "Nobody"
+        ],
+        "correctIndex": 0,
+        "explanation": "Maya helps search under the leaves."
+      },
+      {
+        "prompt": "In «Toby's Red Ball», what is the problem at the start?",
+        "options": [
+          "The tree falls down",
+          "Toby breaks his notebook",
+          "Maya loses her backpack",
+          "Toby loses his red ball behind a tree"
+        ],
+        "correctIndex": 3,
+        "explanation": "The opening sentence presents the lost ball."
+      },
+      {
+        "prompt": "Which word commonly signals the ENDING of a short English story?",
+        "options": [
+          "Once upon a time",
+          "Finally (or «At the end»)",
+          "Hello",
+          "First"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Finally» marks the closing event."
+      },
+      {
+        "prompt": "If a story is titled «The Helpful Ant», what is it probably about?",
+        "options": [
+          "Winter snow in cars",
+          "How to drive a bus",
+          "Ten blue pencils",
+          "A small insect that helps someone or its friends"
+        ],
+        "correctIndex": 3,
+        "explanation": "The title clues both character (ant) and trait (helpful)."
+      },
+      {
+        "prompt": "Read: «One sunny day, little duck swims in the blue lake. Then it meets two frogs. Together they play until sunset». How many frogs does the duck meet?",
+        "options": [
+          "Two frogs",
+          "One frog",
+          "Five ducks",
+          "Zero frogs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Explicit count: «two frogs»."
+      },
+      {
+        "prompt": "Why is knowing beginning, middle and ending helpful after reading?",
+        "options": [
+          "It changes colors",
+          "It hides the main character",
+          "It deletes the title",
+          "It helps you retell the whole story in the right order"
+        ],
+        "correctIndex": 3,
+        "explanation": "Story structure supports clear retelling."
+      }
+    ]
+  },
+  {
+    "title": "Weather, clothes and community signs",
+    "objective": "Read short weather descriptions and everyday clothes notices in English.",
+    "explanation": "Simple weather words in English are: sunny (soleado), rainy (lluvioso), windy (ventoso), cloudy (nublado), cold (frío), hot (caliente). We match clothes to the weather: hat (sombrero), jacket/sweater (casaca/chompa), boots (botas), scarf (chalina), t-shirt (polo).",
+    "example": "Example sign: «Today is cold and windy. Wear your warm sweater and hat!»",
+    "guidedPractice": "Read today's weather out your window and name the weather word and two clothes in English.",
+    "learned": "Now I read weather words, clothing signs and simple safety notices.",
+    "id": "g4.english.en.reading.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=128 — Inglés como lengua extranjera, Lee diversos tipos de textos escritos en inglés, cuarto grado: títulos, inicio y final, vocabulario cotidiano y descripciones breves.",
+    "questions": [
+      {
+        "prompt": "Read the board: «Monday Weather: Cold and Windy. Bring a warm jacket and a wool hat». What should students wear?",
+        "options": [
+          "Sunglasses at night",
+          "Only shorts and sandals",
+          "A warm jacket and a wool hat",
+          "Swimming clothes"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matches «cold and windy» weather instructions."
+      },
+      {
+        "prompt": "Look at a sign with a bright yellow sun picture: «Sunny and Hot! Drink water and wear your hat». What does «sunny» mean?",
+        "options": [
+          "Nevado",
+          "Lluvioso",
+          "Soleado",
+          "Oscuro"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sun image + drink water clarify sunny."
+      },
+      {
+        "prompt": "«Rainy afternoon! Take an umbrella and boots». Which item keeps feet dry in rain?",
+        "options": [
+          "A pencil",
+          "A t-shirt",
+          "Boots",
+          "A paper hat"
+        ],
+        "correctIndex": 2,
+        "explanation": "Boots protect feet from puddles."
+      },
+      {
+        "prompt": "What does a sign saying «Wash your hands with soap and water!» mean?",
+        "options": [
+          "Lávate las manos con jabón y agua",
+          "Cierra la ventana",
+          "Corre en el patio",
+          "Duerme ahora"
+        ],
+        "correctIndex": 0,
+        "explanation": "Everyday hygiene notice in English."
+      },
+      {
+        "prompt": "«Today is cloudy. The sky has many gray clouds, but it is not raining yet». What is in the sky?",
+        "options": [
+          "Snowmen",
+          "Bright stars",
+          "Many gray clouds",
+          "Green birds"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cloudy means covered with clouds."
+      },
+      {
+        "prompt": "In the store window: «Warm sweaters — S/ 25. Blue hats — S/ 10». How much does one blue hat cost?",
+        "options": [
+          "S/ 10",
+          "S/ 25",
+          "S/ 35",
+          "S/ 5"
+        ],
+        "correctIndex": 0,
+        "explanation": "Direct reading from price notice."
+      },
+      {
+        "prompt": "Which clothing word fits hot summer weather best: «t-shirt and cap» or «heavy coat and gloves»?",
+        "options": [
+          "Three wool scarves",
+          "Heavy coat and gloves",
+          "T-shirt and cap",
+          "Rain boots inside bed"
+        ],
+        "correctIndex": 2,
+        "explanation": "Light clothes suit hot sunny days."
+      },
+      {
+        "prompt": "Read the park notice: «Please keep the park clean. Put trash in the bin». What should visitors do with trash?",
+        "options": [
+          "Leave it on the bench",
+          "Throw it on the flowers",
+          "Put it in the bin (trash can)",
+          "Hide it in the river"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Bin» means tacho de basura."
+      },
+      {
+        "prompt": "«Slow! Children crossing near the school». Who reads this road sign?",
+        "options": [
+          "Drivers and pedestrians near the school",
+          "Astronauts in rockets",
+          "Fish in rivers",
+          "Trees"
+        ],
+        "correctIndex": 0,
+        "explanation": "Safety warning sign near schools."
+      },
+      {
+        "prompt": "Why do signs often pair short English words with clear icons (like sun, raindrop, water tap)?",
+        "options": [
+          "Because words are wrong",
+          "Because pictures help readers recognize the message right away",
+          "To hide the meaning",
+          "To make signs heavier"
+        ],
+        "correctIndex": 1,
+        "explanation": "Visual symbols reinforce quick reading comprehension."
+      }
+    ]
+  },
+  {
+    "title": "Short descriptions of Peruvian animals",
+    "objective": "Locate facts about appearance, food and habitat in 30–50 word English paragraphs.",
+    "explanation": "When reading short descriptions of animals, ask three guiding questions: What does it look like? Where does it live? What does it eat? Look for key words like «lives in», «eats» and «has».",
+    "example": "Example (38 words): «The spectacled bear lives in cloud forests in Peru. It has black fur and light rings around its eyes. It eats fruits, leaves and plants. It climbs tall trees very well! Let's protect its forest home!»",
+    "guidedPractice": "Read a 40-word text about the llama or penguin and answer where it lives and what it eats.",
+    "learned": "Now I find key facts in short English animal descriptions.",
+    "id": "g4.english.en.reading.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=128 — Inglés como lengua extranjera, Lee diversos tipos de textos escritos en inglés, cuarto grado: títulos, inicio y final, vocabulario cotidiano y descripciones breves.",
+    "questions": [
+      {
+        "prompt": "Read: «The alpaca lives in the high Andes. It has thick, soft wool in white, brown or black. It eats mountain grass (ichu) and drinks clean water. People use its wool to make warm sweaters and scarves». Where does it live?",
+        "options": [
+          "In the high Andes",
+          "Under the ocean",
+          "In hot desert sand",
+          "Inside classrooms"
+        ],
+        "correctIndex": 0,
+        "explanation": "Explicitly stated: «lives in the high Andes»."
+      },
+      {
+        "prompt": "According to the same alpaca text, what does the alpaca eat?",
+        "options": [
+          "Small fish",
+          "Sweet cookies",
+          "Mountain grass",
+          "Apples from trees"
+        ],
+        "correctIndex": 2,
+        "explanation": "Text states «eats mountain grass (ichu)»."
+      },
+      {
+        "prompt": "According to the alpaca text, what do people make from alpaca wool?",
+        "options": [
+          "Warm sweaters and scarves",
+          "Glass bottles",
+          "Wooden chairs",
+          "Metal bells"
+        ],
+        "correctIndex": 0,
+        "explanation": "Text states «warm sweaters and scarves»."
+      },
+      {
+        "prompt": "Read: «The Humboldt penguin lives on the cool Peruvian coast. It is a black and white bird. It cannot fly in the sky, but it swims fast in the sea to catch small fish». What can this penguin do very well?",
+        "options": [
+          "Fly above high mountains",
+          "Swim fast in the sea",
+          "Climb tall mango trees",
+          "Sing opera"
+        ],
+        "correctIndex": 1,
+        "explanation": "Text contrasts «cannot fly» with «swims fast»."
+      },
+      {
+        "prompt": "In the penguin text, what color are the penguin's feathers?",
+        "options": [
+          "Green and purple",
+          "Red and yellow",
+          "Black and white",
+          "Orange and brown"
+        ],
+        "correctIndex": 2,
+        "explanation": "«A black and white bird»."
+      },
+      {
+        "prompt": "Read: «The Andean condor is a very large bird with black feathers and white wings. It glides high in the mountain wind. It helps keep the mountains clean». How does the condor fly?",
+        "options": [
+          "It tunnels underground",
+          "It swims underwater",
+          "It glides high in the wind",
+          "It never opens its wings"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Glides high in the mountain wind»."
+      },
+      {
+        "prompt": "Read: «The pink river dolphin lives in Amazon rivers. It has a long snout and eats small river fish. Clean rivers keep dolphins healthy». Where does it live?",
+        "options": [
+          "In Amazon rivers",
+          "On snowy peaks",
+          "In dry sand",
+          "On school roofs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lives in Amazon freshwater rivers."
+      },
+      {
+        "prompt": "In «Clean rivers keep dolphins healthy», what helps protect river dolphins?",
+        "options": [
+          "Emptying the river",
+          "Throwing plastic bags in water",
+          "Keeping the rivers clean",
+          "Cutting river trees"
+        ],
+        "correctIndex": 2,
+        "explanation": "Clean water protects aquatic wildlife."
+      },
+      {
+        "prompt": "What does «It has thick fur» help you picture about a mountain animal?",
+        "options": [
+          "It has feathers for flying",
+          "Its body covering is dense hair to keep warm",
+          "It has scales like a fish",
+          "It wears blue shoes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fur = pelaje/lana; thick = grueso."
+      },
+      {
+        "prompt": "When reading any short paragraph, which word introduces what an animal eats?",
+        "options": [
+          "«eats»",
+          "«sleeps»",
+          "«draws»",
+          "«reads»"
+        ],
+        "correctIndex": 0,
+        "explanation": "Key verb «eats» precedes diet details."
+      }
+    ]
+  },
+  {
+    "title": "Schedules, invitations and class posters",
+    "objective": "Find time, day, place and purpose in short English posters and invitations.",
+    "explanation": "Posters and invitations give important details clearly in short lines: What is the event? What day? What time? Where? Remembering question words helps: What (qué), When (cuándo), Where (dónde), Who (quién).",
+    "example": "Poster: «SCHOOL GARDEN DAY — Saturday, May 16 — 9:00 a.m. to 11:30 a.m. — School Backyard — Bring water bottle and sun hat!»",
+    "guidedPractice": "Find «What, When, Where and What to bring» from a short English invitation.",
+    "learned": "Now I read English schedules, invitations and posters accurately.",
+    "id": "g4.english.en.reading.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=128 — Inglés como lengua extranjera, Lee diversos tipos de textos escritos en inglés, cuarto grado: títulos, inicio y final, vocabulario cotidiano y descripciones breves.",
+    "questions": [
+      {
+        "prompt": "Read the poster:\n«READING FESTIVAL — Friday at 10:00 a.m. — Library Room — Bring your favorite story!»\nWHERE is the Reading Festival?",
+        "options": [
+          "In the kitchen",
+          "On the soccer field",
+          "At the river",
+          "In the Library Room"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Library Room» answers WHERE."
+      },
+      {
+        "prompt": "From the same Reading Festival poster, WHEN does it start?",
+        "options": [
+          "Saturday at noon",
+          "Monday at 8:00 a.m.",
+          "Sunday at 5:00 p.m.",
+          "Friday at 10:00 a.m."
+        ],
+        "correctIndex": 3,
+        "explanation": "Day and time give WHEN."
+      },
+      {
+        "prompt": "Read the invitation:\n«Dear 4th Grade, please come to our Science Fair! Date: Wednesday, July 8. Time: 2:00 p.m. Place: Main Patio.»\nWho is invited?",
+        "options": [
+          "4th Grade students",
+          "Only bus drivers",
+          "Only babies",
+          "Pets only"
+        ],
+        "correctIndex": 0,
+        "explanation": "Salutation addresses «Dear 4th Grade»."
+      },
+      {
+        "prompt": "In the Science Fair invitation, what time should guests arrive?",
+        "options": [
+          "At midnight",
+          "At 9:00 a.m.",
+          "At 7:00 p.m.",
+          "At 2:00 p.m."
+        ],
+        "correctIndex": 3,
+        "explanation": "Time lists «2:00 p.m.»."
+      },
+      {
+        "prompt": "Read the class schedule:\nMonday: 8:00 Math | 9:00 Spanish | 10:00 Break | 10:30 English.\nWhat class comes right AFTER the break?",
+        "options": [
+          "Math",
+          "English",
+          "Spanish",
+          "Art"
+        ],
+        "correctIndex": 1,
+        "explanation": "10:00 Break is followed by 10:30 English."
+      },
+      {
+        "prompt": "In the same schedule, what class starts first at 8:00 on Monday?",
+        "options": [
+          "Math",
+          "English",
+          "Break",
+          "Spanish"
+        ],
+        "correctIndex": 0,
+        "explanation": "8:00 row shows Math."
+      },
+      {
+        "prompt": "Read: «SOCCER GAME: Red Team vs. Green Team — 4:00 p.m. on Tuesday — Free snacks: oranges and water!» What healthy snacks are offered?",
+        "options": [
+          "Chips and ice cream",
+          "Cookies and soda",
+          "Candy and cake",
+          "Oranges and water"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mentions «oranges and water»."
+      },
+      {
+        "prompt": "Which question word asks about a PLACE?",
+        "options": [
+          "What time",
+          "When",
+          "Who",
+          "Where"
+        ],
+        "correctIndex": 3,
+        "explanation": "Where = dónde; When = cuándo; Who = quién."
+      },
+      {
+        "prompt": "Which question word asks about a PERSON?",
+        "options": [
+          "Where",
+          "Who",
+          "What day",
+          "How many"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Who is your teacher?» asks about a person."
+      },
+      {
+        "prompt": "Poster says: «Clean Patio Campaign — Please bring one bag and gloves — Friday 3:00 p.m.» What is the purpose of this poster?",
+        "options": [
+          "To invite students to help clean the patio together",
+          "To sell backpacks",
+          "To cancel Friday classes",
+          "To advertise shoes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Title + items show shared cleanup event."
+      }
+    ]
+  },
+  {
+    "title": "Matching short English texts with actions",
+    "objective": "Connect everyday English sentences to concrete pictures, feelings and classroom actions.",
+    "explanation": "Reading in English grows fast when you link full sentences to real actions and emotions you know: «Close the window» (cierra la ventana), «She is happy» (ella está feliz), «He is drinking water» (él está tomando agua). Context words show you who is doing what!",
+    "example": "Example: «Lucas opens his book and reads quietly» matches a picture of a boy reading at a desk.",
+    "guidedPractice": "Read three short English sentences and act out each action cleanly.",
+    "learned": "Now I connect English sentences with everyday actions and feelings.",
+    "id": "g4.english.en.reading.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=128 — Inglés como lengua extranjera, Lee diversos tipos de textos escritos en inglés, cuarto grado: títulos, inicio y final, vocabulario cotidiano y descripciones breves.",
+    "questions": [
+      {
+        "prompt": "Read: «It is cold today. Elena puts on her red sweater and drinks warm tea». Which picture matches this text?",
+        "options": [
+          "A boy swimming in a pool",
+          "A girl wearing a red sweater holding a cup of tea",
+          "A cat sleeping under a table",
+          "Two dogs chasing a ball"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matches red sweater + warm drink."
+      },
+      {
+        "prompt": "Read: «Marco is very happy because he sees a bright rainbow after the rain». How does Marco feel?",
+        "options": [
+          "Angry",
+          "Sad",
+          "Happy",
+          "Sleepy"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Very happy» describes his feeling directly."
+      },
+      {
+        "prompt": "«Wait! Don't run near the wet floor!» What action should you avoid?",
+        "options": [
+          "Smiling kindly",
+          "Sitting on your chair",
+          "Opening your notebook",
+          "Running near the wet floor"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Don't run» gives a safety warning."
+      },
+      {
+        "prompt": "Read: «Father waters the young corn plants while Mother carries a basket of tomatoes». Who is watering the plants?",
+        "options": [
+          "Mother",
+          "Father",
+          "The dog",
+          "The teacher"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Father waters» links subject and verb."
+      },
+      {
+        "prompt": "Read: «Sofia feels tired after walking up the hill, so she sits under a tree and rests». Why does Sofia sit under a tree?",
+        "options": [
+          "Because she feels tired and wants to rest",
+          "Because she lost her shoes",
+          "Because it is raining hard",
+          "Because she wants to swim"
+        ],
+        "correctIndex": 0,
+        "explanation": "«So she sits...» gives the consequence of feeling tired."
+      },
+      {
+        "prompt": "Your teacher writes on the board: «Work in pairs and share your crayons». What must students do?",
+        "options": [
+          "Work with one partner and share crayons",
+          "Work completely alone silently",
+          "Throw crayons on the floor",
+          "Go home early"
+        ],
+        "correctIndex": 0,
+        "explanation": "«In pairs» = de a dos; «share» = compartir."
+      },
+      {
+        "prompt": "«The little bird opens its wings and flies to the top of the green tree». Where does the bird go?",
+        "options": [
+          "Behind the bus",
+          "Under a stone",
+          "Into a closed box",
+          "To the top of the green tree"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Flies to the top of the green tree»."
+      },
+      {
+        "prompt": "Read: «Please turn off the light when you leave the classroom». What saves electricity here?",
+        "options": [
+          "Opening all doors forever",
+          "Turning off the light when leaving",
+          "Leaving lights on all night",
+          "Breaking the lamp"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Turn off the light» means apagar la luz."
+      },
+      {
+        "prompt": "«Tomas is hungry, so he eats a big apple and a cheese sandwich». Which word describes how Tomas feels before eating?",
+        "options": [
+          "Bored (aburrido)",
+          "Thirsty (sediento)",
+          "Cold (con frío)",
+          "Hungry (hambriento)"
+        ],
+        "correctIndex": 3,
+        "explanation": "Eating food responds to feeling hungry."
+      },
+      {
+        "prompt": "«Look, listen and repeat after me!» Where do you usually read or hear this sentence?",
+        "options": [
+          "In a river",
+          "On a bicycle wheel",
+          "In a language classroom activity",
+          "Inside a pillow"
+        ],
+        "correctIndex": 2,
+        "explanation": "Common classroom instruction."
+      }
+    ]
+  },
+  {
+    "title": "Writing personal introductions",
+    "objective": "Write 3–4 short clear English sentences introducing yourself with capital letters and periods.",
+    "explanation": "A short personal introduction in English tells your name, age, grade, town or favorite thing: «Hello! My name is Mateo. I am nine years old. I live in Cusco. I am in fourth grade». Remember: always write «I» (yo) and the first letter of names and towns with a capital letter, and finish each sentence with a period (.).",
+    "example": "Model: «Hi! My name is Lucía. I am ten years old. I live in Peru. I like music and soccer.»",
+    "guidedPractice": "Write four sentences introducing yourself using «My name is...», «I am...», «I live in...» and «I like...».",
+    "learned": "Now I write clear short personal introductions in English.",
+    "id": "g4.english.en.writing.l01",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=132 — Inglés como lengua extranjera, Escribe diversos tipos de textos en inglés, cuarto grado: textos breves de 30 a 50 palabras, mayúsculas, punto final y conectores simples (and, but).",
+    "questions": [
+      {
+        "prompt": "Which introduction uses capital letters and periods correctly?",
+        "options": [
+          "Hello! My name is ana. i am nine years old. i live in Puno",
+          "hello! my name is ana i am nine years old i live in puno",
+          "Hello! My name is Ana. I am nine years old. I live in Puno.",
+          "my Name Is Ana. I live In pUno"
+        ],
+        "correctIndex": 2,
+        "explanation": "Capitalizes Hello, My, Ana, I, Puno and ends with periods."
+      },
+      {
+        "prompt": "In English, how must the pronoun «yo» («I») ALWAYS be written inside any sentence?",
+        "options": [
+          "Always as capital «I» (e.g., «My sister and I play»)",
+          "As lowercase «i» inside a sentence",
+          "With two dots",
+          "Only capital at the end"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pronoun «I» is always capitalized in English."
+      },
+      {
+        "prompt": "Which sentence gives your age correctly in English?",
+        "options": [
+          "I am nine years old.",
+          "I have nine years.",
+          "I am nine old year.",
+          "Nine I years old."
+        ],
+        "correctIndex": 0,
+        "explanation": "English uses «I am ... years old» (verb be)."
+      },
+      {
+        "prompt": "Complete: «Hello! _____ name is Carlos. I live in Ayacucho.»",
+        "options": [
+          "It",
+          "Me",
+          "You",
+          "My"
+        ],
+        "correctIndex": 3,
+        "explanation": "Possessive «My name is...» introduces yourself."
+      },
+      {
+        "prompt": "Look at: «i live in apurímac with my family» What two capitalization fixes are needed?",
+        "options": [
+          "No changes needed",
+          "Capital «In» and «With»",
+          "Capital «Live» only",
+          "Capital «I» at start and capital «Apurímac» (proper town/region name)"
+        ],
+        "correctIndex": 3,
+        "explanation": "Start of sentence + pronoun I + proper place name."
+      },
+      {
+        "prompt": "Which sentence is best to share what grade you study in?",
+        "options": [
+          "Fourth in I grade.",
+          "I four grade am.",
+          "I am in fourth grade.",
+          "I study yellow."
+        ],
+        "correctIndex": 2,
+        "explanation": "Natural grammatical order."
+      },
+      {
+        "prompt": "What punctuation mark goes at the end of «I like reading stories»?",
+        "options": [
+          "A comma only (,)",
+          "A question mark (?)",
+          "A period (.)",
+          "Nothing"
+        ],
+        "correctIndex": 2,
+        "explanation": "Affirmative statements end with a period."
+      },
+      {
+        "prompt": "Which word fits best: «I have one brother _____ two sisters»?",
+        "options": [
+          "but",
+          "and",
+          "hello",
+          "goodbye"
+        ],
+        "correctIndex": 1,
+        "explanation": "«And» adds two family details."
+      },
+      {
+        "prompt": "Choose the clearest 4-sentence mini-profile (around 25 words):",
+        "options": [
+          "Hi! My name is Diego. I am nine years old. I live in Huancayo. I like drawing and math.",
+          "Diego nine Huancayo math drawing yes.",
+          "Hi my name Diego I nine live in yes.",
+          "I like and but yes hello."
+        ],
+        "correctIndex": 0,
+        "explanation": "Complete sentences, clear order, proper capitals."
+      },
+      {
+        "prompt": "Why do we check every period when writing short English introductions?",
+        "options": [
+          "Because sentences never end",
+          "Because periods erase words",
+          "Because periods separate complete ideas cleanly so anyone can read easily",
+          "To count letters"
+        ],
+        "correctIndex": 2,
+        "explanation": "Punctuation clarifies sentence boundaries."
+      }
+    ]
+  },
+  {
+    "title": "Sentences about family and likes with and / but",
+    "objective": "Join simple English ideas about family, colors and likes using «and» and «but».",
+    "explanation": "When writing short texts of 30–50 words in English, we connect ideas neatly instead of repeating chopped sentences. Use «and» to join two similar ideas («My mom is kind and funny»), and «but» to join two contrasting ideas («I like apples, but I don't like soda»).",
+    "example": "Model: «My dog is brown and small. My sister likes cats, but I like dogs.»",
+    "guidedPractice": "Write two connected English sentences using «and» and two using «but» about your family and favorites.",
+    "learned": "Now I connect short English sentences using «and» and «but».",
+    "id": "g4.english.en.writing.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=132 — Inglés como lengua extranjera, Escribe diversos tipos de textos en inglés, cuarto grado: textos breves de 30 a 50 palabras, mayúsculas, punto final y conectores simples (and, but).",
+    "questions": [
+      {
+        "prompt": "Join cleanly: «My sweater is warm. My sweater is green». Best joined sentence:",
+        "options": [
+          "My sweater green warm.",
+          "My sweater is warm, but not warm.",
+          "My sweater is warm and green.",
+          "And sweater green my."
+        ],
+        "correctIndex": 2,
+        "explanation": "«And» combines two compatible adjectives cleanly."
+      },
+      {
+        "prompt": "Complete with contrast: «Pedro likes soccer, _____ he doesn't like running in rain».",
+        "options": [
+          "hello",
+          "and",
+          "please",
+          "but"
+        ],
+        "correctIndex": 3,
+        "explanation": "«But» contrasts positive like with negative dislike."
+      },
+      {
+        "prompt": "Complete addition: «In my garden we grow potatoes _____ corn».",
+        "options": [
+          "goodbye",
+          "but",
+          "and",
+          "who"
+        ],
+        "correctIndex": 2,
+        "explanation": "«And» pairs two items grown together."
+      },
+      {
+        "prompt": "Which sentence connects two contrasting colors/tastes properly?",
+        "options": [
+          "I like mangos but I like mangos.",
+          "I like yellow mangos, but my brother likes green apples.",
+          "Yellow but mangos and green I.",
+          "Because apple red."
+        ],
+        "correctIndex": 1,
+        "explanation": "Shows clear contrast between two preferences."
+      },
+      {
+        "prompt": "«My grandmother weaves blankets _____ tells great stories». Choose the connecting word:",
+        "options": [
+          "no",
+          "but",
+          "when",
+          "and"
+        ],
+        "correctIndex": 3,
+        "explanation": "Adds two wonderful actions."
+      },
+      {
+        "prompt": "Look at: «I have a blue pencil, _____ I need a red pencil too».",
+        "options": [
+          "goodbye",
+          "hello",
+          "and",
+          "five"
+        ],
+        "correctIndex": 2,
+        "explanation": "Adds a second needed item smoothly."
+      },
+      {
+        "prompt": "Read: «The mountain is high and cold, but the valley is green and warm». What contrast does «but» show?",
+        "options": [
+          "Same weather everywhere",
+          "Cold high mountain vs. warm green valley",
+          "Two dogs playing",
+          "Counting numbers"
+        ],
+        "correctIndex": 1,
+        "explanation": "Contrasts mountain and valley traits."
+      },
+      {
+        "prompt": "To avoid writing «I have a book. I have a pencil. I have a ruler» three times, how can you combine them?",
+        "options": [
+          "I have a book, a pencil and a ruler.",
+          "I have and book pencil.",
+          "Book, pencil, ruler but.",
+          "Have I pencil ruler."
+        ],
+        "correctIndex": 0,
+        "explanation": "Comma + «and» lists items cleanly in English."
+      },
+      {
+        "prompt": "Which short sentence uses «but» incorrectly?",
+        "options": [
+          "My mother is kind, but nice and helpful.",
+          "It is sunny, but the wind is cold.",
+          "I want to play outside, but it is raining.",
+          "Milk is white, but coffee is black."
+        ],
+        "correctIndex": 0,
+        "explanation": "Kind, nice and helpful agree, so «and» fits better than «but»."
+      },
+      {
+        "prompt": "How do «and» and «but» improve a 30–50 word paragraph in English?",
+        "options": [
+          "They make every sentence wrong",
+          "They link ideas smoothly so your writing flows naturally",
+          "They delete nouns",
+          "They replace capital letters"
+        ],
+        "correctIndex": 1,
+        "explanation": "Simple conjunctions elevate flow and cohesion."
+      }
+    ]
+  },
+  {
+    "title": "Writing a short note on daily school routine",
+    "objective": "Write a 30–50 word paragraph describing your everyday school routine in simple present.",
+    "explanation": "To write a 30–50 word routine paragraph in fourth grade, order your day from morning to evening: wake up, eat breakfast, walk or go to school, study, play at break, do homework and sleep. Use time markers like «In the morning», «Then», «After school» and «At night».",
+    "example": "Model (40 words): «Every day I wake up at six o'clock. In the morning, I eat warm quinoa and walk to school. I study Math and English with my friends. After school, I help my family and read books. At night, I sleep early.»",
+    "guidedPractice": "Write your own 35-word daily routine paragraph using «In the morning», «Then» and «At night».",
+    "learned": "Now I write short ordered paragraphs about my daily routine in English.",
+    "id": "g4.english.en.writing.l03",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=132 — Inglés como lengua extranjera, Escribe diversos tipos de textos en inglés, cuarto grado: textos breves de 30 a 50 palabras, mayúsculas, punto final y conectores simples (and, but).",
+    "questions": [
+      {
+        "prompt": "Which sentence best starts a morning routine paragraph?",
+        "options": [
+          "At night, I wake up for lunch.",
+          "In the morning, I wake up at six o'clock and eat breakfast.",
+          "Goodbye, morning breakfast!",
+          "Morning sleeps in bed."
+        ],
+        "correctIndex": 1,
+        "explanation": "Correct time marker + clear morning verbs."
+      },
+      {
+        "prompt": "Choose the best sequence of connectors for a daily routine paragraph:",
+        "options": [
+          "First / Then / After school / Finally",
+          "Yellow / Green / Red / Blue",
+          "Apple / Dog / Chair / Rain",
+          "Goodbye / Hello / Please / Yes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Time markers order day chronologically."
+      },
+      {
+        "prompt": "Complete: «At 10:30 we have a break. _____ we play soccer and drink water».",
+        "options": [
+          "Then",
+          "Before sleeping",
+          "Yesterday next year",
+          "Goodbye"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Then» links the next action in the day."
+      },
+      {
+        "prompt": "Which verb fits: «After school, I _____ my homework and help my mom».",
+        "options": [
+          "sleep",
+          "do",
+          "drink",
+          "fly"
+        ],
+        "correctIndex": 1,
+        "explanation": "English collocation: «do homework»."
+      },
+      {
+        "prompt": "How do you write «Yo camino a la escuela con mi hermana» in natural English?",
+        "options": [
+          "I walking school sister.",
+          "I walk to school with my sister.",
+          "Walk to I my sister school.",
+          "I am walk sister."
+        ],
+        "correctIndex": 1,
+        "explanation": "Simple present: I walk + place + companion."
+      },
+      {
+        "prompt": "Count the words in: «Every day I wake up early. I wash my face and eat bread. Then I go to school. I read books and play with friends. I am happy!» Is it within the 25–45 word beginner target?",
+        "options": [
+          "No, it is only 3 words",
+          "No, it has 200 words",
+          "Yes, it has 30 words in clear complete sentences",
+          "It has no sentences"
+        ],
+        "correctIndex": 2,
+        "explanation": "30 words fits MINEDU 30–50 word writing target cleanly."
+      },
+      {
+        "prompt": "Spot the missing period/capital in: «i eat soup for lunch then i clean the table».",
+        "options": [
+          "Remove «the»",
+          "Only add a question mark",
+          "Put «soup» in all caps",
+          "Capital «I» (twice) plus a period after «lunch» and capital «Then»"
+        ],
+        "correctIndex": 3,
+        "explanation": "Splits run-on sentence cleanly into two grammatical sentences."
+      },
+      {
+        "prompt": "Which sentence belongs at the END of a routine note?",
+        "options": [
+          "First I wake up at sunrise.",
+          "At night, I brush my teeth and go to sleep at nine o'clock.",
+          "Good morning, teacher!",
+          "On Monday morning we arrive at school."
+        ],
+        "correctIndex": 1,
+        "explanation": "Evening bedtime concludes daily routine."
+      },
+      {
+        "prompt": "If you want to describe a friend's routine («She... / He...»), what happens to the verb in simple present (e.g., «play / walk»)?",
+        "options": [
+          "We put «ing» without «is»",
+          "We remove the subject",
+          "We never add anything to «he/she» verbs",
+          "We add -s: «She walks to school and plays soccer»"
+        ],
+        "correctIndex": 3,
+        "explanation": "3rd-person singular simple present takes -s."
+      },
+      {
+        "prompt": "Why is writing short simple sentences (6–10 words each) great in fourth-grade English?",
+        "options": [
+          "It breaks grammar",
+          "It keeps your message clear, correct and easy for others to understand",
+          "It avoids capital letters",
+          "Long confusing sentences are always better"
+        ],
+        "correctIndex": 1,
+        "explanation": "Clarity beats risky complexity at beginner level."
+      }
+    ]
+  },
+  {
+    "title": "Describing animals or food in 3–4 sentences",
+    "objective": "Write a short 30–50 word description of a Peruvian animal or favorite food.",
+    "explanation": "A short English description names the animal or food first, tells color/size/taste, says where it lives or grows and ends with why you like it. Using «It has...», «It is...», «It eats...» or «It grows...» makes writing clear and fun.",
+    "example": "Model (36 words): «My favorite animal is the llama. It is tall and brown. It has soft wool and long ears. It lives in the mountains and eats grass. I like llamas because they are calm and strong!»",
+    "guidedPractice": "Write a 35-word description of a Peruvian fruit, soup or animal following 4 short sentences.",
+    "learned": "Now I describe familiar animals and foods in short connected English paragraphs.",
+    "id": "g4.english.en.writing.l04",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=132 — Inglés como lengua extranjera, Escribe diversos tipos de textos en inglés, cuarto grado: textos breves de 30 a 50 palabras, mayúsculas, punto final y conectores simples (and, but).",
+    "questions": [
+      {
+        "prompt": "Which opening sentence clearly names the topic of an animal description?",
+        "options": [
+          "Good morning, Monday!",
+          "Because black wings fly!",
+          "I eat soup with cheese.",
+          "My favorite animal is the Andean condor."
+        ],
+        "correctIndex": 3,
+        "explanation": "Introduces subject clearly right away."
+      },
+      {
+        "prompt": "Complete the description of a vicuña: «It is light brown and white. It _____ very soft wool and fast legs».",
+        "options": [
+          "has",
+          "am",
+          "are",
+          "eat"
+        ],
+        "correctIndex": 0,
+        "explanation": "Singular third-person «It has...» describes body features."
+      },
+      {
+        "prompt": "To describe a favorite healthy food (corn / choclo), which sentence works best?",
+        "options": [
+          "Corn is yellow or purple. It grows on farms in Peru and tastes delicious.",
+          "Corn lives in lakes and flies high.",
+          "Corn has four ears and barks.",
+          "I sleep on corn."
+        ],
+        "correctIndex": 0,
+        "explanation": "Accurate color, origin and taste."
+      },
+      {
+        "prompt": "Which phrase fits «why I like it» at the end of a food paragraph?",
+        "options": [
+          "Goodbye table.",
+          "Papaya has two shoes.",
+          "Papaya runs on Fridays.",
+          "I like papaya because it is sweet, juicy and healthy!"
+        ],
+        "correctIndex": 3,
+        "explanation": "Gives pleasant closing reason."
+      },
+      {
+        "prompt": "Check word order: which sentence is right?",
+        "options": [
+          "Llamas have long necks and soft wool.",
+          "Llamas necks long have soft wool and.",
+          "Soft llamas wool neck have.",
+          "Have long llamas."
+        ],
+        "correctIndex": 0,
+        "explanation": "Subject + verb + adjective + noun."
+      },
+      {
+        "prompt": "Look at this 35-word draft: «Quinoa is a special Peruvian grain. It can be white, red or black. It grows in the cold Andes mountains. People cook quinoa in soups and drinks. I love quinoa because it gives me energy!» What four topics are covered?",
+        "options": [
+          "Two soccer teams",
+          "Days, numbers and shoes",
+          "Only weather and buses",
+          "What it is, colors, where it grows and why the writer likes it"
+        ],
+        "correctIndex": 3,
+        "explanation": "Structured 4-point informative paragraph."
+      },
+      {
+        "prompt": "Complete: «The pink dolphin lives in the Amazon river, _____ it eats small fish».",
+        "options": [
+          "and",
+          "goodbye",
+          "who",
+          "yellow"
+        ],
+        "correctIndex": 0,
+        "explanation": "Adds habitat and diet smoothly."
+      },
+      {
+        "prompt": "If you write about ONE banana, you say «It is yellow». What if you write about TWO bananas?",
+        "options": [
+          "They is yellow.",
+          "It are yellow.",
+          "They are yellow.",
+          "Is they yellow."
+        ],
+        "correctIndex": 2,
+        "explanation": "Plural pronoun «They» takes «are»."
+      },
+      {
+        "prompt": "Which adjective fits a sweet fruit like mango or strawberry?",
+        "options": [
+          "sweet / delicious",
+          "noisy / square",
+          "cloudy / windy",
+          "monday / eight"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sensory taste adjectives fit food descriptions."
+      },
+      {
+        "prompt": "Before finishing a short description, what is a good 3-second check?",
+        "options": [
+          "Did I mix three unrelated animals in one sentence?",
+          "Did I write 3–4 clear sentences about ONE topic with capital letters and periods?",
+          "Did I delete all adjectives?",
+          "Did I write everything in one word?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Focus + punctuation check completes the paragraph."
+      }
+    ]
+  },
+  {
+    "title": "Editing spelling, capitals and punctuation",
+    "objective": "Check and fix basic English spelling, capital letters (I, names, days) and punctuation.",
+    "explanation": "Before sharing any English note or paragraph, read it slowly like a detective! Check five clues: 1. Capital letter at the start of every sentence. 2. Capital «I» everywhere. 3. Capital letters on names and days of the week (Monday, Peru, Rosa). 4. Period (.) or question mark (?) at the end. 5. Word spelling (school, friend, please, yellow).",
+    "example": "Draft: «on friday i play with lucas in the scool yard» → Edited: «On Friday I play with Lucas in the school yard.»",
+    "guidedPractice": "Find and fix four mistakes in this sentence: «hi! my name is pedro and i live in cusco».",
+    "learned": "Now I edit my short English texts for spelling, capitals and punctuation.",
+    "id": "g4.english.en.writing.l05",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=132 — Inglés como lengua extranjera, Escribe diversos tipos de textos en inglés, cuarto grado: textos breves de 30 a 50 palabras, mayúsculas, punto final y conectores simples (and, but).",
+    "questions": [
+      {
+        "prompt": "Find the fully corrected version of: «on monday i read a green book with ana».",
+        "options": [
+          "On Monday I read a green book with Ana.",
+          "on monday i read a green books with ana",
+          "On monday me reads green book with Ana?",
+          "Monday on I read book green with Ana!"
+        ],
+        "correctIndex": 0,
+        "explanation": "Capitalizes start «On», day «Monday», pronoun «I», name «Ana» with correct grammar and final period."
+      },
+      {
+        "prompt": "Which days of the week are ALL written with a starting capital letter as required in English?",
+        "options": [
+          "tuesday, friday, Saturday",
+          "monday, Wednesday, friday",
+          "Tuesday, Thursday, Sunday",
+          "wednesday, thursday, sunday"
+        ],
+        "correctIndex": 2,
+        "explanation": "English always capitalizes every day of the week."
+      },
+      {
+        "prompt": "Spot the misspelled English word in: «I have a yelow pencil in my bag.»",
+        "options": [
+          "«pencil» should be «penc»",
+          "«have» should be «hav»",
+          "«yelow» should be spelled «yellow» (double l)",
+          "«bag» should be «bagg»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Correct spelling is y-e-l-l-o-w."
+      },
+      {
+        "prompt": "What punctuation belongs at the end of «Where is my English notebook»?",
+        "options": [
+          "Nothing",
+          "An exclamation only",
+          "A comma",
+          "A question mark (?)"
+        ],
+        "correctIndex": 3,
+        "explanation": "Direct question starting with «Where» closes with «?»."
+      },
+      {
+        "prompt": "Fix the mistake in: «My freind Lucía likes apples».",
+        "options": [
+          "«My» → «my»",
+          "«apples» → «aples»",
+          "«Lucía» → «lucía»",
+          "«freind» → «friend» (i before e)"
+        ],
+        "correctIndex": 3,
+        "explanation": "Common spelling check: f-r-i-e-n-d."
+      },
+      {
+        "prompt": "In English, unlike Spanish, what should you NEVER put at the start of a question or exclamation?",
+        "options": [
+          "Closing question mark",
+          "Capital first letter",
+          "Spaces between words",
+          "Upside-down opening marks «¿» or «¡» (English uses only ? or ! at the end)"
+        ],
+        "correctIndex": 3,
+        "explanation": "English puts ? and ! only at the end."
+      },
+      {
+        "prompt": "Correct this note to a friend: «hi marco! please bring your ruler tomorrow thank you».",
+        "options": [
+          "hi Marco please ruler.",
+          "Hi Marco! Please bring your ruler tomorrow. Thank you!",
+          "Hi! marco please, bring.",
+          "HI MARCO THANK YOU TOMORROW"
+        ],
+        "correctIndex": 1,
+        "explanation": "Separates greeting, polite request and closing gratitude clearly."
+      },
+      {
+        "prompt": "Which word has a spelling error: «scool», «teacher», «water», «orange»?",
+        "options": [
+          "«water»",
+          "«teacher»",
+          "«scool» → «school» (with s-c-h)",
+          "«orange»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Correct spelling: s-c-h-o-o-l."
+      },
+      {
+        "prompt": "Choose the error-free 2-sentence text:",
+        "options": [
+          "My brother likes Blue but I like green?",
+          "my brother like blue, but i like green we play soccer on saturday",
+          "My brother likes blue, but I like green. We play soccer on Saturday!",
+          "My broter likes blue. i like green."
+        ],
+        "correctIndex": 2,
+        "explanation": "All grammar, capitalization, spelling and punctuation are sound."
+      },
+      {
+        "prompt": "Why do good writers always re-read their short English paragraphs before turning them in?",
+        "options": [
+          "To translate everything backwards",
+          "To erase the whole page",
+          "To catch missing periods, small spelling slips or lowercase «i» and make their writing shine",
+          "To forget new words"
+        ],
+        "correctIndex": 2,
+        "explanation": "Self-editing builds lasting accuracy and pride."
+      }
+    ]
+  }
+]

@@ -370,7 +370,7 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(find.text('Ana'), findsOneWidget);
-    expect(find.text('0 clases completadas (1.º y 6.º)'), findsOneWidget);
+    expect(find.text('0 clases completadas (1.º, 4.º y 6.º)'), findsOneWidget);
 
     await tester.tap(find.text('Cambiar perfil'));
     await tester.pumpAndSettle();
@@ -380,7 +380,7 @@ void main() {
     await tester.tap(find.text('Crear'));
     await tester.pumpAndSettle();
     expect(find.text('Luis'), findsOneWidget);
-    expect(find.text('0 clases completadas (1.º y 6.º)'), findsOneWidget);
+    expect(find.text('0 clases completadas (1.º, 4.º y 6.º)'), findsOneWidget);
     expect(store.value.quizPoints, 0);
     expect(store.value.profiles, hasLength(2));
 
@@ -388,7 +388,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Ana').last);
     await tester.pumpAndSettle();
-    expect(find.text('0 clases completadas (1.º y 6.º)'), findsOneWidget);
+    expect(find.text('0 clases completadas (1.º, 4.º y 6.º)'), findsOneWidget);
     expect(store.value.quizPoints, 20);
     expect(store.value.completed[1], 2);
     expect(store.value.tutorMessages, [('student', 'Mi pregunta')]);
@@ -399,12 +399,12 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(find.text('Ana'), findsOneWidget);
-    expect(find.text('0 clases completadas (1.º y 6.º)'), findsOneWidget);
+    expect(find.text('0 clases completadas (1.º, 4.º y 6.º)'), findsOneWidget);
     await tester.tap(find.text('Cambiar perfil'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Luis').last);
     await tester.pumpAndSettle();
-    expect(find.text('0 clases completadas (1.º y 6.º)'), findsOneWidget);
+    expect(find.text('0 clases completadas (1.º, 4.º y 6.º)'), findsOneWidget);
     expect(store.value.quizPoints, 0);
   });
 }

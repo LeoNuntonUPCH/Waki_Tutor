@@ -55,7 +55,7 @@ class GradeCatalog {
   }
   final int grade;
   final HomeLanguage language;
-  bool get inPreparation => grade != 1 && grade != 6;
+  bool get inPreparation => grade != 1 && grade != 4 && grade != 6;
   List<LearningCourse> get courses => inPreparation
       ? const []
       : [

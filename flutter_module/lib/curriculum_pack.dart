@@ -5,11 +5,11 @@ class CurriculumPack {
   static String pathFor(int grade, String course) =>
       'assets/curriculum/grade_$grade/$course.json';
   static final files = [
-    for (final g in [1, 6])
+    for (final g in [1, 4, 6])
       for (final c in CourseKind.values) pathFor(g, c.name),
   ];
   static final slots = {
-    for (final g in [1, 6])
+    for (final g in [1, 4, 6])
       for (final lang in HomeLanguage.values)
         for (final slot in GradeCatalog(g, lang).lessons) slot.id: slot,
   };

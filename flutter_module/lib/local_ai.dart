@@ -10,6 +10,9 @@ class LocalAi {
   Future<void> setAppLanguage(String language) async =>
       _channel.invokeMethod('setAppLanguage', language);
 
+  Future<void> notifyFirstScreenReady() async =>
+      _channel.invokeMethod('firstScreenReady');
+
   Future<Map<String, dynamic>> modelStatus() async =>
       Map<String, dynamic>.from(await _channel.invokeMethod('modelStatus'));
 
