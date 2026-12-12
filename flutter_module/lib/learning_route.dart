@@ -13,6 +13,9 @@ class LearningRoutePage extends StatelessWidget {
     required this.changeGrade,
     required this.onAttempt,
     required this.studentName,
+    this.lessonProgress = const {},
+    this.onLessonProgress,
+    this.onClearLessonProgress,
   });
   final int grade;
   final HomeLanguage language;
@@ -21,6 +24,10 @@ class LearningRoutePage extends StatelessWidget {
   final ValueChanged<int> changeGrade;
   final Future<void> Function(LearningAttempt) onAttempt;
   final String studentName;
+  final Map<String, List<int>> lessonProgress;
+  final void Function(String lessonId, int questionIndex, int correct)?
+      onLessonProgress;
+  final void Function(String lessonId)? onClearLessonProgress;
 
   @override
   Widget build(BuildContext context) {
@@ -72,7 +79,10 @@ class LearningRoutePage extends StatelessWidget {
                               course: course,
                               text: text,
                               progress: progress,
+                              lessonProgress: lessonProgress,
                               onAttempt: onAttempt,
+                              onLessonProgress: onLessonProgress,
+                              onClearLessonProgress: onClearLessonProgress,
                               studentName: studentName,
                             ),
                           ),
@@ -131,6 +141,9 @@ class _CompetenciesPage extends StatefulWidget {
     required this.progress,
     required this.onAttempt,
     required this.studentName,
+    this.lessonProgress = const {},
+    this.onLessonProgress,
+    this.onClearLessonProgress,
   });
   final GradeCatalog catalog;
   final LearningCourse course;
@@ -138,6 +151,10 @@ class _CompetenciesPage extends StatefulWidget {
   final LearningProgress progress;
   final Future<void> Function(LearningAttempt) onAttempt;
   final String studentName;
+  final Map<String, List<int>> lessonProgress;
+  final void Function(String lessonId, int questionIndex, int correct)?
+      onLessonProgress;
+  final void Function(String lessonId)? onClearLessonProgress;
   @override
   State<_CompetenciesPage> createState() => _CompetenciesPageState();
 }
@@ -159,7 +176,10 @@ class _CompetenciesPageState extends State<_CompetenciesPage> {
     course: course,
     text: text,
     initialProgress: progress,
+    initialLessonProgress: widget.lessonProgress,
     onAttempt: onAttempt,
+    onLessonProgress: widget.onLessonProgress,
+    onClearLessonProgress: widget.onClearLessonProgress,
     studentName: studentName,
   );
 }
@@ -232,6 +252,9 @@ class CourseTrailPage extends StatefulWidget {
     required this.initialProgress,
     required this.onAttempt,
     required this.studentName,
+    this.initialLessonProgress = const {},
+    this.onLessonProgress,
+    this.onClearLessonProgress,
   });
   final GradeCatalog catalog;
   final LearningCourse course;
@@ -239,12 +262,20 @@ class CourseTrailPage extends StatefulWidget {
   final LearningProgress initialProgress;
   final Future<void> Function(LearningAttempt) onAttempt;
   final String studentName;
+  final Map<String, List<int>> initialLessonProgress;
+  final void Function(String lessonId, int questionIndex, int correct)?
+      onLessonProgress;
+  final void Function(String lessonId)? onClearLessonProgress;
   @override
   State<CourseTrailPage> createState() => _CourseTrailPageState();
 }
 
 class _CourseTrailPageState extends State<CourseTrailPage> {
   late LearningProgress progress = widget.initialProgress;
+  late final Map<String, List<int>> lessonProgress = {
+    for (final entry in widget.initialLessonProgress.entries)
+      entry.key: List<int>.from(entry.value),
+  };
   final controller = ScrollController();
   final anchors = <String, GlobalKey>{};
   String? celebrated;
@@ -266,12 +297,30 @@ class _CourseTrailPageState extends State<CourseTrailPage> {
           previous: progress.latest[slot.id],
           text: widget.text,
           studentName: widget.studentName,
+          savedProgress: lessonProgress[slot.id],
+          onProgress: (questionIndex, correct) {
+            widget.onLessonProgress?.call(slot.id, questionIndex, correct);
+            if (mounted) {
+              setState(() {
+                lessonProgress[slot.id] = [questionIndex, correct];
+              });
+            }
+          },
+          onClearProgress: () {
+            widget.onClearLessonProgress?.call(slot.id);
+            if (mounted) {
+              setState(() {
+                lessonProgress.remove(slot.id);
+              });
+            }
+          },
           onAttempt: (attempt) async {
             await widget.onAttempt(attempt);
             finished = true;
             if (mounted) {
               setState(() {
                 progress = progress.record(attempt);
+                lessonProgress.remove(slot.id);
               });
             }
           },
@@ -420,6 +469,8 @@ class _CourseTrailPageState extends State<CourseTrailPage> {
                                                   .contains(slot.id);
                                               final last =
                                                   progress.latest[slot.id];
+                                              final inProgress =
+                                                  lessonProgress[slot.id];
                                               anchors.putIfAbsent(
                                                 slot.id,
                                                 () => GlobalKey(),
@@ -511,6 +562,28 @@ class _CourseTrailPageState extends State<CourseTrailPage> {
                                                       ),
                                                     ),
                                                   ),
+                                                  if (inProgress != null &&
+                                                      inProgress.length >= 2 &&
+                                                      inProgress[0] > 0 &&
+                                                      inProgress[0] <
+                                                          (lesson
+                                                                  ?.questions
+                                                                  .length ??
+                                                              10))
+                                                    Text(
+                                                      t(
+                                                        'A medias: pregunta ${inProgress[0] + 1}/10',
+                                                        'Chawpipi: ${inProgress[0] + 1}/10 tapukuy',
+                                                      ),
+                                                      textAlign:
+                                                          TextAlign.center,
+                                                      style: const TextStyle(
+                                                        color: Colors.white,
+                                                        backgroundColor: Color(
+                                                          0xFFD97706,
+                                                        ),
+                                                      ),
+                                                    ),
                                                   if (last != null)
                                                     Text(
                                                       t(
@@ -628,6 +701,9 @@ class LearningLessonPage extends StatefulWidget {
     required this.text,
     required this.onAttempt,
     required this.studentName,
+    this.savedProgress,
+    this.onProgress,
+    this.onClearProgress,
   });
   final LearningLesson lesson;
   final LessonSlot slot;
@@ -635,18 +711,37 @@ class LearningLessonPage extends StatefulWidget {
   final LearningText text;
   final Future<void> Function(LearningAttempt) onAttempt;
   final String studentName;
+  final List<int>? savedProgress;
+  final void Function(int questionIndex, int correct)? onProgress;
+  final VoidCallback? onClearProgress;
   @override
   State<LearningLessonPage> createState() => _LearningLessonPageState();
 }
 
 class _LearningLessonPageState extends State<LearningLessonPage> {
   final scroll = ScrollController();
-  bool practicing = false, checked = false, saving = false;
+  bool choosingResume = false, practicing = false, checked = false, saving = false;
   int index = 0, correct = 0;
+  int savedIndex = 0, savedCorrect = 0;
   int? selected;
   LearningAttempt? result;
   LearningAttempt? pendingAttempt;
   String? error;
+
+  @override
+  void initState() {
+    super.initState();
+    final saved = widget.savedProgress;
+    final total = widget.lesson.questions.length;
+    if (saved != null &&
+        saved.length >= 2 &&
+        saved[0] > 0 &&
+        saved[0] < total) {
+      savedIndex = saved[0];
+      savedCorrect = saved[1].clamp(0, savedIndex);
+      choosingResume = true;
+    }
+  }
   @override
   void dispose() {
     scroll.dispose();
@@ -675,6 +770,7 @@ class _LearningLessonPageState extends State<LearningLessonPage> {
     });
     try {
       await widget.onAttempt(pendingAttempt!);
+      widget.onClearProgress?.call();
       if (!mounted) return;
       setState(() {
         result = pendingAttempt;
@@ -734,6 +830,57 @@ class _LearningLessonPageState extends State<LearningLessonPage> {
                   onPressed: () => Navigator.pop(context),
                   child: Text(t('Volver a las clases', 'Yachaykunaman kutiy')),
                 ),
+              ] else if (choosingResume) ...[
+                Image.asset('assets/kawsay_logo.png', height: 96),
+                _heading(
+                  t(
+                    'Dejaste esta clase a medias',
+                    'Kay yachayta chawpillapi saqirqanki',
+                  ),
+                ),
+                _notice(
+                  t(
+                    'Quedaste en la pregunta ${savedIndex + 1} de ${lesson.questions.length} ($savedCorrect aciertos).',
+                    '${savedIndex + 1} kaq tapukuypi qhipakurqanki (${lesson.questions.length}manta, $savedCorrect allin).',
+                  ),
+                ),
+                FilledButton(
+                  key: const ValueKey('resume-lesson'),
+                  onPressed: () {
+                    setState(() {
+                      choosingResume = false;
+                      practicing = true;
+                      index = savedIndex;
+                      correct = savedCorrect;
+                      selected = null;
+                      checked = false;
+                    });
+                    top();
+                  },
+                  child: Text(
+                    t(
+                      'Continuar donde quedaste',
+                      'Maypi qhipakusqaykimanta qatiy',
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 12),
+                OutlinedButton(
+                  key: const ValueKey('restart-lesson'),
+                  onPressed: () {
+                    widget.onClearProgress?.call();
+                    setState(() {
+                      choosingResume = false;
+                      practicing = false;
+                      index = 0;
+                      correct = 0;
+                      selected = null;
+                      checked = false;
+                    });
+                    top();
+                  },
+                  child: Text(t('Empezar de nuevo', 'Mosoqmanta qallariy')),
+                ),
               ] else if (!practicing) ...[
                 Image.asset('assets/kawsay_logo.png', height: 96),
                 _heading(t('Hoy aprenderé a…', 'Kunan yachasaq…')),
@@ -789,10 +936,21 @@ class _LearningLessonPageState extends State<LearningLessonPage> {
                     key: const ValueKey('check-answer'),
                     onPressed: selected == null
                         ? null
-                        : () => setState(() {
-                            checked = true;
-                            if (selected == question.correctIndex) correct++;
-                          }),
+                        : () {
+                            setState(() {
+                              checked = true;
+                              if (selected == question.correctIndex) correct++;
+                            });
+                            if (index + 1 < lesson.questions.length) {
+                              widget.onProgress?.call(index + 1, correct);
+                            } else {
+                              final priorCorrect =
+                                  selected == question.correctIndex
+                                  ? correct - 1
+                                  : correct;
+                              widget.onProgress?.call(index, priorCorrect);
+                            }
+                          },
                     child: Text(t('Comprobar', 'Qhawariy')),
                   ),
                 if (checked) ...[
@@ -807,7 +965,7 @@ class _LearningLessonPageState extends State<LearningLessonPage> {
                     key: const ValueKey('next-question'),
                     onPressed: saving
                         ? null
-                        : index == 9
+                        : index == lesson.questions.length - 1
                         ? finish
                         : () {
                             setState(() {
@@ -815,12 +973,13 @@ class _LearningLessonPageState extends State<LearningLessonPage> {
                               selected = null;
                               checked = false;
                             });
+                            widget.onProgress?.call(index, correct);
                             top();
                           },
                     child: Text(
                       saving
                           ? t('Guardando…', 'Waqaychaspa…')
-                          : index == 9
+                          : index == lesson.questions.length - 1
                           ? t('Ver resultado', 'Kutichiyta qhawariy')
                           : t('Siguiente pregunta', 'Qatiq tapukuy'),
                     ),

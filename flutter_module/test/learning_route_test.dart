@@ -257,4 +257,98 @@ void main() {
       expect(attempts[0].id, attempts[1].id);
     },
   );
+
+  testWidgets(
+    'saves mid-lesson progress per profile without expiration, offers resume or restart across reopen, and clears on finish',
+    (tester) async {
+      final store = MemoryLocalStateStore()
+        ..value = LocalState.fromJson(
+          const LocalState(
+            motherTongue: 'es',
+            activeProfileId: 'ana',
+            profiles: [
+              StudentProfile(id: 'ana', name: 'Ana'),
+              StudentProfile(id: 'carlos', name: 'Carlos'),
+            ],
+          ).toJson(),
+        );
+      Future<void> launch() async {
+        await tester.pumpWidget(
+          WasiTutor(stateStore: store, curriculumBank: Future.value(bank)),
+        );
+        await tester.pumpAndSettle();
+      }
+
+      await launch();
+      await openSample(tester);
+      await tap(tester, find.byKey(const ValueKey('start-practice')));
+      for (var i = 0; i < 2; i++) {
+        await tap(tester, find.byKey(ValueKey('answer-${i % 4}')));
+        await tap(tester, find.byKey(const ValueKey('check-answer')));
+        await tap(tester, find.byKey(const ValueKey('next-question')));
+      }
+      expect(find.text('Pregunta 3 de 10'), findsOneWidget);
+
+      await tester.pumpWidget(const SizedBox());
+      store.value = LocalState.fromJson(store.value.toJson());
+      final ana = store.value.profiles.firstWhere((p) => p.id == 'ana');
+      final carlos = store.value.profiles.firstWhere((p) => p.id == 'carlos');
+      expect(ana.lessonProgress['g1.math.es.quantity.l02'], [2, 2]);
+      expect(carlos.lessonProgress, isEmpty);
+
+      store.value = LocalState.fromJson({
+        ...store.value.toJson(),
+        'activeProfileId': 'carlos',
+      });
+      await launch();
+      await openSample(tester);
+      expect(find.text('Hoy aprenderé a…'), findsOneWidget);
+      expect(find.text('Continuar donde quedaste'), findsNothing);
+      await tap(tester, find.byKey(const ValueKey('start-practice')));
+      await tap(tester, find.byKey(const ValueKey('answer-0')));
+      await tap(tester, find.byKey(const ValueKey('check-answer')));
+
+      await tester.pumpWidget(const SizedBox());
+      store.value = LocalState.fromJson({
+        ...store.value.toJson(),
+        'activeProfileId': 'ana',
+      });
+      await launch();
+      await openSample(tester);
+      expect(find.text('Continuar donde quedaste'), findsOneWidget);
+      expect(find.text('Empezar de nuevo'), findsOneWidget);
+      await tap(tester, find.byKey(const ValueKey('resume-lesson')));
+      expect(find.text('Pregunta 3 de 10'), findsOneWidget);
+
+      for (var i = 2; i < 10; i++) {
+        await tap(tester, find.byKey(ValueKey('answer-${i % 4}')));
+        await tap(tester, find.byKey(const ValueKey('check-answer')));
+        await tap(tester, find.byKey(const ValueKey('next-question')));
+      }
+      expect(find.text('10/10 · AD'), findsOneWidget);
+      final anaAfter = store.value.profiles.firstWhere((p) => p.id == 'ana');
+      final carlosAfter = store.value.profiles.firstWhere(
+        (p) => p.id == 'carlos',
+      );
+      expect(anaAfter.lessonProgress, isEmpty);
+      expect(anaAfter.learningProgress!.completed, hasLength(1));
+      expect(carlosAfter.lessonProgress['g1.math.es.quantity.l02'], [1, 1]);
+
+      await tester.pumpWidget(const SizedBox());
+      store.value = LocalState.fromJson({
+        ...store.value.toJson(),
+        'activeProfileId': 'carlos',
+      });
+      await launch();
+      await openSample(tester);
+      expect(find.text('Continuar donde quedaste'), findsOneWidget);
+      expect(find.text('Empezar de nuevo'), findsOneWidget);
+      await tap(tester, find.byKey(const ValueKey('restart-lesson')));
+      expect(find.text('Hoy aprenderé a…'), findsOneWidget);
+      expect(
+        store.value.profiles.firstWhere((p) => p.id == 'carlos').lessonProgress,
+        isEmpty,
+      );
+    },
+  );
 }
