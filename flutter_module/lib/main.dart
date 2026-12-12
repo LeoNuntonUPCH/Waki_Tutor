@@ -579,22 +579,31 @@ class _WasiTutorState extends State<WasiTutor> {
                         ),
                       ],
                     ),
+                    // Material opaco: sin el, la pagina superpuesta deja ver Inicio detras.
                     if (reading)
                       Positioned.fill(
-                        child: ReadingPage(
-                          text: t,
-                          back: () => setState(() => reading = false),
-                          localAi: localAi,
-                          school: selectedSchool,
-                          voiceEnabled: voiceEnabled && !quechua,
+                        child: Scaffold(
+                          body: SafeArea(
+                            child: ReadingPage(
+                              text: t,
+                              back: () => setState(() => reading = false),
+                              localAi: localAi,
+                              school: selectedSchool,
+                              voiceEnabled: voiceEnabled && !quechua,
+                            ),
+                          ),
                         ),
                       ),
                     if (offlinePackage)
                       Positioned.fill(
-                        child: OfflinePackagePage(
-                          text: t,
-                          back: () => setState(() => offlinePackage = false),
-                          localAi: localAi,
+                        child: Scaffold(
+                          body: SafeArea(
+                            child: OfflinePackagePage(
+                              text: t,
+                              back: () => setState(() => offlinePackage = false),
+                              localAi: localAi,
+                            ),
+                          ),
                         ),
                       ),
                   ],
