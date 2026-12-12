@@ -29,3 +29,7 @@ google-services.json
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Salida del asistente de firma de Android Studio (APK firmado, perfiles baseline)
+app/release/
+release/
