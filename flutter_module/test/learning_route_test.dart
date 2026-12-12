@@ -42,14 +42,16 @@ Future<void> answerRound(WidgetTester tester, int correctCount) async {
 
 void main() {
   late CurriculumBank bank;
-  setUpAll(() async => bank = await CurriculumBank.load());
+  setUpAll(() async {
+    bank = await CurriculumBank.load();
+    await loadLearningContent();
+  });
 
   test('sample has ten correct unique questions and both language drafts', () {
     for (final language in HomeLanguage.values) {
-      final slots = GradeCatalog(
-        1,
-        language,
-      ).lessons.where(hasLearningContent).toList();
+      final slots = GradeCatalog(1, language).lessons
+          .where((s) => s.id.endsWith('.quantity.l02') && hasLearningContent(s))
+          .toList();
       expect(slots.length, 1);
       final lesson = learningLesson(
         slots.single,
@@ -61,10 +63,6 @@ void main() {
         expect(question.options[question.correctIndex], '$dots');
         expect(question.options.toSet().length, 4);
       }
-      expect(
-        GradeCatalog(6, language).lessons.where(hasLearningContent),
-        isEmpty,
-      );
     }
   });
 
@@ -204,7 +202,7 @@ void main() {
       final slot = GradeCatalog(
         1,
         HomeLanguage.spanish,
-      ).lessons.firstWhere(hasLearningContent);
+      ).lessons.firstWhere((s) => s.id.endsWith('.quantity.l02'));
       final attempts = <LearningAttempt>[];
       await tester.pumpWidget(
         MaterialApp(

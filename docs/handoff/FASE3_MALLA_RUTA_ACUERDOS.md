@@ -83,3 +83,8 @@ Los lotes siguientes organizan el trabajo; no reducen el alcance aprobado. Cada 
 ## Ajuste visual de 3.2 aprobado por el usuario (12/12/2026)
 
 Los cursos se presentan en cuadrícula con ilustración por área (Matemática: +, −, ×, ÷ en cuatro cuadrantes). Al abrir un curso se ve un camino continuo y didáctico: las competencias son tramos y las clases son nodos del sendero. Mostrar avance por curso/competencia, checks y transición al regresar de una clase. Mantener acceso libre, sin convertir el camino en prerrequisitos. Sustituye la presentación anterior en listas apiladas; completar este ajuste antes de avanzar al contenido de 3.3 (1.º) y 3.4 (6.º).
+
+
+## Lote 3.2.1 · 12/12/2026
+
+[Base cooperativa](DESARROLLO_COOPERATIVO.md) preparada con paquetes JSON por grado y curso, muestra ES/QU y validador. Ver [estado del equipo](ESTADO_COOPERATIVO.md). 3.3, 3.4 y 3.5 pueden avanzar en paralelo. Validación manual pendiente.
