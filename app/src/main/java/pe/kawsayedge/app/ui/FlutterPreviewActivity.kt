@@ -1,7 +1,11 @@
 package pe.kawsayedge.app.ui
 
 import android.app.Activity
+import android.content.ClipData
 import android.content.Intent
+import androidx.core.content.FileProvider
+import java.io.File
+import kotlinx.coroutines.withContext
 import android.graphics.Color
 import android.os.Bundle
 import android.os.Handler
@@ -115,6 +119,10 @@ class FlutterPreviewActivity : FlutterActivity() {
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "wasitutor/edge")
             .setMethodCallHandler { call, result ->
                 when (call.method) {
+                    "shareResult" -> asyncResult(result) {
+                        shareResult(call.arguments as ByteArray)
+                        null
+                    }
                     "setAppLanguage" -> {
                         appLanguage = if (call.arguments == "qu") "qu" else "es"
                         result.success(null)
@@ -177,6 +185,23 @@ class FlutterPreviewActivity : FlutterActivity() {
         return mapOf("present" to (file != null), "name" to file?.name,
             "bytes" to (file?.length() ?: 0L),
             "supported" to (file?.extension.equals("task", ignoreCase = true)))
+    }
+
+    private suspend fun shareResult(png: ByteArray) {
+        val file = withContext(Dispatchers.IO) {
+            val folder = File(cacheDir, "results").apply { mkdirs() }
+            val cutoff = System.currentTimeMillis() - 24L * 60 * 60 * 1000
+            folder.listFiles()?.filter { it.lastModified() < cutoff }?.forEach { it.delete() }
+            File.createTempFile("result-", ".png", folder).apply { writeBytes(png) }
+        }
+        val uri = FileProvider.getUriForFile(this, "$packageName.results", file)
+        val send = Intent(Intent.ACTION_SEND).apply {
+            type = "image/png"
+            putExtra(Intent.EXTRA_STREAM, uri)
+            clipData = ClipData.newRawUri("WasiTutor", uri)
+            addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        }
+        startActivity(Intent.createChooser(send, null))
     }
 
     private fun asyncResult(result: MethodChannel.Result, block: suspend () -> Any?) {
