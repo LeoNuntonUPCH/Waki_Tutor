@@ -14,6 +14,30 @@ const orange = Color(0xFFF57C00);
 
 typedef LocalText = String Function(String es, String qu);
 
+const _quechuaAreaLabels = <String, String>{
+  'Matemática': 'Yupay',
+  'Ciencia': 'Yachay kamay',
+  'Comunicación': 'Rimay',
+  'Personal Social': 'Ayllu kawsay',
+  'Todas las áreas': 'Llapan yachaykuna',
+};
+
+String areaLabel(String area, LocalText text) =>
+    text(area, _quechuaAreaLabels[area] ?? area);
+
+String routeNodeLabel(RouteNode node, LocalText text) {
+  if (node.isBonus) {
+    return text(node.title, 'Musuq atipay · ${areaLabel(node.area, text)}');
+  }
+  if (node.isFinal) {
+    return text(node.title, '${node.grade}° ñiqipa tukukuy atipaynin');
+  }
+  return text(
+    node.title,
+    '${areaLabel(node.area, text)} ${['I', 'II', 'III'][node.index % 3]}',
+  );
+}
+
 class WasiTutor extends StatefulWidget {
   const WasiTutor({
     super.key,
@@ -587,8 +611,8 @@ class HomePage extends StatelessWidget {
                       color: const Color(0xFF8B3D12),
                       borderRadius: BorderRadius.circular(16),
                     ),
-                    child: const Text(
-                      'ODS 4 • Sin internet',
+                    child: Text(
+                      text('ODS 4 • Sin internet', 'ODS 4 • Mana internetwan'),
                       style: TextStyle(
                         color: Colors.white,
                         fontSize: 13,
@@ -658,7 +682,7 @@ class HomePage extends StatelessWidget {
                       Text(
                         text(
                           'Parada ${completed.clamp(0, 12) + 1} / 13 • avanza',
-                          'Parada ${completed.clamp(0, 12) + 1} / 13 • puriy',
+                          '13manta ${completed.clamp(0, 12) + 1} • ñawpaqman puriy',
                         ),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -1186,7 +1210,7 @@ class _RoutePageState extends State<RoutePage> {
                                 ? text('🏆 Desafío final', '🏆 Tukuy atipay')
                                 : text(
                                     'Tramo ${start ~/ 3 + 1} · ${RouteNode.forGrade(grade)[start].area}',
-                                    'Tramo ${start ~/ 3 + 1} · ${RouteNode.forGrade(grade)[start].area}',
+                                    '${start ~/ 3 + 1} kaq t’aqa · ${areaLabel(RouteNode.forGrade(grade)[start].area, text)}',
                                   ),
                             style: const TextStyle(
                               color: Colors.white,
@@ -1322,7 +1346,7 @@ class _RoutePageState extends State<RoutePage> {
                                     vertical: 3,
                                   ),
                                   child: Text(
-                                    node.title,
+                                    routeNodeLabel(node, text),
                                     maxLines: 1,
                                     overflow: TextOverflow.ellipsis,
                                     style: TextStyle(
@@ -1394,7 +1418,7 @@ class _LessonPageState extends State<LessonPage> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: Text(widget.node.title)),
+    appBar: AppBar(title: Text(routeNodeLabel(widget.node, widget.text))),
     body: FutureBuilder<CurriculumBank>(
       future: widget.bank,
       builder: (context, snapshot) {
@@ -1496,7 +1520,7 @@ class _LessonPageState extends State<LessonPage> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    question.area,
+                    areaLabel(question.area, widget.text),
                     style: Theme.of(context).textTheme.labelLarge,
                   ),
                   const SizedBox(height: 10),
@@ -1815,7 +1839,7 @@ class _TutorPageState extends State<TutorPage> {
                   Text(
                     widget.text(
                       'Tutor $subject • ${widget.school?.district ?? 'Rural'}',
-                      'Yachachiq $subject • ${widget.school?.district ?? 'Ayllu'}',
+                      'Yachachiq ${areaLabel(subject, widget.text)} • ${widget.school?.district ?? 'Ayllu'}',
                     ),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
@@ -1826,7 +1850,7 @@ class _TutorPageState extends State<TutorPage> {
                   Text(
                     widget.text(
                       'Pregúntame sobre $subject',
-                      'Tapukuway $subject',
+                      '${areaLabel(subject, widget.text)} yachaymanta tapukuway',
                     ),
                   ),
                 ],
@@ -1962,7 +1986,7 @@ class _TutorPageState extends State<TutorPage> {
                       Text(
                         widget.text(
                           'Pregúntame sobre $subject. Adapto los ejemplos a ${widget.school?.name ?? 'tu colegio'} sin internet.',
-                          '$subject yachaymanta tapukuway.',
+                          '${areaLabel(subject, widget.text)} yachaymanta tapukuway.',
                         ),
                       ),
                     ],
@@ -2006,29 +2030,30 @@ class _TutorPageState extends State<TutorPage> {
           ],
         ),
       ),
-      SizedBox(
-        height: 44,
-        child: ListView(
-          scrollDirection: Axis.horizontal,
-          padding: const EdgeInsets.symmetric(horizontal: 12),
-          children:
-              [
-                    'Área de una chacra de 12m × 8m',
-                    '¿Cómo funcionan los paneles solares?',
-                    'Explícamelo en Quechua',
-                  ]
-                  .map(
-                    (prompt) => Padding(
-                      padding: const EdgeInsets.only(right: 7),
-                      child: ActionChip(
-                        label: Text(prompt),
-                        onPressed: () => input.text = prompt,
+      if (widget.text('', 'qu') != 'qu')
+        SizedBox(
+          height: 44,
+          child: ListView(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.symmetric(horizontal: 12),
+            children:
+                [
+                      'Área de una chacra de 12m × 8m',
+                      '¿Cómo funcionan los paneles solares?',
+                      'Explícamelo en Quechua',
+                    ]
+                    .map(
+                      (prompt) => Padding(
+                        padding: const EdgeInsets.only(right: 7),
+                        child: ActionChip(
+                          label: Text(prompt),
+                          onPressed: () => input.text = prompt,
+                        ),
                       ),
-                    ),
-                  )
-                  .toList(),
+                    )
+                    .toList(),
+          ),
         ),
-      ),
       Padding(
         padding: const EdgeInsets.all(12),
         child: Row(
@@ -2209,7 +2234,10 @@ class _ChallengesPageState extends State<ChallengesPage> {
                 backgroundColor: const Color(0xFF8B3D12),
                 side: BorderSide.none,
                 label: Text(
-                  '★ ${widget.points} pts',
+                  widget.text(
+                    '★ ${widget.points} pts',
+                    '★ ${widget.points} yupaykuna',
+                  ),
                   style: const TextStyle(
                     color: Color(0xFFFFD166),
                     fontWeight: FontWeight.bold,
@@ -2228,7 +2256,7 @@ class _ChallengesPageState extends State<ChallengesPage> {
                   Padding(
                     padding: const EdgeInsets.only(right: 8),
                     child: _PracticeChip(
-                      label: Text(area),
+                      label: Text(areaLabel(area, widget.text)),
                       selected: subject == area,
                       onSelected: () => selectSubject(area),
                     ),
@@ -2357,7 +2385,7 @@ class _ChallengesPageState extends State<ChallengesPage> {
                         backgroundColor: const Color(0xFF132B40),
                         side: BorderSide.none,
                         label: Text(
-                          question.area,
+                          areaLabel(question.area, widget.text),
                           style: const TextStyle(color: Color(0xFF3B82F6)),
                         ),
                       ),
