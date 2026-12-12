@@ -634,27 +634,31 @@ class _WasiTutorState extends State<WasiTutor> {
                         ),
                       ],
                     ),
+                    // Scaffold, no ColoredBox: la pagina superpuesta necesita
+                    // contexto Material para heredar color de texto y SafeArea.
                     if (reading)
                       Positioned.fill(
-                        child: ColoredBox(
-                          color: Theme.of(context).scaffoldBackgroundColor,
-                          child: ReadingPage(
-                            text: t,
-                            back: () => setState(() => reading = false),
-                            localAi: localAi,
-                            school: selectedSchool,
-                            voiceEnabled: voiceEnabled && !quechua,
+                        child: Scaffold(
+                          body: SafeArea(
+                            child: ReadingPage(
+                              text: t,
+                              back: () => setState(() => reading = false),
+                              localAi: localAi,
+                              school: selectedSchool,
+                              voiceEnabled: voiceEnabled && !quechua,
+                            ),
                           ),
                         ),
                       ),
                     if (offlinePackage)
                       Positioned.fill(
-                        child: ColoredBox(
-                          color: Theme.of(context).scaffoldBackgroundColor,
-                          child: OfflinePackagePage(
-                            text: t,
-                            back: () => setState(() => offlinePackage = false),
-                            localAi: localAi,
+                        child: Scaffold(
+                          body: SafeArea(
+                            child: OfflinePackagePage(
+                              text: t,
+                              back: () => setState(() => offlinePackage = false),
+                              localAi: localAi,
+                            ),
                           ),
                         ),
                       ),
