@@ -1,0 +1,246 @@
+[
+  {
+    "title": "Contamos semillas hasta diez",
+    "objective": "Contar hasta diez objetos sin saltar ni repetir ninguno.",
+    "explanation": "Señala cada semilla una sola vez y di un número: uno, dos, tres… El último número te dice cuántas semillas hay.",
+    "example": "Ana tiene estas semillas: ● ● ●. Las señala: uno, dos, tres. Tiene 3 semillas.",
+    "guidedPractice": "Prueba con tus dedos: muestra cuatro. Toca cada dedo una vez mientras cuentas. ¿Llegaste a cuatro?",
+    "learned": "Ahora puedo contar un grupo de hasta diez objetos, uno por uno.",
+    "id": "g1.math.es.quantity.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, cantidad, primer grado: conteo y representación de cantidades. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "¿Cuántas semillas hay?\n\n● ● ●",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuenta una vez cada punto. Hay 3 semillas."
+      },
+      {
+        "prompt": "¿Cuántas semillas hay?\n\n● ● ● ● ●",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cuenta una vez cada punto. Hay 5 semillas."
+      },
+      {
+        "prompt": "¿Cuántas semillas hay?\n\n● ●",
+        "options": [
+          "10",
+          "1",
+          "2",
+          "3"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cuenta una vez cada punto. Hay 2 semillas."
+      },
+      {
+        "prompt": "¿Cuántas semillas hay?\n\n● ● ● ● ● ● ●",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cuenta una vez cada punto. Hay 7 semillas."
+      },
+      {
+        "prompt": "¿Cuántas semillas hay?\n\n● ● ● ●",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuenta una vez cada punto. Hay 4 semillas."
+      },
+      {
+        "prompt": "¿Cuántas semillas hay?\n\n● ● ● ● ● ● ● ●",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cuenta una vez cada punto. Hay 8 semillas."
+      },
+      {
+        "prompt": "¿Cuántas semillas hay?\n\n●",
+        "options": [
+          "9",
+          "10",
+          "1",
+          "2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cuenta una vez cada punto. Hay 1 semillas."
+      },
+      {
+        "prompt": "¿Cuántas semillas hay?\n\n● ● ● ● ● ●",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cuenta una vez cada punto. Hay 6 semillas."
+      },
+      {
+        "prompt": "¿Cuántas semillas hay?\n\n● ● ● ● ● ● ● ● ● ●",
+        "options": [
+          "10",
+          "1",
+          "2",
+          "3"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cuenta una vez cada punto. Hay 10 semillas."
+      },
+      {
+        "prompt": "¿Cuántas semillas hay?\n\n● ● ● ● ● ● ● ● ●",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "1"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cuenta una vez cada punto. Hay 9 semillas."
+      }
+    ]
+  },
+  {
+    "title": "Muhukunata chunkakama yupasun",
+    "objective": "Chunkakama yupay, mana saqispa nitaq kutipaspa.",
+    "explanation": "Sapa muhuta huk kutillata rikuchiy, hinaspa yupay: huk, iskay, kimsa… Qhipa yupayqa hayka muhu kasqanta willasunki.",
+    "example": "Anapa muhunkuna: ● ● ●. Rikuchispa yupan: huk, iskay, kimsa. 3 muhuyuqmi.",
+    "guidedPractice": "Tawa ruk’anaykita rikuchiy. Sapa ruk’anata huk kutillata llamispa yupay. Tawaman chayarqankichu?",
+    "learned": "Kunanqa chunkakama kaqkunata hukmanta hukmanta yupayta atini.",
+    "id": "g1.math.qu.quantity.l02",
+    "curricularReference": "https://www.minedu.gob.pe/curriculo/pdf/programa-nivel-primaria-ebr.pdf#page=140 — Matemática, cantidad, primer grado: conteo y representación de cantidades. Actividad original de prototipo.",
+    "questions": [
+      {
+        "prompt": "Hayka muhukunataq kachkan?\n\n● ● ●",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sapa chikuta huk kutillata yupay. 3 muhukuna kachkan."
+      },
+      {
+        "prompt": "Hayka muhukunataq kachkan?\n\n● ● ● ● ●",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sapa chikuta huk kutillata yupay. 5 muhukuna kachkan."
+      },
+      {
+        "prompt": "Hayka muhukunataq kachkan?\n\n● ●",
+        "options": [
+          "10",
+          "1",
+          "2",
+          "3"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sapa chikuta huk kutillata yupay. 2 muhukuna kachkan."
+      },
+      {
+        "prompt": "Hayka muhukunataq kachkan?\n\n● ● ● ● ● ● ●",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sapa chikuta huk kutillata yupay. 7 muhukuna kachkan."
+      },
+      {
+        "prompt": "Hayka muhukunataq kachkan?\n\n● ● ● ●",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sapa chikuta huk kutillata yupay. 4 muhukuna kachkan."
+      },
+      {
+        "prompt": "Hayka muhukunataq kachkan?\n\n● ● ● ● ● ● ● ●",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sapa chikuta huk kutillata yupay. 8 muhukuna kachkan."
+      },
+      {
+        "prompt": "Hayka muhukunataq kachkan?\n\n●",
+        "options": [
+          "9",
+          "10",
+          "1",
+          "2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sapa chikuta huk kutillata yupay. 1 muhukuna kachkan."
+      },
+      {
+        "prompt": "Hayka muhukunataq kachkan?\n\n● ● ● ● ● ●",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sapa chikuta huk kutillata yupay. 6 muhukuna kachkan."
+      },
+      {
+        "prompt": "Hayka muhukunataq kachkan?\n\n● ● ● ● ● ● ● ● ● ●",
+        "options": [
+          "10",
+          "1",
+          "2",
+          "3"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sapa chikuta huk kutillata yupay. 10 muhukuna kachkan."
+      },
+      {
+        "prompt": "Hayka muhukunataq kachkan?\n\n● ● ● ● ● ● ● ● ●",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "1"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sapa chikuta huk kutillata yupay. 9 muhukuna kachkan."
+      }
+    ]
+  }
+]

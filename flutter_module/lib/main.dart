@@ -7,9 +7,14 @@ import 'curriculum.dart';
 import 'local_ai.dart';
 import 'local_state.dart';
 import 'learning_catalog.dart';
+import 'learning_content.dart';
 import 'learning_route.dart';
 
-void main() => runApp(const WasiTutor());
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await loadLearningContent();
+  runApp(const WasiTutor());
+}
 
 const forest = Color(0xFF1B4332);
 const surface = Color(0xFF102019);

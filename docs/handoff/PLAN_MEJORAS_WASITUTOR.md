@@ -138,3 +138,8 @@ Se preservan los acuerdos de fase 2 y 3. La integración selectiva del tutor y s
 ### Ajuste de regreso por suspensión (12/12/2026)
 
 Por indicación del usuario, el regreso tras 5–10 segundos ya no muestra carga. Se quitó la carga duplicada de Flutter y Android solo muestra la pantalla de regreso tras 5 minutos continuos en segundo plano. Se mantiene el arranque inicial. Se repitieron 6 pruebas Flutter afectadas; análisis limpio, 33 pruebas Kotlin aprobadas y APK recompilado. Guía y huella actualizadas en `INTEGRACION_COMPANERO.md` y `ENTREGA_INTEGRACION.json`. Pendiente validación manual: regreso a los 10 segundos, tras 5 minutos y conservación de pantalla/perfil.
+
+
+## Lote 3.2.1 · 12/12/2026
+
+[Base cooperativa](DESARROLLO_COOPERATIVO.md) preparada con paquetes JSON por grado y curso, muestra ES/QU y validador. Ver [estado del equipo](ESTADO_COOPERATIVO.md). 3.3, 3.4 y 3.5 pueden avanzar en paralelo. Validación manual pendiente.
