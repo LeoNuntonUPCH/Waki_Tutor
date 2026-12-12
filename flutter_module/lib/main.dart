@@ -59,6 +59,8 @@ class _WasiTutorState extends State<WasiTutor> {
   int tab = 0;
   int grade = 1;
   String studentName = '';
+  String activeProfileId = 'legacy';
+  final List<StudentProfile> profiles = [];
   bool quechua = false;
   bool dark = true;
   bool voiceEnabled = true;
@@ -119,6 +121,30 @@ class _WasiTutorState extends State<WasiTutor> {
           : await School.loadDemoSchools();
       if (!mounted) return;
       setState(() {
+        profiles
+          ..clear()
+          ..addAll(
+            saved.profiles.isEmpty
+                ? [
+                    StudentProfile(
+                      id: 'legacy',
+                      name: saved.studentName,
+                      schoolCode: saved.schoolCode,
+                      grade: saved.grade,
+                      completed: saved.completed,
+                      earnedStars: saved.earnedStars,
+                      answered: saved.answered,
+                      correct: saved.correct,
+                      streak: saved.streak,
+                      lastStudyDate: saved.lastStudyDate,
+                      bonusWon: saved.bonusWon,
+                      quizPoints: saved.quizPoints,
+                      tutorMessages: saved.tutorMessages,
+                    ),
+                  ]
+                : saved.profiles,
+          );
+        activeProfileId = saved.activeProfileId ?? profiles.first.id;
         studentName = saved.studentName;
         selectedSchool =
             widget.initialSchool ??
@@ -137,6 +163,9 @@ class _WasiTutorState extends State<WasiTutor> {
         lastStudyDate = saved.lastStudyDate;
         bonusWon = saved.bonusWon;
         quizPoints = saved.quizPoints;
+        tutorMessages
+          ..clear()
+          ..addAll(saved.tutorMessages);
       });
       await curriculum;
     } catch (error) {
@@ -147,6 +176,27 @@ class _WasiTutorState extends State<WasiTutor> {
   }
 
   void saveState() {
+    final profile = StudentProfile(
+      id: activeProfileId,
+      name: studentName,
+      schoolCode: selectedSchool?.code,
+      grade: grade,
+      completed: Map.of(completedLessons),
+      earnedStars: Map.of(earnedStars),
+      answered: answered,
+      correct: correctAnswers,
+      streak: streak,
+      lastStudyDate: lastStudyDate,
+      bonusWon: bonusWon,
+      quizPoints: quizPoints,
+      tutorMessages: List.of(tutorMessages),
+    );
+    final index = profiles.indexWhere((item) => item.id == activeProfileId);
+    if (index < 0) {
+      profiles.add(profile);
+    } else {
+      profiles[index] = profile;
+    }
     final snapshot = LocalState(
       studentName: studentName,
       schoolCode: selectedSchool?.code,
@@ -162,6 +212,9 @@ class _WasiTutorState extends State<WasiTutor> {
       lastStudyDate: lastStudyDate,
       bonusWon: bonusWon,
       quizPoints: quizPoints,
+      tutorMessages: List.of(tutorMessages),
+      activeProfileId: activeProfileId,
+      profiles: List.of(profiles),
     );
     pendingSave = pendingSave
         .then((_) => stateStore.save(snapshot))
@@ -173,6 +226,126 @@ class _WasiTutorState extends State<WasiTutor> {
   void changeState(VoidCallback change) {
     setState(change);
     saveState();
+  }
+
+  Future<void> switchProfile(String id) async {
+    if (id == activeProfileId) return;
+    final profile = profiles.where((item) => item.id == id).firstOrNull;
+    if (profile == null) return;
+    saveState();
+    final schools = profile.schoolCode == null
+        ? const <School>[]
+        : await School.loadDemoSchools();
+    if (!mounted) return;
+    setState(() {
+      activeProfileId = id;
+      studentName = profile.name;
+      selectedSchool = schools
+          .where((item) => item.code == profile.schoolCode)
+          .firstOrNull;
+      grade = profile.grade;
+      completedLessons
+        ..clear()
+        ..addAll(profile.completed);
+      earnedStars
+        ..clear()
+        ..addAll(profile.earnedStars);
+      answered = profile.answered;
+      correctAnswers = profile.correct;
+      streak = profile.streak;
+      lastStudyDate = profile.lastStudyDate;
+      bonusWon = profile.bonusWon;
+      quizPoints = profile.quizPoints;
+      tutorMessages
+        ..clear()
+        ..addAll(profile.tutorMessages);
+      tab = 0;
+      reading = false;
+      offlinePackage = false;
+    });
+    saveState();
+  }
+
+  Future<void> manageProfiles() async {
+    final choice = await showModalBottomSheet<String>(
+      context: navigatorKey.currentContext!,
+      builder: (context) => SafeArea(
+        child: ListView(
+          shrinkWrap: true,
+          children: [
+            Padding(
+              padding: const EdgeInsets.all(16),
+              child: Text(t('Elige tu perfil', 'Sutiykita akllay')),
+            ),
+            for (final profile in profiles)
+              ListTile(
+                leading: const Icon(Icons.person_outline),
+                title: Text(
+                  profile.name.isEmpty
+                      ? t('Sin nombre', 'Mana sutiyuq')
+                      : profile.name,
+                ),
+                trailing: profile.id == activeProfileId
+                    ? const Icon(Icons.check)
+                    : null,
+                onTap: () => Navigator.pop(context, profile.id),
+              ),
+            ListTile(
+              leading: const Icon(Icons.person_add_alt_1),
+              title: Text(t('Añadir perfil', 'Musuq sutita churay')),
+              onTap: () => Navigator.pop(context, '__add__'),
+            ),
+          ],
+        ),
+      ),
+    );
+    if (!mounted || choice == null) return;
+    if (choice != '__add__') {
+      await switchProfile(choice);
+      return;
+    }
+    var draft = '';
+    final name = await showDialog<String>(
+      context: navigatorKey.currentContext!,
+      builder: (context) => AlertDialog(
+        title: Text(t('Nuevo perfil', 'Musuq suti')),
+        content: TextField(
+          autofocus: true,
+          maxLength: 40,
+          onChanged: (value) => draft = value,
+          decoration: InputDecoration(labelText: t('Nombre', 'Suti')),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: Text(t('Cancelar', 'Mana')),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(context, draft.trim()),
+            child: Text(t('Crear', 'Kamay')),
+          ),
+        ],
+      ),
+    );
+    if (!mounted || name == null) return;
+    if (name.isEmpty ||
+        profiles.any((item) => item.name.toLowerCase() == name.toLowerCase())) {
+      ScaffoldMessenger.of(navigatorKey.currentContext!).showSnackBar(
+        SnackBar(
+          content: Text(
+            t('Escribe un nombre distinto.', 'Huk sutita qillqay.'),
+          ),
+        ),
+      );
+      return;
+    }
+    saveState();
+    var id = DateTime.now().microsecondsSinceEpoch.toString();
+    while (profiles.any((item) => item.id == id)) {
+      id = '${id}_1';
+    }
+    profiles.add(StudentProfile(id: id, name: name));
+    await switchProfile(id);
   }
 
   void toggleVoice() {
@@ -282,6 +455,7 @@ class _WasiTutorState extends State<WasiTutor> {
                 child: Stack(
                   children: [
                     IndexedStack(
+                      key: ValueKey(activeProfileId),
                       index: tab,
                       children: [
                         HomePage(
@@ -312,6 +486,7 @@ class _WasiTutorState extends State<WasiTutor> {
                           }),
                           saveName: (name) =>
                               changeState(() => studentName = name),
+                          manageProfiles: manageProfiles,
                           route: () => setState(() => tab = 1),
                           tutor: () => setState(() => tab = 2),
                           reading: () => setState(() => reading = true),
@@ -386,8 +561,8 @@ class _WasiTutorState extends State<WasiTutor> {
                           voiceEnabled: voiceEnabled && !quechua,
                           messages: tutorMessages,
                           onMessage: (message) =>
-                              setState(() => tutorMessages.add(message)),
-                          onClearChat: () => setState(tutorMessages.clear),
+                              changeState(() => tutorMessages.add(message)),
+                          onClearChat: () => changeState(tutorMessages.clear),
                           openModelSetup: () =>
                               setState(() => offlinePackage = true),
                         ),
@@ -554,6 +729,7 @@ class HomePage extends StatelessWidget {
     required this.selectSchool,
     required this.changeGrade,
     required this.saveName,
+    required this.manageProfiles,
     required this.route,
     required this.tutor,
     required this.reading,
@@ -570,6 +746,7 @@ class HomePage extends StatelessWidget {
   final VoidCallback selectSchool;
   final ValueChanged<int> changeGrade;
   final ValueChanged<String> saveName;
+  final VoidCallback manageProfiles;
   final VoidCallback route, tutor, reading, offlinePackage, pending;
 
   Future<void> editName(BuildContext context) async {
@@ -772,6 +949,14 @@ class HomePage extends StatelessWidget {
                 ),
               ],
             ),
+            Align(
+              alignment: Alignment.centerRight,
+              child: TextButton.icon(
+                onPressed: manageProfiles,
+                icon: const Icon(Icons.people_outline, size: 18),
+                label: Text(text('Cambiar perfil', 'Sutita tikray')),
+              ),
+            ),
             const SizedBox(height: 12),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
@@ -887,7 +1072,12 @@ class HomePage extends StatelessWidget {
       ),
       _Link(
         Icons.school_outlined,
-        selectedSchool?.name ?? text('Elegir colegio', 'Yachay wasita akllay'),
+        selectedSchool == null
+            ? text('Elegir colegio de ejemplo', 'Rikuchiy yachay wasita akllay')
+            : text(
+                'Colegio de ejemplo: ${selectedSchool!.name}',
+                'Rikuchiy yachay wasi: ${selectedSchool!.name}',
+              ),
         selectSchool,
       ),
       _Link(

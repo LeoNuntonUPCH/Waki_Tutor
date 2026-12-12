@@ -113,6 +113,8 @@ void main() {
       250,
       scrollable: find.byType(Scrollable).first,
     );
+    await tester.drag(find.byType(ListView).first, const Offset(0, -160));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Ñawinchaykuna'));
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
@@ -143,13 +145,13 @@ void main() {
     );
     await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
-      find.text('Elegir colegio'),
+      find.text('Elegir colegio de ejemplo'),
       250,
       scrollable: find.byType(Scrollable).first,
     );
     await tester.drag(find.byType(ListView).first, const Offset(0, -180));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Elegir colegio'));
+    await tester.tap(find.text('Elegir colegio de ejemplo'));
     await tester.pumpAndSettle();
     expect(
       find.text('Colegios de ejemplo incluidos sin internet'),
@@ -352,7 +354,9 @@ void main() {
     expect(find.text('Respuesta local de prueba'), findsOneWidget);
     expect(find.text('Pregúntame sobre Ciencia'), findsOneWidget);
     expect(
-      tester.widget<FilterChip>(find.widgetWithText(FilterChip, 'Ciencia')).selected,
+      tester
+          .widget<FilterChip>(find.widgetWithText(FilterChip, 'Ciencia'))
+          .selected,
       isTrue,
     );
     await tester.tap(find.byIcon(Icons.delete_sweep_outlined));
@@ -466,5 +470,57 @@ void main() {
     await tester.tap(find.byIcon(Icons.emoji_events_outlined).last);
     await tester.pumpAndSettle();
     expect(find.text('★ 10 pts'), findsOneWidget);
+  });
+
+  testWidgets('switching profiles keeps saved activity separate', (
+    tester,
+  ) async {
+    final store = MemoryLocalStateStore()
+      ..value = const LocalState(
+        studentName: 'Ana',
+        completed: {1: 2},
+        quizPoints: 20,
+        tutorMessages: [('student', 'Mi pregunta')],
+      );
+    await tester.pumpWidget(
+      WasiTutor(curriculumBank: Future.value(realBank), stateStore: store),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Ana'), findsOneWidget);
+    expect(find.textContaining('2 / 78 paradas'), findsOneWidget);
+
+    await tester.tap(find.text('Cambiar perfil'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Añadir perfil'));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField).last, 'Luis');
+    await tester.tap(find.text('Crear'));
+    await tester.pumpAndSettle();
+    expect(find.text('Luis'), findsOneWidget);
+    expect(find.textContaining('0 / 78 paradas'), findsOneWidget);
+    expect(store.value.quizPoints, 0);
+    expect(store.value.profiles, hasLength(2));
+
+    await tester.tap(find.text('Cambiar perfil'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Ana').last);
+    await tester.pumpAndSettle();
+    expect(find.textContaining('2 / 78 paradas'), findsOneWidget);
+    expect(store.value.quizPoints, 20);
+    expect(store.value.tutorMessages, [('student', 'Mi pregunta')]);
+
+    await tester.pumpWidget(const SizedBox());
+    await tester.pumpWidget(
+      WasiTutor(curriculumBank: Future.value(realBank), stateStore: store),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Ana'), findsOneWidget);
+    expect(find.textContaining('2 / 78 paradas'), findsOneWidget);
+    await tester.tap(find.text('Cambiar perfil'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Luis').last);
+    await tester.pumpAndSettle();
+    expect(find.textContaining('0 / 78 paradas'), findsOneWidget);
+    expect(store.value.quizPoints, 0);
   });
 }

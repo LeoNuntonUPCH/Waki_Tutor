@@ -2,6 +2,91 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+class StudentProfile {
+  const StudentProfile({
+    required this.id,
+    required this.name,
+    this.schoolCode,
+    this.grade = 1,
+    this.completed = const {},
+    this.earnedStars = const {},
+    this.answered = 0,
+    this.correct = 0,
+    this.streak = 0,
+    this.lastStudyDate,
+    this.bonusWon = 0,
+    this.quizPoints = 0,
+    this.tutorMessages = const [],
+  });
+
+  final String id;
+  final String name;
+  final String? schoolCode;
+  final int grade;
+  final Map<int, int> completed;
+  final Map<String, int> earnedStars;
+  final int answered;
+  final int correct;
+  final int streak;
+  final String? lastStudyDate;
+  final int bonusWon;
+  final int quizPoints;
+  final List<(String, String)> tutorMessages;
+
+  factory StudentProfile.fromJson(Map<String, dynamic> data) => StudentProfile(
+    id: data['id'] as String,
+    name: data['name'] as String? ?? '',
+    schoolCode: data['schoolCode'] as String?,
+    grade: (data['grade'] as int? ?? 1).clamp(1, 6),
+    completed: {
+      for (final entry
+          in (data['completed'] as Map<String, dynamic>? ?? {}).entries)
+        if (int.tryParse(entry.key) != null)
+          int.parse(entry.key): (entry.value as int).clamp(0, 13),
+    },
+    earnedStars: {
+      for (final entry
+          in (data['earnedStars'] as Map<String, dynamic>? ?? {}).entries)
+        entry.key: (entry.value as int).clamp(0, 3),
+    },
+    answered: (data['answered'] as int? ?? 0).clamp(0, 1000000),
+    correct: (data['correct'] as int? ?? 0).clamp(0, 1000000),
+    streak: (data['streak'] as int? ?? 0).clamp(0, 1000000),
+    lastStudyDate: data['lastStudyDate'] as String?,
+    bonusWon: (data['bonusWon'] as int? ?? 0).clamp(0, 1000000),
+    quizPoints: (data['quizPoints'] as int? ?? 0).clamp(0, 1000000),
+    tutorMessages: [
+      for (final message in data['tutorMessages'] as List<dynamic>? ?? [])
+        if (message is Map<String, dynamic>)
+          (
+            message['role'] as String? ?? 'tutor',
+            message['text'] as String? ?? '',
+          ),
+    ],
+  );
+
+  Map<String, dynamic> toJson() => {
+    'id': id,
+    'name': name,
+    'schoolCode': schoolCode,
+    'grade': grade,
+    'completed': {
+      for (final entry in completed.entries) '${entry.key}': entry.value,
+    },
+    'earnedStars': earnedStars,
+    'answered': answered,
+    'correct': correct,
+    'streak': streak,
+    'lastStudyDate': lastStudyDate,
+    'bonusWon': bonusWon,
+    'quizPoints': quizPoints,
+    'tutorMessages': [
+      for (final message in tutorMessages)
+        {'role': message.$1, 'text': message.$2},
+    ],
+  };
+}
+
 class LocalState {
   const LocalState({
     this.studentName = '',
@@ -18,8 +103,12 @@ class LocalState {
     this.lastStudyDate,
     this.bonusWon = 0,
     this.quizPoints = 0,
+    this.tutorMessages = const [],
+    this.activeProfileId,
+    this.profiles = const [],
   });
 
+  // Active-profile mirrors support the existing screen and test interfaces.
   final String studentName;
   final String? schoolCode;
   final int grade;
@@ -34,60 +123,95 @@ class LocalState {
   final String? lastStudyDate;
   final int bonusWon;
   final int quizPoints;
+  final List<(String, String)> tutorMessages;
+  final String? activeProfileId;
+  final List<StudentProfile> profiles;
 
-  factory LocalState.fromJson(Map<String, dynamic> data) => LocalState(
-    studentName: data['studentName'] as String? ?? '',
-    schoolCode: data['schoolCode'] as String?,
-    grade: (data['grade'] as int? ?? 1).clamp(1, 6),
-    quechua: data['quechua'] as bool? ?? false,
-    dark: data['dark'] as bool? ?? true,
-    voiceEnabled: data['voiceEnabled'] as bool? ?? true,
-    completed: {
-      for (final entry
-          in (data['completed'] as Map<String, dynamic>? ?? {}).entries)
-        int.parse(entry.key): (entry.value as int).clamp(0, 13),
-    },
-    earnedStars: {
-      for (final entry
-          in (data['earnedStars'] as Map<String, dynamic>? ?? {}).entries)
-        entry.key: (entry.value as int).clamp(0, 3),
-    },
-    answered: (data['answered'] as int? ?? 0).clamp(0, 1000000),
-    correct: (data['correct'] as int? ?? 0).clamp(0, 1000000),
-    streak: (data['streak'] as int? ?? 0).clamp(0, 1000000),
-    lastStudyDate: data['lastStudyDate'] as String?,
-    bonusWon: (data['bonusWon'] as int? ?? 0).clamp(0, 1000000),
-    quizPoints: (data['quizPoints'] as int? ?? 0).clamp(0, 1000000),
-  );
+  factory LocalState.fromJson(Map<String, dynamic> data) {
+    if (data['profiles'] case final List<dynamic> rawProfiles) {
+      final profiles = [
+        for (final item in rawProfiles)
+          if (item is Map<String, dynamic>) StudentProfile.fromJson(item),
+      ];
+      if (profiles.isNotEmpty) {
+        final requested = data['activeProfileId'] as String?;
+        final active =
+            profiles.where((profile) => profile.id == requested).firstOrNull ??
+            profiles.first;
+        return LocalState(
+          studentName: active.name,
+          schoolCode: active.schoolCode,
+          grade: active.grade,
+          quechua: data['quechua'] as bool? ?? false,
+          dark: data['dark'] as bool? ?? true,
+          voiceEnabled: data['voiceEnabled'] as bool? ?? true,
+          completed: active.completed,
+          earnedStars: active.earnedStars,
+          answered: active.answered,
+          correct: active.correct,
+          streak: active.streak,
+          lastStudyDate: active.lastStudyDate,
+          bonusWon: active.bonusWon,
+          quizPoints: active.quizPoints,
+          tutorMessages: active.tutorMessages,
+          activeProfileId: active.id,
+          profiles: profiles,
+        );
+      }
+    }
+    final legacy = StudentProfile.fromJson({
+      ...data,
+      'id': 'legacy',
+      'name': data['studentName'] as String? ?? '',
+    });
+    return LocalState(
+      studentName: legacy.name,
+      schoolCode: legacy.schoolCode,
+      grade: legacy.grade,
+      quechua: data['quechua'] as bool? ?? false,
+      dark: data['dark'] as bool? ?? true,
+      voiceEnabled: data['voiceEnabled'] as bool? ?? true,
+      completed: legacy.completed,
+      earnedStars: legacy.earnedStars,
+      answered: legacy.answered,
+      correct: legacy.correct,
+      streak: legacy.streak,
+      lastStudyDate: legacy.lastStudyDate,
+      bonusWon: legacy.bonusWon,
+      quizPoints: legacy.quizPoints,
+      activeProfileId: legacy.id,
+      profiles: [legacy],
+    );
+  }
 
   Map<String, dynamic> toJson() => {
-    'studentName': studentName,
-    'schoolCode': schoolCode,
-    'grade': grade,
+    'version': 2,
+    'activeProfileId': activeProfileId,
+    'profiles': [for (final profile in profiles) profile.toJson()],
     'quechua': quechua,
     'dark': dark,
     'voiceEnabled': voiceEnabled,
-    'completed': {
-      for (final entry in completed.entries) '${entry.key}': entry.value,
-    },
-    'earnedStars': earnedStars,
-    'answered': answered,
-    'correct': correct,
-    'streak': streak,
-    'lastStudyDate': lastStudyDate,
-    'bonusWon': bonusWon,
-    'quizPoints': quizPoints,
   };
 }
 
 class LocalStateStore {
   const LocalStateStore();
-  static const _key = 'wasitutor.flutter.state.v1';
+  static const _legacyKey = 'wasitutor.flutter.state.v1';
+  static const _key = 'wasitutor.flutter.state.v2';
 
   Future<LocalState> load() async {
-    final raw = await SharedPreferencesAsync().getString(_key);
-    if (raw == null) return const LocalState();
-    return LocalState.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+    final preferences = SharedPreferencesAsync();
+    final current = await preferences.getString(_key);
+    if (current != null) {
+      return LocalState.fromJson(jsonDecode(current) as Map<String, dynamic>);
+    }
+    final legacy = await preferences.getString(_legacyKey);
+    if (legacy == null) return const LocalState();
+    final migrated = LocalState.fromJson(
+      jsonDecode(legacy) as Map<String, dynamic>,
+    );
+    await save(migrated);
+    return migrated;
   }
 
   Future<void> save(LocalState state) =>
