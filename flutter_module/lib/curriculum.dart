@@ -1,6 +1,11 @@
 import 'dart:convert';
+import 'dart:math';
 
 import 'package:flutter/services.dart';
+
+/// Clave con la que se guarda el avance a medias de una parada.
+String routeNodeKey(RouteNode node) =>
+    node.isBonus ? '${node.grade}:bonus' : '${node.grade}:${node.index}';
 
 const routeAreas = ['Matemática', 'Ciencia', 'Comunicación', 'Personal Social'];
 
@@ -186,22 +191,26 @@ class CurriculumBank {
     return ordered.skip(start).take(5).toList();
   }
 
+  /// Todas las preguntas del filtro, en orden de dificultad creciente.
+  ///
+  /// Antes devolvia cinco preguntas en ciclo infinito, asi que el estudiante
+  /// no podia terminar una seleccion ni saber cuantas le faltaban. A partir
+  /// de [round] > 0 el mismo conjunto se baraja para repasar sin repetir orden.
   List<RouteQuestion> practiceQuestions({
     required int grade,
     required String area,
     int? difficulty,
-    int count = 5,
-    int offset = 0,
+    int round = 0,
   }) {
     final pool = byGrade[grade]?[area] ?? const <RouteQuestion>[];
     final filtered = difficulty == null
-        ? ([...pool]..sort((a, b) => a.difficulty.compareTo(b.difficulty)))
+        ? [...pool]
         : pool.where((question) => question.difficulty == difficulty).toList();
     if (filtered.isEmpty) return const [];
-    return List.generate(
-      count.clamp(0, filtered.length),
-      (index) => filtered[(offset + index) % filtered.length],
-      growable: false,
+    filtered.sort((a, b) => a.difficulty.compareTo(b.difficulty));
+    if (round <= 0) return List.unmodifiable(filtered);
+    return List.unmodifiable(
+      [...filtered]..shuffle(Random(grade * 97 + area.length * 13 + round)),
     );
   }
 }
