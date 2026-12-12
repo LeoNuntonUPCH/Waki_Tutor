@@ -171,3 +171,10 @@ Por indicación del usuario, el regreso tras 5–10 segundos ya no muestra carga
 ## Lote 3.2.1 · 12/12/2026
 
 [Base cooperativa](DESARROLLO_COOPERATIVO.md) preparada con paquetes JSON por grado y curso, muestra ES/QU y validador. Ver [estado del equipo](ESTADO_COOPERATIVO.md). 3.3, 3.4 y 3.5 pueden avanzar en paralelo. Validación manual pendiente.
+
+## 12/12/2026 · Lote 3.5
+
+- Comprobación técnica en feature/resultados-integracion. Análisis Flutter limpio, 14 pruebas Flutter seleccionadas y 33 pruebas Android aprobadas. Muestra de semillas, Ana 9/10 → 0/10, Carlos 5/10, reapertura, niveles y exportación PNG con canal simulado. Validador por recorrido ES/QU con 1/144 clases en primero y 0/144 en sexto.
+- Gradle assembleDebug correcto. WasiTutor_35_debug.apk SHA-256 A311AF7B62F4A615E02EDA1D6326E24BF56CABE3C233FF448DC94A2D7FC3B701.
+- Firma del APK verificada y proveedor privado limitado a cache/results/. Perfil sin nombre cubierto en QU. El emulador temporal quedó offline. Ver [pasos](PRUEBAS_35.md).
+- Aceptación del usuario el 12/12/2026 para el lote 3.5 con la muestra de semillas (83e83a8). Confirmación recibida «3.5 validado». Fase 3 abierta hasta la integración y validación del conjunto.

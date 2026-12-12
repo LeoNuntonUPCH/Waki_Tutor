@@ -1,3 +1,4 @@
+import 'results/result_card.dart';
 import 'package:flutter/material.dart';
 import 'learning_catalog.dart';
 import 'learning_content.dart';
@@ -261,6 +262,8 @@ class _CourseTrailPageState extends State<CourseTrailPage> {
       MaterialPageRoute<void>(
         builder: (_) => LearningLessonPage(
           lesson: lesson,
+          slot: slot,
+          previous: progress.latest[slot.id],
           text: widget.text,
           studentName: widget.studentName,
           onAttempt: (attempt) async {
@@ -620,11 +623,15 @@ class LearningLessonPage extends StatefulWidget {
   const LearningLessonPage({
     super.key,
     required this.lesson,
+    required this.slot,
+    required this.previous,
     required this.text,
     required this.onAttempt,
     required this.studentName,
   });
   final LearningLesson lesson;
+  final LessonSlot slot;
+  final LearningAttempt? previous;
   final LearningText text;
   final Future<void> Function(LearningAttempt) onAttempt;
   final String studentName;
@@ -692,6 +699,13 @@ class _LearningLessonPageState extends State<LearningLessonPage> {
     final t = widget.text;
     final lesson = widget.lesson;
     final question = lesson.questions[index];
+    Widget card(LearningAttempt attempt) => ResultCard(
+      attempt: attempt,
+      slot: widget.slot,
+      title: lesson.title,
+      studentName: widget.studentName,
+      text: t,
+    );
     return PopScope(
       canPop: !saving,
       child: Scaffold(
@@ -704,16 +718,7 @@ class _LearningLessonPageState extends State<LearningLessonPage> {
               if (result != null) ...[
                 const Icon(Icons.check_circle, size: 64),
                 _heading(t('¡Clase completada!', '¡Yachayta tukurqanki!')),
-                if (widget.studentName.isNotEmpty) _notice(widget.studentName),
-                _notice(t('Resultado de práctica', 'Yachay kutichiy')),
-                Text(
-                  '${result!.correct}/10 · ${result!.level}',
-                  key: const ValueKey('practice-result'),
-                  style: const TextStyle(
-                    fontSize: 36,
-                    fontWeight: FontWeight.bold,
-                  ),
-                ),
+                card(result!),
                 _notice(
                   t(
                     result!.correct < 6
@@ -749,6 +754,7 @@ class _LearningLessonPageState extends State<LearningLessonPage> {
                     t('Ya leí · practicar', 'Ñawincharqani · rurasun'),
                   ),
                 ),
+                if (widget.previous != null) card(widget.previous!),
               ] else ...[
                 Text(
                   t('Pregunta ${index + 1} de 10', 'Tapukuy ${index + 1} / 10'),

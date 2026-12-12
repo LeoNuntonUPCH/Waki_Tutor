@@ -93,6 +93,7 @@ void main() {
       expect(store.value.profiles.first.learningProgress, isNull);
       await answerRound(tester, 9);
       expect(find.text('9/10 · AD'), findsOneWidget);
+      expect(find.text('Nombre: Ana'), findsOneWidget);
       final saved = store.value.profiles.first.learningProgress!;
       expect(saved.completed, hasLength(1));
       expect(saved.latest.values.single.correct, 9);
@@ -110,6 +111,14 @@ void main() {
         findsNWidgets(3),
       );
       await tap(tester, find.byKey(const ValueKey('lesson-2-quantity')));
+      await tester.scrollUntilVisible(
+        find.text('Compartir imagen'),
+        180,
+        scrollable: find.byType(Scrollable).last,
+      );
+      expect(find.text('9/10 · AD'), findsOneWidget);
+      await tester.ensureVisible(find.byKey(const ValueKey('start-practice')));
+      await tester.pumpAndSettle();
       await answerRound(tester, 0);
       expect(find.text('0/10 · C'), findsOneWidget);
       expect(
@@ -135,7 +144,25 @@ void main() {
       await tester.pageBack();
       await tester.pumpAndSettle();
       expect(find.textContaining('Último intento'), findsNothing);
-      expect(find.byIcon(Icons.check_circle), findsNothing);
+      await tap(tester, find.byKey(const ValueKey('lesson-2-quantity')));
+      await answerRound(tester, 5);
+      expect(find.text('Nombre: Carlos'), findsOneWidget);
+      expect(find.text('5/10 · B'), findsOneWidget);
+      expect(
+        store
+            .value
+            .profiles
+            .first
+            .learningProgress!
+            .latest
+            .values
+            .single
+            .correct,
+        0,
+      );
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      expect(find.text('Último intento: 5/10 · B'), findsOneWidget);
     },
   );
 
@@ -192,6 +219,7 @@ void main() {
       expect(find.text('Kunan yachasaq…'), findsOneWidget);
       await answerRound(tester, 6);
       expect(find.text('6/10 · A'), findsOneWidget);
+      expect(find.text('Suti: Mana sutiyuq'), findsOneWidget);
       expect(tester.takeException(), isNull);
     },
   );
@@ -207,6 +235,8 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: LearningLessonPage(
+            slot: slot,
+            previous: null,
             lesson: learningLesson(slot, es)!,
             text: es,
             studentName: 'Ana',
