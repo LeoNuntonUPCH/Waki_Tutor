@@ -1277,13 +1277,17 @@ class _RoutePageState extends State<RoutePage> {
                     ),
                   ),
                   AnimatedPositioned(
-                    duration: const Duration(milliseconds: 1200),
+                    duration: const Duration(milliseconds: 2000),
                     curve: Curves.easeInOut,
-                    top: 112.0 + completed.clamp(0, 12) * 112,
+                    top: 100.0 + completed.clamp(0, 12) * 112,
                     left: completed.isEven
-                        ? constraints.maxWidth * .35
-                        : constraints.maxWidth * .55,
-                    child: const Mascot(size: 48),
+                        ? constraints.maxWidth * .51
+                        : constraints.maxWidth * .28,
+                    child: const SizedBox(
+                      width: 76,
+                      height: 88,
+                      child: CustomPaint(painter: _WalkingKawsayPainter()),
+                    ),
                   ),
                   ...List.generate(13, (index) {
                     final right = index.isOdd;
@@ -1600,6 +1604,140 @@ class _LessonPageState extends State<LessonPage> {
       },
     ),
   );
+}
+
+class _WalkingKawsayPainter extends CustomPainter {
+  const _WalkingKawsayPainter();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    canvas.save();
+    canvas.scale(size.width / 100, size.height / 100);
+    final outline = Paint()
+      ..color = const Color(0xFF4A2E1B)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 3
+      ..strokeJoin = StrokeJoin.round;
+    final wool = Paint()..color = const Color(0xFFFFF7E8);
+    final cream = Paint()..color = const Color(0xFFFFFDF8);
+    final red = Paint()..color = const Color(0xFFDC2626);
+    final amber = Paint()..color = const Color(0xFFF59E0B);
+
+    canvas.drawOval(
+      const Rect.fromLTWH(15, 91, 75, 7),
+      Paint()..color = const Color(0x441E293B),
+    );
+    for (final x in [30.0, 47.0, 66.0, 80.0]) {
+      final leg = RRect.fromRectAndRadius(
+        Rect.fromLTWH(x, 73, 10, 19),
+        const Radius.circular(4),
+      );
+      canvas.drawRRect(leg, wool);
+      canvas.drawRRect(leg, outline);
+    }
+    final tail = Path()
+      ..moveTo(80, 51)
+      ..quadraticBezierTo(96, 43, 91, 64)
+      ..quadraticBezierTo(88, 69, 83, 64)
+      ..close();
+    canvas.drawPath(tail, wool);
+    canvas.drawPath(tail, outline);
+    final body = RRect.fromRectAndRadius(
+      const Rect.fromLTWH(25, 50, 65, 32),
+      const Radius.circular(15),
+    );
+    canvas.drawRRect(body, wool);
+    canvas.drawRRect(body, outline);
+    final neck = RRect.fromRectAndRadius(
+      const Rect.fromLTWH(18, 24, 20, 51),
+      const Radius.circular(9),
+    );
+    canvas.drawRRect(neck, wool);
+    canvas.drawRRect(neck, outline);
+    final blanket = RRect.fromRectAndRadius(
+      const Rect.fromLTWH(53, 52, 25, 20),
+      const Radius.circular(3),
+    );
+    canvas.drawRRect(blanket, red);
+    canvas.drawRRect(blanket, outline);
+    for (final y in [57.0, 64.0, 69.0]) {
+      canvas.drawLine(
+        Offset(55, y),
+        Offset(77, y),
+        Paint()
+          ..color = const Color(0xFFFBBF24)
+          ..strokeWidth = 2,
+      );
+    }
+    final earLeft = Path()
+      ..moveTo(15, 21)
+      ..quadraticBezierTo(9, 1, 21, 8)
+      ..lineTo(27, 22)
+      ..close();
+    final earRight = Path()
+      ..moveTo(30, 21)
+      ..quadraticBezierTo(37, 1, 42, 10)
+      ..lineTo(39, 27)
+      ..close();
+    for (final ear in [earLeft, earRight]) {
+      canvas.drawPath(ear, wool);
+      canvas.drawPath(ear, outline);
+    }
+    canvas.drawOval(const Rect.fromLTWH(10, 19, 37, 34), wool);
+    canvas.drawOval(const Rect.fromLTWH(10, 19, 37, 34), outline);
+    canvas.drawOval(const Rect.fromLTWH(9, 38, 34, 20), cream);
+    canvas.drawOval(const Rect.fromLTWH(9, 38, 34, 20), outline);
+    canvas.drawCircle(
+      const Offset(20, 37),
+      2,
+      Paint()..color = const Color(0xFF1E1108),
+    );
+    canvas.drawCircle(
+      const Offset(35, 37),
+      2,
+      Paint()..color = const Color(0xFF1E1108),
+    );
+    canvas.drawOval(
+      const Rect.fromLTWH(25, 45, 6, 4),
+      Paint()..color = const Color(0xFF9F4D3A),
+    );
+    final hat = Path()
+      ..moveTo(10, 28)
+      ..quadraticBezierTo(11, 10, 28, 10)
+      ..quadraticBezierTo(44, 10, 45, 28)
+      ..close();
+    canvas.drawPath(hat, red);
+    canvas.drawPath(hat, outline);
+    canvas.drawLine(
+      const Offset(10, 28),
+      const Offset(45, 28),
+      Paint()
+        ..color = const Color(0xFFFBBF24)
+        ..strokeWidth = 4,
+    );
+    canvas.drawCircle(const Offset(28, 10), 4, amber);
+    canvas.drawArc(
+      const Rect.fromLTWH(16, 47, 18, 10),
+      0,
+      3.14,
+      false,
+      Paint()
+        ..color = const Color(0xFF9F4D3A)
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 1.5,
+    );
+    canvas.drawLine(
+      const Offset(20, 55),
+      const Offset(38, 55),
+      Paint()
+        ..color = amber.color
+        ..strokeWidth = 6,
+    );
+    canvas.restore();
+  }
+
+  @override
+  bool shouldRepaint(covariant _WalkingKawsayPainter oldDelegate) => false;
 }
 
 class _RouteScenery extends CustomPainter {
