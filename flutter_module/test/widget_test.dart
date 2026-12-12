@@ -341,12 +341,20 @@ void main() {
     await tester.pumpAndSettle();
     expect(calls, contains('askTutor'));
     expect(find.text('Respuesta local de prueba'), findsOneWidget);
+    await tester.tap(find.widgetWithText(FilterChip, 'Ciencia'));
+    await tester.pumpAndSettle();
+    expect(find.text('Pregúntame sobre Ciencia'), findsOneWidget);
     await tester.tap(find.byIcon(Icons.home_outlined).last);
     await tester.pumpAndSettle();
     await tester.pumpAndSettle();
     await tester.tap(find.byIcon(Icons.chat_bubble_outline).last);
     await tester.pumpAndSettle();
     expect(find.text('Respuesta local de prueba'), findsOneWidget);
+    expect(find.text('Pregúntame sobre Ciencia'), findsOneWidget);
+    expect(
+      tester.widget<FilterChip>(find.widgetWithText(FilterChip, 'Ciencia')).selected,
+      isTrue,
+    );
     await tester.tap(find.byIcon(Icons.delete_sweep_outlined));
     await tester.pumpAndSettle();
     expect(find.text('Respuesta local de prueba'), findsNothing);
