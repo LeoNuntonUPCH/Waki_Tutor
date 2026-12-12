@@ -18,6 +18,7 @@ import pe.kawsayedge.app.domain.parser.GenerationProvenance
 import pe.kawsayedge.app.domain.parser.keepSingleQuestion
 import pe.kawsayedge.app.domain.parser.RunawayGuard
 import pe.kawsayedge.app.domain.parser.SummaryOutputParser
+import pe.kawsayedge.app.domain.tutor.DirectAnswers
 import pe.kawsayedge.app.domain.route.StudyRoute
 import pe.kawsayedge.app.domain.tutor.LibraryCard
 import pe.kawsayedge.app.domain.tutor.MathFacts
@@ -49,6 +50,16 @@ class GenerateTutorResponseUseCase @Inject constructor(
             val mathFacts = MathFacts.solve(question)
             val card = runCatching { content.schoolLibrary().search(question).firstOrNull() }.getOrNull()
             fallback = buildFallbackTutorText(subject, question, mathFacts, card)
+
+            // Las cuentas y los datos sin respaldo no pasan por el modelo: un modelo
+            // pequeno reescribe los numeros e inventa nombres.
+            val direct = DirectAnswers.resolve(question, subject, mathFacts, card != null)
+            if (direct != null) {
+                provenance.recordExactAnswer()
+                buffer.append(direct)
+                emit(direct)
+                return@flow
+            }
 
             val systemPrompt = contextRepo.loadSystemPromptTemplate().fillSchool(school)
             val verified = buildString {

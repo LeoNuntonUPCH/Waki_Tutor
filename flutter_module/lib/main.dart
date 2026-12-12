@@ -2369,6 +2369,8 @@ class _TutorPageState extends State<TutorPage> {
   bool working = false;
   String? error;
   bool? modelUsed;
+  /// La respuesta la calculo la app (cuenta exacta o dato sin respaldo), no el modelo.
+  bool exactAnswer = false;
   Map<String, dynamic>? modelStatus;
 
   Future<void> refreshModelStatus() async {
@@ -2429,6 +2431,7 @@ class _TutorPageState extends State<TutorPage> {
       if (!mounted) return;
       setState(() {
         modelUsed = reply['modelUsed'] == true;
+        exactAnswer = reply['exact'] == true;
       });
       widget.onMessage(('tutor', reply['text'] as String? ?? ''));
       scrollToLatest();
@@ -2488,6 +2491,7 @@ class _TutorPageState extends State<TutorPage> {
                         startConversation();
                         setState(() {
                           modelUsed = null;
+                          exactAnswer = false;
                           error = null;
                         });
                       },
@@ -2526,7 +2530,9 @@ class _TutorPageState extends State<TutorPage> {
                     ),
                     Text(
                       widget.text(
-                        modelUsed == true
+                        exactAnswer
+                            ? 'Respuesta calculada por WasiTutor, sin IA.'
+                            : modelUsed == true
                             ? 'Esta respuesta vino de Gemma local.'
                             : modelUsed == false
                             ? 'Respuesta básica sin IA.'
@@ -2534,7 +2540,9 @@ class _TutorPageState extends State<TutorPage> {
                                   modelStatus?['supported'] == true
                             ? 'El modelo se comprobará al enviar una pregunta.'
                             : 'Carga Gemma para respuestas de IA.',
-                        modelUsed == true
+                        exactAnswer
+                            ? 'Kay kutichiytaqa WasiTutormi yuparqa.'
+                            : modelUsed == true
                             ? 'Kay kutichiyqa kaypi Gemmamanta hamun.'
                             : modelUsed == false
                             ? 'Kay kutichiyqa mana Gemmawan ruwasqachu.'

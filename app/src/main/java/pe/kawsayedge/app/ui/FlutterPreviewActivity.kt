@@ -140,7 +140,8 @@ class FlutterPreviewActivity : FlutterActivity() {
                             school, args.string("subject"), question, conversationId, provenance
                         ).toList().joinToString("").trim()
                         mapOf("text" to cleanModelText(keepSingleQuestion(RunawayGuard.trim(answer))),
-                            "modelUsed" to provenance.modelUsed)
+                            "modelUsed" to provenance.modelUsed,
+                            "exact" to provenance.exactAnswer)
                     }
                     "summarizeReading" -> asyncResult(result) {
                         val args = call.arguments as? Map<*, *> ?: error("Faltan datos de lectura")
