@@ -84,6 +84,9 @@ class _WasiTutorState extends State<WasiTutor> {
   int quizPoints = 0;
   final List<(String, String)> tutorMessages = [];
 
+  /// Avance a medias por parada: "grado:indice" -> [preguntaActual, aciertos].
+  final Map<String, List<int>> lessonProgress = {};
+
   int get totalStars => earnedStars.values.fold(0, (sum, stars) => sum + stars);
   int get totalCompleted =>
       completedLessons.values.fold(0, (sum, count) => sum + count);
@@ -140,6 +143,7 @@ class _WasiTutorState extends State<WasiTutor> {
                       bonusWon: saved.bonusWon,
                       quizPoints: saved.quizPoints,
                       tutorMessages: saved.tutorMessages,
+                      lessonProgress: saved.lessonProgress,
                     ),
                   ]
                 : saved.profiles,
@@ -166,6 +170,9 @@ class _WasiTutorState extends State<WasiTutor> {
         tutorMessages
           ..clear()
           ..addAll(saved.tutorMessages);
+        lessonProgress
+          ..clear()
+          ..addAll(saved.lessonProgress);
       });
       await curriculum;
     } catch (error) {
@@ -190,6 +197,10 @@ class _WasiTutorState extends State<WasiTutor> {
       bonusWon: bonusWon,
       quizPoints: quizPoints,
       tutorMessages: List.of(tutorMessages),
+      lessonProgress: {
+        for (final entry in lessonProgress.entries)
+          entry.key: List.of(entry.value),
+      },
     );
     final index = profiles.indexWhere((item) => item.id == activeProfileId);
     if (index < 0) {
@@ -213,6 +224,10 @@ class _WasiTutorState extends State<WasiTutor> {
       bonusWon: bonusWon,
       quizPoints: quizPoints,
       tutorMessages: List.of(tutorMessages),
+      lessonProgress: {
+        for (final entry in lessonProgress.entries)
+          entry.key: List.of(entry.value),
+      },
       activeProfileId: activeProfileId,
       profiles: List.of(profiles),
     );
@@ -259,6 +274,9 @@ class _WasiTutorState extends State<WasiTutor> {
       tutorMessages
         ..clear()
         ..addAll(profile.tutorMessages);
+      lessonProgress
+        ..clear()
+        ..addAll(profile.lessonProgress);
       tab = 0;
       reading = false;
       offlinePackage = false;
@@ -503,6 +521,9 @@ class _WasiTutorState extends State<WasiTutor> {
                               .fold(0, (sum, entry) => sum + entry.value),
                           changeGrade: (g) => changeState(() => grade = g),
                           openNode: (node) async {
+                            final key = routeNodeKey(node);
+                            final saved =
+                                lessonProgress[key] ?? const <int>[0, 0];
                             final result = await navigatorKey.currentState!
                                 .push<LessonResult>(
                                   MaterialPageRoute(
@@ -510,11 +531,21 @@ class _WasiTutorState extends State<WasiTutor> {
                                       text: t,
                                       node: node,
                                       bank: curriculum,
+                                      initialCurrent: saved.first,
+                                      initialCorrect: saved.last,
+                                      onProgress: (position, hits) =>
+                                          changeState(
+                                            () => lessonProgress[key] = [
+                                              position,
+                                              hits,
+                                            ],
+                                          ),
                                     ),
                                   ),
                                 );
                             if (result != null && mounted) {
                               changeState(() {
+                                lessonProgress.remove(key);
                                 recordAnswers(result.correct, result.total);
                                 if (result.passed) {
                                   final key = '${node.grade}:${node.index}';
@@ -536,6 +567,9 @@ class _WasiTutorState extends State<WasiTutor> {
                               grade,
                               completedLessons[grade] ?? 0,
                             );
+                            final key = routeNodeKey(node);
+                            final saved =
+                                lessonProgress[key] ?? const <int>[0, 0];
                             final result = await navigatorKey.currentState!
                                 .push<LessonResult>(
                                   MaterialPageRoute(
@@ -543,11 +577,21 @@ class _WasiTutorState extends State<WasiTutor> {
                                       text: t,
                                       node: node,
                                       bank: curriculum,
+                                      initialCurrent: saved.first,
+                                      initialCorrect: saved.last,
+                                      onProgress: (position, hits) =>
+                                          changeState(
+                                            () => lessonProgress[key] = [
+                                              position,
+                                              hits,
+                                            ],
+                                          ),
                                     ),
                                   ),
                                 );
                             if (result != null && mounted) {
                               changeState(() {
+                                lessonProgress.remove(key);
                                 recordAnswers(result.correct, result.total);
                                 if (result.passed) bonusWon++;
                               });
@@ -600,7 +644,8 @@ class _WasiTutorState extends State<WasiTutor> {
                           body: SafeArea(
                             child: OfflinePackagePage(
                               text: t,
-                              back: () => setState(() => offlinePackage = false),
+                              back: () =>
+                                  setState(() => offlinePackage = false),
                               localAi: localAi,
                             ),
                           ),
@@ -1602,30 +1647,45 @@ class LessonPage extends StatefulWidget {
     required this.text,
     required this.node,
     required this.bank,
+    this.initialCurrent = 0,
+    this.initialCorrect = 0,
+    this.onProgress,
   });
 
   final LocalText text;
   final RouteNode node;
   final Future<CurriculumBank> bank;
 
+  /// Pregunta y aciertos con los que el estudiante dejo esta parada.
+  final int initialCurrent;
+  final int initialCorrect;
+
+  /// Avisa del avance tras cada paso, para no perderlo al salir.
+  final void Function(int current, int correct)? onProgress;
+
   @override
   State<LessonPage> createState() => _LessonPageState();
 }
 
 class _LessonPageState extends State<LessonPage> {
-  int current = 0;
+  late int current = widget.initialCurrent;
   int? selected;
   bool revealed = false;
   bool finished = false;
-  int correct = 0;
+  late int correct = widget.initialCorrect;
 
-  void reset() => setState(() {
-    current = 0;
-    selected = null;
-    revealed = false;
-    finished = false;
-    correct = 0;
-  });
+  void report() => widget.onProgress?.call(current, correct);
+
+  void reset() {
+    setState(() {
+      current = 0;
+      selected = null;
+      revealed = false;
+      finished = false;
+      correct = 0;
+    });
+    report();
+  }
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -1657,6 +1717,8 @@ class _LessonPageState extends State<LessonPage> {
             ),
           );
         }
+        if (current > questions.length) current = questions.length;
+        final atSummary = finished || current >= questions.length;
         final required = (questions.length - (widget.node.isFinal ? 2 : 1))
             .clamp(1, questions.length);
         final passed = correct >= required;
@@ -1672,7 +1734,7 @@ class _LessonPageState extends State<LessonPage> {
               ? 2
               : 1,
         );
-        if (finished) {
+        if (atSummary) {
           return ListView(
             padding: const EdgeInsets.all(20),
             children: [
@@ -1786,18 +1848,22 @@ class _LessonPageState extends State<LessonPage> {
             FilledButton(
               onPressed: selected == null
                   ? null
-                  : () => setState(() {
-                      if (!revealed) {
-                        if (selected == question.correctIndex) correct++;
-                        revealed = true;
-                      } else if (current + 1 == questions.length) {
-                        finished = true;
-                      } else {
-                        current++;
-                        selected = null;
-                        revealed = false;
-                      }
-                    }),
+                  : () {
+                      setState(() {
+                        if (!revealed) {
+                          if (selected == question.correctIndex) correct++;
+                          revealed = true;
+                        } else if (current + 1 >= questions.length) {
+                          current = questions.length;
+                          finished = true;
+                        } else {
+                          current++;
+                          selected = null;
+                          revealed = false;
+                        }
+                      });
+                      report();
+                    },
               child: Text(
                 revealed
                     ? current + 1 == questions.length
@@ -2540,11 +2606,14 @@ class _ChallengesPageState extends State<ChallengesPage> {
         grade: practiceGrade,
         area: subject,
         difficulty: difficulty,
-        offset: round,
+        round: round,
       );
-      final question = questions.isEmpty
+      // Al agotar la seleccion ya no se vuelve a la primera pregunta en
+      // silencio: se muestra el resumen de la practica.
+      final allAnswered = questions.isNotEmpty && current >= questions.length;
+      final question = questions.isEmpty || allAnswered
           ? null
-          : questions[current.clamp(0, questions.length - 1)];
+          : questions[current];
       final labels = [
         widget.text('Todas', 'Llapan'),
         widget.text('Fácil', 'Mana sasa'),
@@ -2649,13 +2718,60 @@ class _ChallengesPageState extends State<ChallengesPage> {
             ),
           ),
           const SizedBox(height: 14),
-          if (question == null)
+          if (questions.isEmpty)
             Panel(
               child: Text(
                 widget.text(
                   'Aún no hay preguntas para esta selección.',
                   'Kaypi manaraq tapukuykuna kanchu.',
                 ),
+              ),
+            )
+          else if (question == null)
+            Panel(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      const Icon(Icons.verified, color: mint, size: 30),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Text(
+                          widget.text(
+                            '¡Terminaste esta práctica!',
+                            '¡Kay yachayta tukurqanki!',
+                          ),
+                          style: Theme.of(
+                            context,
+                          ).textTheme.headlineSmall?.copyWith(color: mint),
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 12),
+                  Text(
+                    widget.text(
+                      'Respondiste ${outcomes.length} preguntas de ${areaLabel(subject, widget.text)} en $practiceGrade° grado y acertaste ${outcomes.where((hit) => hit).length}.',
+                      '${outcomes.length} tapukuykunata kutichirqanki, ${outcomes.where((hit) => hit).length} allinmi.',
+                    ),
+                  ),
+                  const SizedBox(height: 16),
+                  FilledButton(
+                    onPressed: resetQuestions,
+                    child: Text(
+                      widget.text('Repasar estas preguntas', 'Wakmanta yachay'),
+                    ),
+                  ),
+                  const SizedBox(height: 10),
+                  Text(
+                    widget.text(
+                      'O elige otro curso, grado o dificultad arriba para seguir practicando.',
+                      'Huk yachayta, ñiqita utaq sasa kayninta akllaspa yachachkay.',
+                    ),
+                    style: Theme.of(context).textTheme.bodySmall,
+                  ),
+                ],
               ),
             )
           else ...[
@@ -2706,8 +2822,10 @@ class _ChallengesPageState extends State<ChallengesPage> {
                       for (var step = 0; step < questions.length; step++)
                         Expanded(
                           child: Container(
-                            height: 9,
-                            margin: const EdgeInsets.only(right: 5),
+                            height: questions.length > 8 ? 7 : 9,
+                            margin: EdgeInsets.only(
+                              right: questions.length > 8 ? 2 : 5,
+                            ),
                             decoration: BoxDecoration(
                               color: step < outcomes.length
                                   ? outcomes[step]
@@ -2828,15 +2946,13 @@ class _ChallengesPageState extends State<ChallengesPage> {
                     ),
                     const SizedBox(height: 10),
                     FilledButton(
-                      onPressed: current + 1 == questions.length
-                          ? resetQuestions
-                          : () => setState(() {
-                              current++;
-                              selected = null;
-                            }),
+                      onPressed: () => setState(() {
+                        current++;
+                        selected = null;
+                      }),
                       child: Text(
                         current + 1 == questions.length
-                            ? widget.text('Nuevos retos', 'Musuq atipaykuna')
+                            ? widget.text('Ver resultado', 'Tukusqata rikuy')
                             : widget.text(
                                 'Siguiente pregunta',
                                 'Hamuq tapukuy',
