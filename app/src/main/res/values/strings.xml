@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WasiTutor</string>
+    <string name="loading_kawsay">Iniciando WasiTutor Offline...</string>
+</resources>

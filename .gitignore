@@ -1,0 +1,31 @@
+# Gradle / Android Studio
+.gradle/
+build/
+**/build/
+.kotlin/
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Modelos de IA (pesados y con licencia propia): nunca subirlos a GitHub
+*.task
+*.litertlm
+*.tflite
+*.bin
+models/
+
+# Llaves, tokens y firmas
+*.jks
+*.keystore
+keystore.properties
+.env
+*.env
+secrets.properties
+google-services.json
+
+# Sistema
+.DS_Store
+Thumbs.db
