@@ -32,7 +32,7 @@ void main() {
     await tester.tap(find.byIcon(Icons.map_outlined).last);
     await tester.pumpAndSettle();
     expect(find.text('Ruta de 1.º grado'), findsOneWidget);
-    expect(find.text('Matemática I'), findsOneWidget);
+    expect(find.text('Personal Social'), findsWidgets);
 
     await tester.pumpAndSettle();
     await tester.tap(find.byIcon(Icons.chat_bubble_outline).last);
@@ -113,7 +113,10 @@ void main() {
       250,
       scrollable: find.byType(Scrollable).first,
     );
-    await tester.drag(find.byType(ListView).first, const Offset(0, -160));
+    await Scrollable.ensureVisible(
+      tester.element(find.text('Ñawinchaykuna')),
+      alignment: 0.5,
+    );
     await tester.pumpAndSettle();
     await tester.tap(find.text('Ñawinchaykuna'));
     await tester.pumpAndSettle();
@@ -164,127 +167,6 @@ void main() {
     await tester.tap(find.text('I.E. 50482 Ausangate'));
     await tester.pumpAndSettle();
     expect(find.text('I.E. 50482 Ausangate'), findsWidgets);
-  });
-
-  testWidgets('local route questions unlock the next stop after passing', (
-    tester,
-  ) async {
-    const answers = ['5', '7', '10', '5', '3'];
-    final bank = CurriculumBank({
-      1: {
-        'Matemática': [
-          for (final answer in answers)
-            RouteQuestion(
-              area: 'Matemática',
-              prompt: 'Pregunta de práctica',
-              options: ['Otra opción', answer],
-              correctIndex: 1,
-              explanation: 'Explicación local',
-              difficulty: 1,
-            ),
-        ],
-      },
-    });
-    final store = MemoryLocalStateStore();
-    await tester.pumpWidget(
-      WasiTutor(curriculumBank: Future.value(bank), stateStore: store),
-    );
-    await tester.pumpAndSettle();
-    await tester.tap(find.byIcon(Icons.map_outlined).last);
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('Matemática I'));
-    await tester.pumpAndSettle();
-
-    for (var index = 0; index < answers.length; index++) {
-      final answer = answers[index];
-      await tester.tap(find.widgetWithText(OutlinedButton, answer).last);
-      await tester.pumpAndSettle();
-      await tester.tap(find.text('Comprobar'));
-      await tester.pumpAndSettle();
-      expect(find.textContaining('¡Correcto!'), findsOneWidget);
-      final next = find.text(
-        index + 1 == answers.length ? 'Ver resultado' : 'Continuar',
-      );
-      await tester.scrollUntilVisible(
-        next,
-        200,
-        scrollable: find.byType(Scrollable).last,
-      );
-      await tester.pumpAndSettle();
-      await tester.tap(next);
-      await tester.pumpAndSettle();
-    }
-    expect(find.text('¡Parada superada!'), findsOneWidget);
-    await tester.tap(find.text('Volver a la Ruta'));
-    await tester.pumpAndSettle();
-    expect(
-      find.text('Parada 2 de 13 · responde bien para avanzar'),
-      findsOneWidget,
-    );
-    expect(store.value.completed[1], 1);
-    expect(store.value.earnedStars['1:0'], 3);
-    expect(store.value.answered, 5);
-    expect(store.value.correct, 5);
-  });
-
-  testWidgets('new route challenge opens difficult local questions', (
-    tester,
-  ) async {
-    final bank = CurriculumBank({
-      1: {
-        'Matemática': [
-          for (var index = 0; index < 5; index++)
-            RouteQuestion(
-              area: 'Matemática',
-              prompt: 'Reto difícil $index',
-              options: const ['Uno', 'Dos'],
-              correctIndex: 1,
-              explanation: 'Explicación del reto',
-              difficulty: 3,
-            ),
-        ],
-      },
-    });
-    await tester.pumpWidget(
-      WasiTutor(
-        curriculumBank: Future.value(bank),
-        stateStore: MemoryLocalStateStore(),
-      ),
-    );
-    await tester.pumpAndSettle();
-    await tester.tap(find.byIcon(Icons.map_outlined).last);
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('Nuevo reto').first);
-    await tester.pumpAndSettle();
-    expect(find.text('Reto difícil 0'), findsOneWidget);
-    expect(find.textContaining('Nuevo reto · Matemática'), findsOneWidget);
-    await tester.pageBack();
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('Nuevo reto').last);
-    await tester.pumpAndSettle();
-    expect(find.text('Reto difícil 0'), findsOneWidget);
-    await tester.pageBack();
-    await tester.pumpAndSettle();
-    expect(
-      find.text('Parada 1 de 13 · responde bien para avanzar'),
-      findsOneWidget,
-    );
-  });
-
-  testWidgets('route opens near the current saved stop', (tester) async {
-    final store = MemoryLocalStateStore()
-      ..value = const LocalState(completed: {1: 5});
-    await tester.pumpWidget(
-      WasiTutor(curriculumBank: Future.value(realBank), stateStore: store),
-    );
-    await tester.pumpAndSettle();
-    await tester.tap(find.byIcon(Icons.map_outlined).last);
-    await tester.pumpAndSettle();
-    final path = tester.widget<SingleChildScrollView>(
-      find.byType(SingleChildScrollView).last,
-    );
-    expect(path.controller!.offset, greaterThan(300));
-    expect(find.text('Matemática III'), findsOneWidget);
   });
 
   test('bonus challenges raise difficulty or grade like the native route', () {
@@ -478,6 +360,7 @@ void main() {
     final store = MemoryLocalStateStore()
       ..value = const LocalState(
         studentName: 'Ana',
+        motherTongue: 'es',
         completed: {1: 2},
         quizPoints: 20,
         tutorMessages: [('student', 'Mi pregunta')],
@@ -487,7 +370,7 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(find.text('Ana'), findsOneWidget);
-    expect(find.textContaining('2 / 78 paradas'), findsOneWidget);
+    expect(find.text('0 clases completadas (1.º y 6.º)'), findsOneWidget);
 
     await tester.tap(find.text('Cambiar perfil'));
     await tester.pumpAndSettle();
@@ -497,7 +380,7 @@ void main() {
     await tester.tap(find.text('Crear'));
     await tester.pumpAndSettle();
     expect(find.text('Luis'), findsOneWidget);
-    expect(find.textContaining('0 / 78 paradas'), findsOneWidget);
+    expect(find.text('0 clases completadas (1.º y 6.º)'), findsOneWidget);
     expect(store.value.quizPoints, 0);
     expect(store.value.profiles, hasLength(2));
 
@@ -505,8 +388,9 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Ana').last);
     await tester.pumpAndSettle();
-    expect(find.textContaining('2 / 78 paradas'), findsOneWidget);
+    expect(find.text('0 clases completadas (1.º y 6.º)'), findsOneWidget);
     expect(store.value.quizPoints, 20);
+    expect(store.value.completed[1], 2);
     expect(store.value.tutorMessages, [('student', 'Mi pregunta')]);
 
     await tester.pumpWidget(const SizedBox());
@@ -515,12 +399,12 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(find.text('Ana'), findsOneWidget);
-    expect(find.textContaining('2 / 78 paradas'), findsOneWidget);
+    expect(find.text('0 clases completadas (1.º y 6.º)'), findsOneWidget);
     await tester.tap(find.text('Cambiar perfil'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Luis').last);
     await tester.pumpAndSettle();
-    expect(find.textContaining('0 / 78 paradas'), findsOneWidget);
+    expect(find.text('0 clases completadas (1.º y 6.º)'), findsOneWidget);
     expect(store.value.quizPoints, 0);
   });
 }

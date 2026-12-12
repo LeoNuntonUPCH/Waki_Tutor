@@ -14,6 +14,8 @@ import pe.kawsayedge.app.data.repository.RuralContextRepository
 import pe.kawsayedge.app.domain.model.QuizItem
 import pe.kawsayedge.app.domain.model.ReadingSummary
 import pe.kawsayedge.app.domain.model.RuralContext
+import pe.kawsayedge.app.domain.parser.GenerationProvenance
+import pe.kawsayedge.app.domain.parser.keepSingleQuestion
 import pe.kawsayedge.app.domain.parser.RunawayGuard
 import pe.kawsayedge.app.domain.parser.SummaryOutputParser
 import pe.kawsayedge.app.domain.route.StudyRoute
@@ -36,7 +38,11 @@ class GenerateTutorResponseUseCase @Inject constructor(
     private val gemma: GemmaInferenceEngine,
     private val content: LearningContentRepository
 ) {
-    fun execute(school: RuralContext, subject: String, question: String): Flow<String> {
+    fun execute(
+        school: RuralContext, subject: String, question: String,
+        conversationId: String = "legacy",
+        provenance: GenerationProvenance = GenerationProvenance()
+    ): Flow<String> {
         val buffer = StringBuilder()
         var fallback = buildFallbackTutorText(subject, question, emptyList(), null)
         return kotlinx.coroutines.flow.flow {
@@ -67,14 +73,15 @@ class GenerateTutorResponseUseCase @Inject constructor(
                 append(turnBody)
             }
 
-            // Reutiliza la sesión activa para el mismo colegio y materia, evitando re-prefill del system prompt.
-            val sessionKey = "${school.codigoModular}:$subject"
+            // Reuse only within the same profile conversation, school and subject.
+            val sessionKey = "$conversationId:${school.codigoModular}:$subject"
             gemma.streamPrompt(
                 prompt = fullPrompt,
                 fallbackResponse = fallback,
                 temperature = TUTOR_TEMPERATURE,
                 sessionKey = sessionKey,
-                followUpPrompt = "\n$turnBody"
+                followUpPrompt = "\n$turnBody",
+                provenance = provenance
             )
                 .transformWhile { chunk ->
                     buffer.append(chunk)
@@ -84,7 +91,7 @@ class GenerateTutorResponseUseCase @Inject constructor(
                 .collect { emit(it) }
         }.flowOn(Dispatchers.IO).onCompletion { error ->
             if (error != null) return@onCompletion
-            val finalResponse = RunawayGuard.trim(buffer.toString().trim()).ifBlank { fallback }
+            val finalResponse = keepSingleQuestion(RunawayGuard.trim(buffer.toString().trim())).ifBlank { fallback }
             studyRepo.saveTutorTurn(
                 codigoModular = school.codigoModular,
                 subject = subject,
@@ -234,7 +241,10 @@ class SummarizeReadingUseCase @Inject constructor(
      * una sola pasada de Gemma (evita doble inferencia secuencial). Textos más extensos se
      * dividen en 2 bloques como máximo.
      */
-    suspend fun execute(title: String, rawText: String, school: RuralContext): ReadingSummary {
+    suspend fun execute(
+        title: String, rawText: String, school: RuralContext,
+        onModelUsed: (Boolean) -> Unit = {}
+    ): ReadingSummary {
         val clean = rawText.trim()
         val finalTitle = title.ifBlank { "Lectura escolar (${school.distrito})" }
         val allWords = clean.split(WHITESPACE_RE).filter { it.isNotBlank() }
@@ -246,6 +256,7 @@ class SummarizeReadingUseCase @Inject constructor(
 
         val bullets = mutableListOf<String>()
         val glossary = mutableListOf<Pair<String, String>>()
+        var allChunksFromModel = chunks.isNotEmpty()
 
         if (gemma.hasModel() && chunks.isNotEmpty()) {
             val template = withContext(Dispatchers.IO) { contextRepo.loadPrompt("resumen_es.txt", DEFAULT_SUMMARY_PROMPT) }
@@ -254,14 +265,17 @@ class SummarizeReadingUseCase @Inject constructor(
                 val prompt = template
                     .replace("{{TITULO}}", finalTitle)
                     .replace("{{TEXTO}}", chunk.joinToString(" "))
+                val provenance = GenerationProvenance()
                 val parsed = SummaryOutputParser.parse(
-                    gemma.generateText(prompt, "", temperature = 0.3f, stopWhen = RunawayGuard::shouldStop)
+                    gemma.generateText(prompt, "", temperature = 0.3f, stopWhen = RunawayGuard::shouldStop, provenance = provenance)
                 )
+                allChunksFromModel = allChunksFromModel && provenance.modelUsed && parsed.bullets.isNotEmpty()
                 bullets += parsed.bullets
                 glossary += parsed.glossary
             }
         }
 
+        onModelUsed(allChunksFromModel && bullets.isNotEmpty())
         if (bullets.isEmpty()) bullets += fallbackBullets(clean)
         if (glossary.isEmpty()) glossary += DEFAULT_GLOSSARY
 

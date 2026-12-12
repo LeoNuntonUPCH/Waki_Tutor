@@ -24,6 +24,7 @@ import pe.kawsayedge.app.domain.model.QuizItem
 import pe.kawsayedge.app.domain.model.ReadingSummary
 import pe.kawsayedge.app.domain.model.RuralContext
 import pe.kawsayedge.app.domain.parser.RunawayGuard
+import pe.kawsayedge.app.domain.parser.keepSingleQuestion
 import pe.kawsayedge.app.domain.parser.cleanModelText
 import pe.kawsayedge.app.domain.route.StudyRoute
 import pe.kawsayedge.app.domain.usecase.GenerateExercisesUseCase
@@ -299,7 +300,7 @@ class KawsayViewModel @Inject constructor(
 
             fun flushUi(finalPass: Boolean) {
                 val raw = acc.toString()
-                val display = if (finalPass) cleanModelText(RunawayGuard.trim(raw)) else cleanModelText(raw)
+                val display = if (finalPass) cleanModelText(keepSingleQuestion(RunawayGuard.trim(raw))) else cleanModelText(raw)
                 _uiState.update { state ->
                     state.copy(
                         mascotMood = if (finalPass) KawsayMood.IDLE else KawsayMood.TALKING,

@@ -106,6 +106,17 @@ object SummaryOutputParser {
 internal fun cleanLine(line: String): String =
     line.replace("**", "").replace("__", "").replace("`", "").trim()
 
+/** Keep one closing question without truncating an opening question. */
+fun keepSingleQuestion(text: String): String {
+    if (text.count { it == '?' } < 2) return text
+    val idx = text.indexOf('?')
+    if (idx < MIN_CHARS_BEFORE_QUESTION) return text
+    return text.substring(0, idx + 1).trimEnd()
+}
+
+/** An early question mark usually belongs to the echoed student question. */
+private const val MIN_CHARS_BEFORE_QUESTION = 60
+
 private val WORD_RE = Regex("\\S+")
 private val HEADER_MD_RE = Regex("^\\s*#{1,6}\\s*")
 private val BULLET_MD_RE = Regex("^(\\s*)[*-]\\s+")

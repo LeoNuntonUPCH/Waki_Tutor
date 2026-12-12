@@ -1,0 +1,15 @@
+{
+  "source_commit": "2a05b874910d1e1aee0f3879b918ca2f9be26774",
+  "project": "C:\\Users\\leona\\Downloads\\WasiTutor-Android-Proyecto\\WasiTutor",
+  "apk": "WasiTutor_integracion_companero_debug.apk",
+  "bytes": 297614165,
+  "sha256": "1591ab1f116326fff29a32f4d4f436482526e7d00cd738dc9f3ffcd6546d6abd",
+  "flutter_tests_passed": 28,
+  "kotlin_tests_passed": 33,
+  "flutter_analyze": "No issues found",
+  "android_build": ":app:testDebugUnitTest :app:assembleDebug --no-daemon --quiet, exit 0",
+  "phone_validation": "pending_user",
+  "pull_or_push_performed": false,
+  "final_flutter_affected_tests_passed": 6,
+  "resume_loading": "Android only, after 300000 ms in background; no Flutter resume loading"
+}
